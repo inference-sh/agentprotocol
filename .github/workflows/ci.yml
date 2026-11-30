@@ -19,3 +19,27 @@ jobs:
       - run: go build ./...
       - run: go vet ./...
       - run: go test ./...
+
+  changelog:
+    # A pull request that changes library code (Go files outside conformance/,
+    # tests excepted) adds a line to CHANGELOG.md. Label a pull request
+    # no-changelog when nothing a caller sees changed.
+    if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'no-changelog')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Library changes have a changelog line
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE...$HEAD")
+          lib=$(printf '%s\n' "$files" | grep -E '\.go$' | grep -vE '_test\.go$' | grep -vE '^conformance/' || true)
+          if [ -z "$lib" ]; then echo "no library code changed"; exit 0; fi
+          if printf '%s\n' "$files" | grep -qx CHANGELOG.md; then echo "CHANGELOG.md updated"; exit 0; fi
+          echo "::error::Library code changed but CHANGELOG.md did not. Add a line under Unreleased, or label the pull request no-changelog."
+          printf '%s\n' "$lib"
+          exit 1

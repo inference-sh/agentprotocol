@@ -33,3 +33,15 @@ How to work instead:
   (`conformance/`, the harness-test binary), against its mock model.
 - **Callers of this module** (belt's daemon, the api) follow the same rule
   for their own tests.
+
+## Changelog
+
+A pull request that changes library code (Go files outside `conformance/`,
+tests aside) adds a line under **Unreleased** in `CHANGELOG.md`, in words a
+caller of the library understands; CI checks this. Label the pull request
+`no-changelog` when nothing a caller sees changed.
+
+Before tagging a version, rename **Unreleased** to `vX.Y.Z (date)` and start
+a new empty **Unreleased** above it. The release workflow copies that
+section into the GitHub release (it falls back to **Unreleased** when the
+version has no section).

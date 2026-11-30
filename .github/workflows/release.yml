@@ -7,6 +7,8 @@ on:
 jobs:
   release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v6
         with:
@@ -16,6 +18,20 @@ jobs:
           go-version-file: go.mod
 
       - run: go test ./...
+
+      # The GitHub release carries the version's CHANGELOG.md section, or the
+      # Unreleased section when the version has none yet.
+      - name: Release notes from CHANGELOG.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          section() { awk -v h="$1" 'index($0, "## " h) == 1 {on=1; next} on && /^## / {exit} on' CHANGELOG.md; }
+          notes=$(section "$TAG ")
+          [ -n "$(printf '%s' "$notes" | tr -d '[:space:]')" ] || notes=$(section "Unreleased")
+          [ -n "$(printf '%s' "$notes" | tr -d '[:space:]')" ] || { echo "::error::CHANGELOG.md has no entries for $TAG"; exit 1; }
+          printf '%s\n' "$notes" > notes.md
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes-file notes.md --verify-tag
 
       - name: Warm Go module proxy
         run: |

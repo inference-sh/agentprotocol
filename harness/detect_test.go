@@ -106,3 +106,15 @@ func TestShippedHookPathsAreNotNamedAfterThisSuite(t *testing.T) {
 		}
 	}
 }
+
+// kilo writes three dirs of its own; a user who never installed a plugin has
+// no ~/.kilo, but has ~/.kilocode (skills, rules) or ~/.config/kilo.
+func TestKiloDetectsOnEachOfItsDirs(t *testing.T) {
+	want := map[string]bool{".kilo": true, ".kilocode": true, ".config/kilo": true}
+	for _, d := range detectConfigDirs("kilo") {
+		delete(want, d)
+	}
+	for d := range want {
+		t.Errorf("kilo does not detect on %s", d)
+	}
+}

@@ -818,6 +818,11 @@ def register(ctx):
 		},
 	},
 	"kilo": func(h Harness) Harness {
+		// Kilo keeps its plugins in ~/.kilo, its skills and rules in
+		// ~/.kilocode (the Kilo Code extension's dir, which the CLI reads
+		// too) and its config in ~/.config/kilo. Any of them means kilo ran
+		// here; the plugin dir alone missed users who never installed one.
+		h.DetectConfigDirs = []string{".kilo", ".kilocode", ".config/kilo"}
 		// The opencode row with kilo's KILO_ variable names. Kilo also
 		// appends a synthetic <environment_details> part (time, working
 		// directory) to every user message after

@@ -16,6 +16,7 @@ commit
 completions
 compress
 config
+debug
 dry-balance
 find
 gallery
@@ -29,6 +30,7 @@ install
 join
 login
 models
+mv
 play
 plugin
 predict

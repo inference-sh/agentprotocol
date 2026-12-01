@@ -31,6 +31,11 @@ jobs:
           [ -n "$(printf '%s' "$notes" | tr -d '[:space:]')" ] || notes=$(section "Unreleased")
           [ -n "$(printf '%s' "$notes" | tr -d '[:space:]')" ] || { echo "::error::CHANGELOG.md has no entries for $TAG"; exit 1; }
           printf '%s\n' "$notes" > notes.md
+          # A release someone already wrote by hand keeps its notes.
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "release $TAG already exists; its notes are kept"
+            exit 0
+          fi
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes-file notes.md --verify-tag
 
       - name: Warm Go module proxy

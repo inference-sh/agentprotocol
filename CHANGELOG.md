@@ -2,8 +2,9 @@
 
 What changed in each release of agentprotocol.
 
-- **Library** is what callers of the Go packages see: `harness`, `driver`,
-  `protocol`, `report` and the rest.
+- **Breaking changes** and **Library** are what callers of the Go packages
+  see: `harness`, `driver`, `protocol`, `report` and the rest.
+- **Agents** are adjustments for a specific agent version.
 - **Test suite** is the conformance suite in `conformance/`, which runs every
   agent nightly. Its changes don't affect library callers.
 
@@ -36,81 +37,108 @@ Releases before v0.29.0 have no entries here; see the
 
 ### Library
 
-- A reinstall removes a source's old hook entries from every event, so an
-  event the source no longer uses doesn't keep a stale entry. This now also
-  holds for kiro's agent file and hermes's `config.yaml`, which is now merged
-  as YAML and keeps the user's other settings.
+- Reinstalling a plugin removes its entries from every hook event in kiro's
+  and hermes's files, so an event the plugin no longer asks for (kiro's
+  `preToolUse`) stops running (#42).
+- hermes's `~/.hermes/config.yaml` is merged as YAML: no second top-level
+  `hooks:` key (invalid YAML), and no old block left after uninstall (#42).
 - goose's config turns telemetry off. goose's opt-in question about telemetry
-  was swallowing the start of the first typed prompt.
+  was swallowing the start of the first typed prompt (#39).
 
 ### Test suite
 
 - New probes:
   - **parallel**: two tool calls in one turn, with interleaved deltas and
-    reused call ids.
+    reused call ids (#37).
   - **cache-prefix**: the request carrying a tool's result must start with
-    the request that asked for it, so prompt caching keeps working.
-  - **tool-names**: tool names the agent sends must be valid for the model API.
-  - **isolation**: no request may name a path in the real home directory.
+    the request that asked for it, so prompt caching keeps working (#37).
+  - **tool-names**: tool names the agent sends must be valid for the model
+    API (#37).
+  - **isolation**: no request may name a path in the real home directory
+    (#37).
   - **plugin**: the released `belt plugin install`, `status` and `uninstall`
-    against the real agent, judged from the agent's own state.
+    against the real agent, judged from the agent's own state (#40).
   - **matchers**: belt's per-tool hook filters fire for the right tools on a
-    live agent.
+    live agent (#41).
   - **skills**: install, replace and remove skills through the library, and
-    check the agent sees each change.
+    check the agent sees each change (#43).
 - Checks that could pass while the behaviour was broken now require evidence.
-  For example, a turn only counts once the prompt was actually sent.
-- codex runs with a 32,000-token context window, so its installed skills are
-  listed; the old window was too small for the skills list.
+  For example, a turn only counts once the prompt was actually sent (#39).
+- codex runs with a 32,000-token context window, so it lists installed
+  skills again (#41).
 
 ## v0.29.2 (2026-11-27)
 
 ### Library
 
-- Detection reads an agent's version from its standard output first, so a
-  warning printed on standard error is no longer reported as the version.
+- Version detection reads the version from standard output before standard
+  error, so a warning codex prints on standard error (its `/tmp` notice) is
+  no longer reported as its version (#38).
 
 ## v0.29.1 (2026-11-26)
 
 ### Library
 
-- codex's plugin list is read from standard output only.
-- pi's uninstall removes belt's extension from pi's settings.
-- kilo and opencode name the test model in every mode. kilo 7.8.32 no longer
-  runs a deprecated model.
+- codex: plugin status reads codex's plugin list from standard output only,
+  so warnings on standard error no longer break it.
+- pi: uninstall also removes the extension from pi's settings.
 
-## v0.29.0 (2026-11-22)
+### Agents
 
-### Library
-
-- **Breaking:** the old belt-specific install functions are gone: `Install`,
-  `InstallWithCommand`, `Uninstall`, `HooksInstalled`, `HookConfig`,
-  `HookConfigFor`, `HookTemplate`, `HookFileName`, `HooksTarget`,
-  `GoosePluginDir`, `KiroBeltAgentName`, `KiroSelectBeltAgent` and
-  `DetectResult.HooksPath`. Use `InstallSource`, `InstallPlugin` and
-  `PluginState` with your own plugin source. Nothing in `harness` names belt
-  any more.
-- Plugin sources: a source lists the events it wants and, for each event, the
-  tools it fires for, its timeout and whether it may run without waiting.
-  `RenderHooks` writes the closest config each agent supports and returns a
-  note for everything it had to leave out.
-- `InstallSource` and `UninstallSource` write or remove one source's hooks
-  and keep every other hook in the file.
-- `InstallPlugin` and `UninstallPlugin` install a source through the agent's
-  own plugin manager where it has one (claude, codex). Elsewhere they copy its
-  skills, write its hook file and run the agent's registration step.
-  `PluginState` reports what is installed and enabled.
-- A strict hook is left out on agents that can't match its tools, instead of
-  firing on every tool.
-- Install writes hooks only. It no longer writes the test suite's permission
-  and mock-model settings into a user's config.
-- claude's most specific settings file decides whether a plugin is enabled.
-- omp waits for its MCP servers before its first turn, so caller tools are
-  there from the start.
-- omp 19.1.0 in direct mode turns off its built-in `report_issue` tool.
+- kilo and opencode state the test model in every mode; kilo 7.8.32 no
+  longer runs a deprecated one.
+- opencode states the test model's image input instead of taking it from
+  models.dev, and sends seeded images.
+- kimi 2.8.0's direct mode is pure again.
 
 ### Test suite
 
-- `skills.listed` runs for every agent.
+- Nightly drift accepted for copilot and kiro.
+
+## v0.29.0 (2026-11-22)
+
+### Breaking changes
+
+- The legacy belt install functions in `harness` are removed: `Install`,
+  `InstallWithCommand`, `Uninstall`, `HooksInstalled`, `HookConfig`,
+  `HookConfigFor`, `HookTemplate`, `HookFileName`, `HooksTarget` and
+  `GoosePluginDir`. Use `InstallSource`, `InstallPlugin` and `PluginState`
+  with your own plugin source. `KnownAgentNames` stays.
+- `DetectResult.HooksPath` and the kiro helpers (`KiroBeltAgentName`,
+  `KiroSelectBeltAgent`) are removed. Use `Harness.HookPath(source)`.
+- goose's `HookConfigDir` template changed.
+- Install writes only hooks. The test suite's permissions and mock-model
+  settings now live in `Harness.TestSettings` and are no longer written into
+  users' agent configs.
+
+### Library
+
+- `PluginSource` and `HookSpec` describe a plugin's hooks for each event:
+  which tools a hook fires for, its timeout, whether it may run async, and
+  `Strict`, which leaves out a hook whose tools can't be matched.
+- `RenderHooks` builds each agent's hook config from a plugin source and
+  returns a note for anything the agent can't carry.
+- `InstallSource`, `UninstallSource` and `SourceHooksInstalled` write and
+  remove one plugin source's hooks and keep every other hook in the file.
+- `InstallPlugin`, `UninstallPlugin` and `PluginState` manage a plugin,
+  through the agent's own plugin manager where it has one (claude, codex).
+  For claude, the most specific settings file decides whether it is enabled.
+- `InstallSkill`, `RemoveSkill`, `ListSkills` and `SkillsPath` manage skills.
+- New `SessionEnd` event, supported on claude and droid.
+- New registry fields: `ToolNames`, `HookAsync`, `TestSettings`.
+
+### Agents
+
+- omp 19.1.0's direct mode turns off Auto-QA's `report_issue` tool, and omp
+  waits for the session's MCP servers before its first turn.
+- qwen 0.28.3 adds a date reminder in direct mode.
+- kimi 2.7.2 drops its server.
+
+### Test suite
+
+- New checks: `hook.pre-tool.stdin` and `hook.post-tool.stdin` (a hook must
+  read standard input within 500ms), `skills.listed`, and session-end.
 - A TUI session is ended through its session-end hook, the way a user would
   end it.
+- Known issue: codex doesn't list skills from `~/.agents/skills` (fixed in
+  v0.29.3).

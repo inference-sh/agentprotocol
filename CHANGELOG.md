@@ -20,6 +20,8 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+## v0.29.5 (2026-12-01)
+
 ### Library
 
 - ACP `initialize` waits up to 5 minutes (`acp.DefaultInitTimeout`,

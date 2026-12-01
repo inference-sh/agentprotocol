@@ -5,6 +5,7 @@ import (
 	"context"
 	"encoding/json"
 	"io"
+	"strings"
 	"sync"
 	"testing"
 	"time"
@@ -649,6 +650,53 @@ func TestProtocolCallStillUsesTheShortBudget(t *testing.T) {
 		}
 	case <-time.After(3 * time.Second):
 		t.Fatal("protocol call did not time out")
+	}
+}
+
+// opencode answers initialize only after installing a plugin's dependencies,
+// which can take minutes: initialize waits for InitTimeout, not CallTimeout.
+func TestInitializeOutlastsTheCallBudget(t *testing.T) {
+	client, agent := newPair(t, acp.Handler{})
+	client.CallTimeout = 50 * time.Millisecond
+	client.InitTimeout = 5 * time.Second
+
+	done := make(chan error, 1)
+	go func() {
+		_, err := client.Initialize(context.Background())
+		done <- err
+	}()
+	req := agent.next()
+	time.Sleep(300 * time.Millisecond)
+	agent.reply(*req.ID, map[string]any{"protocolVersion": 1})
+
+	select {
+	case err := <-done:
+		if err != nil {
+			t.Fatalf("initialize timed out on the call budget: %v", err)
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("initialize never returned")
+	}
+}
+
+func TestInitializeStillTimesOut(t *testing.T) {
+	client, agent := newPair(t, acp.Handler{})
+	client.InitTimeout = 100 * time.Millisecond
+
+	done := make(chan error, 1)
+	go func() {
+		_, err := client.Initialize(context.Background())
+		done <- err
+	}()
+	agent.next() // never answered
+
+	select {
+	case err := <-done:
+		if err == nil || !strings.Contains(err.Error(), "timeout") {
+			t.Errorf("err = %v, want a timeout", err)
+		}
+	case <-time.After(3 * time.Second):
+		t.Fatal("initialize did not time out")
 	}
 }
 

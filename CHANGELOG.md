@@ -20,6 +20,13 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+### Library
+
+- ACP `initialize` waits up to 5 minutes (`acp.DefaultInitTimeout`,
+  `Client.InitTimeout`) instead of the 60-second call limit. opencode installs
+  a TypeScript plugin's dependencies before it answers, which took over three
+  minutes on CI runners on 2026-12-01.
+
 ## v0.29.4 (2026-11-30)
 
 ### Library

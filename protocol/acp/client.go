@@ -18,6 +18,13 @@ import (
 // return in well under this.
 const DefaultCallTimeout = 60 * time.Second
 
+// DefaultInitTimeout bounds initialize, which some agents answer only after
+// a first-start setup: opencode installs a TypeScript plugin's dependencies
+// into its config dir before it answers. That took 88s in the conformance
+// container and over three minutes on CI runners on 2026-12-01, with the same
+// opencode version that answered within seconds the night before.
+const DefaultInitTimeout = 5 * time.Minute
+
 // DefaultPromptTimeout is the default bound on a whole prompt: none.
 //
 // Every other call is protocol chatter whose duration is the agent's own
@@ -139,6 +146,8 @@ type Client struct {
 
 	// CallTimeout bounds a protocol call. Zero means DefaultCallTimeout.
 	CallTimeout time.Duration
+	// InitTimeout bounds initialize. Zero means DefaultInitTimeout.
+	InitTimeout time.Duration
 
 	// PromptTimeout bounds a whole prompt, whose duration belongs to the
 	// model rather than the protocol. Zero or negative means no bound (the
@@ -205,7 +214,11 @@ func (c *Client) Initialize(ctx context.Context) (json.RawMessage, error) {
 			FileSystem:         c.h.OnReadTextFile != nil || c.h.OnWriteTextFile != nil,
 		},
 	}
-	raw, err := c.Call(ctx, MethodInitialize, params)
+	budget := c.InitTimeout
+	if budget <= 0 {
+		budget = DefaultInitTimeout
+	}
+	raw, err := c.call(ctx, MethodInitialize, params, budget)
 	if err != nil {
 		return nil, err
 	}

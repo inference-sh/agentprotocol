@@ -32,11 +32,13 @@ update
 --approve-for-me
 --ask-for-approval
 --cd
+--cloud
 --config
 --dangerously-bypass-approvals-and-sandbox
 --dangerously-bypass-hook-trust
 --disable
 --enable
+--env
 --help
 --image
 --last

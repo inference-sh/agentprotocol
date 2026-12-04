@@ -39,11 +39,13 @@ read
 render
 say
 search
+secrets
 session
 setup
 sh
 share
 shell
+size-bench
 skill
 ssh
 stats
@@ -54,11 +56,13 @@ toks
 ttsr
 update
 usage
+wm-bench
 worktree
 zsh
 [flags]
 --add-dir
 --advisor
+--agent-name
 --alias
 --allow-home
 --api-key
@@ -98,6 +102,7 @@ zsh
 --no-tools
 --no-ui
 --offline
+--only-mcp
 --plan
 --plan-yolo
 --plan-yolo-into
@@ -115,6 +120,7 @@ zsh
 --resume
 --service-tier
 --session-dir
+--session-id
 --skills
 --slow
 --smol

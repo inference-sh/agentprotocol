@@ -38,6 +38,7 @@ workflow
 --available-tools
 --banner
 --bash-env
+--blind
 --choice
 --connect
 --context
@@ -55,6 +56,7 @@ workflow
 --enable-memory
 --excluded-tools
 --experimental
+--extension-preload
 --extension-sdk-path
 --fleet
 --help

@@ -20,6 +20,11 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+### Agents
+
+- kimi 2.9.0: the first-run trust dialog is now "Trust this project?"; the
+  interactive driver matches both it and the older "Trust this folder?".
+
 ## v0.29.5 (2026-12-01)
 
 ### Library

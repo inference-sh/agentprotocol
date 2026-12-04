@@ -902,8 +902,9 @@ export const Direct = async () => ({
 		HeadlessCmd:    []string{"kimi", "-p"},
 		InteractiveCmd: []string{"kimi"},
 		ExitCommand:    "/exit",
-		// "Trust this folder" is preselected; Enter confirms it.
-		OnboardingDismiss: []DismissAction{{Pattern: "Trust this folder?", Required: true}},
+		// "Trust this folder?" (2.9.0: "Trust this project?") preselects
+		// trusting; Enter confirms it.
+		OnboardingDismiss: []DismissAction{{Pattern: "Trust this ", Required: true}},
 		ACPCmd:            []string{"kimi", "acp"},
 		ACPImages:         true,
 		// `kimi acp` takes no --agent-file/--skills-dir; it discovers agent

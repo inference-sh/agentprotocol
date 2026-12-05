@@ -1,1655 +1,24 @@
 {
   "ingested": {
-    "agentprotocol Nightly 42956725835": "2026-11-11",
-    "agentprotocol Nightly 43152242605": "2026-11-12",
-    "agentprotocol Nightly 43362989456": "2026-11-13",
-    "agentprotocol Nightly 43454788852": "2026-11-13",
-    "agentprotocol Nightly 43554710043": "2026-11-14",
-    "agentprotocol Nightly 43675080572": "2026-11-15",
-    "agentprotocol Nightly 43801787154": "2026-11-16",
-    "agentprotocol Nightly 44014482364": "2026-11-17",
-    "agentprotocol Nightly 44079124745": "2026-11-17",
-    "agentprotocol Nightly 44234679823": "2026-11-18",
-    "agentprotocol Nightly 44455677419": "2026-11-19",
-    "agentprotocol Nightly 44671851715": "2026-11-20",
     "agentprotocol Nightly 44864182434": "2026-11-21",
     "agentprotocol Nightly 44983348684": "2026-11-22",
     "agentprotocol Nightly 45109542501": "2026-11-23",
     "agentprotocol Nightly 45323736354": "2026-11-24",
-    "agentprotocol Nightly 45544174960": "2026-11-25"
+    "agentprotocol Nightly 45544174960": "2026-11-25",
+    "agentprotocol Nightly 45752786005": "2026-11-26",
+    "agentprotocol Nightly 45937686117": "2026-11-27",
+    "agentprotocol Nightly 46105733940": "2026-11-28",
+    "agentprotocol Nightly 46223097940": "2026-11-29",
+    "agentprotocol Nightly 46350844581": "2026-11-30",
+    "agentprotocol Nightly 46429998020": "2026-11-30",
+    "agentprotocol Nightly 46573191414": "2026-12-01",
+    "agentprotocol Nightly 46807267544": "2026-12-02",
+    "agentprotocol Nightly 47032479273": "2026-12-03",
+    "agentprotocol Nightly 47263677097": "2026-12-04",
+    "agentprotocol Nightly 47476544852": "2026-12-05"
   },
   "versions": {
-    "1.0.77": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 11
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 11
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, belt hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 11
-      },
-      "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 11
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 11
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 11
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 11
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 11
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[acp, mock hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 11
-      },
-      "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 11
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 11
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 11
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 11
-      },
-      "[direct] acp/hook.post-tool": {
-        "pass": 11
-      },
-      "[direct] acp/hook.pre-tool": {
-        "pass": 11
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 11
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 11
-      },
-      "[direct] acp/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[direct] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[direct] acp/model": {
-        "pass": 11
-      },
-      "[direct] acp/requests": {
-        "pass": 11
-      },
-      "[direct] acp/streaming": {
-        "pass": 11
-      },
-      "[direct] binary": {
-        "pass": 11
-      },
-      "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[direct] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[direct] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[direct] hooks.install": {
-        "pass": 11
-      },
-      "[direct] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[direct] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[direct] session.answer": {
-        "pass": 11
-      },
-      "[direct] session.completed": {
-        "pass": 11
-      },
-      "[direct] session.start": {
-        "pass": 11
-      },
-      "[direct] skills": {
-        "pass": 11
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, belt hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 11
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 11
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 11
-      },
-      "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 11
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 11
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[headless, mock hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 11
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 11
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 11
-      },
-      "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 11
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 11
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 11
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 11
-      },
-      "[probes] acp/hook.post-tool": {
-        "pass": 11
-      },
-      "[probes] acp/hook.pre-tool": {
-        "pass": 11
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 11
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 11
-      },
-      "[probes] acp/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[probes] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[probes] acp/model": {
-        "pass": 11
-      },
-      "[probes] acp/requests": {
-        "pass": 11
-      },
-      "[probes] acp/streaming": {
-        "pass": 11
-      },
-      "[probes] binary": {
-        "pass": 11
-      },
-      "[probes] compact.context": {
-        "pass:summary": 11
-      },
-      "[probes] compact.run": {
-        "pass": 11
-      },
-      "[probes] deferred.armed": {
-        "pass": 11
-      },
-      "[probes] deferred.expanded": {
-        "pass:nothing-new": 11
-      },
-      "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[probes] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[probes] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[probes] hooks.install": {
-        "pass": 11
-      },
-      "[probes] images.declined": {
-        "pass": 11
-      },
-      "[probes] images.named": {
-        "pass": 11
-      },
-      "[probes] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[probes] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[probes] resume.context": {
-        "pass": 11
-      },
-      "[probes] resume.load": {
-        "pass": 11
-      },
-      "[probes] resume.replay": {
-        "pass": 11
-      },
-      "[probes] seed.appended": {
-        "pass": 11
-      },
-      "[probes] seed.hand-built": {
-        "pass": 11
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 11
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 11
-      },
-      "[probes] seedkinds.compaction.history": {
-        "pass": 11
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 11
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 11
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 11
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 11
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 11
-      },
-      "[probes] seedkinds.reasoning": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "pass": 11
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 11
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 11
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 11
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 11
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 11
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 11
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 11
-      },
-      "[probes] seedkinds.tool-image": {
-        "finding:not-given": 11
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 11
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 11
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 11
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 11
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 11
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 11
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 11
-      },
-      "[probes] session.answer": {
-        "pass": 11
-      },
-      "[probes] session.completed": {
-        "pass": 11
-      },
-      "[probes] session.start": {
-        "pass": 11
-      },
-      "[probes] skills": {
-        "pass": 11
-      },
-      "[probes] transcript": {
-        "pass": 11
-      },
-      "[probes] turn": {
-        "pass": 88
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 11
-      },
-      "[probes] usage.context": {
-        "finding:window-only": 11
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 11
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 11
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 11
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 11
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "pass": 11
-      },
-      "[resume-kill] acp/hook.pre-tool": {
-        "pass": 11
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 11
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 11
-      },
-      "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 11
-      },
-      "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[resume-kill] acp/model": {
-        "pass": 11
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 11
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 11
-      },
-      "[resume-kill] binary": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_MODELS_BASE_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.GROK_XAI_API_BASE_URL": {
-        "pass": 11
-      },
-      "[resume-kill] env.XAI_API_KEY": {
-        "pass": 11
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 11
-      },
-      "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 11
-      },
-      "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 11
-      },
-      "[resume-kill] resume.context": {
-        "pass": 11
-      },
-      "[resume-kill] resume.load": {
-        "pass": 11
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 11
-      },
-      "[resume-kill] session.answer": {
-        "pass": 11
-      },
-      "[resume-kill] session.completed": {
-        "pass": 11
-      },
-      "[resume-kill] session.start": {
-        "pass": 11
-      },
-      "[resume-kill] skills": {
-        "pass": 11
-      },
-      "[surface] binary": {
-        "pass": 11
-      }
-    },
-    "1.0.88": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 3
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 3
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, belt hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 3
-      },
-      "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 3
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 3
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 3
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 3
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 3
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[acp, mock hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 3
-      },
-      "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 3
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 3
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 3
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 3
-      },
-      "[direct] acp/hook.post-tool": {
-        "pass": 3
-      },
-      "[direct] acp/hook.pre-tool": {
-        "pass": 3
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 3
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 3
-      },
-      "[direct] acp/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[direct] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[direct] acp/model": {
-        "pass": 3
-      },
-      "[direct] acp/requests": {
-        "pass": 3
-      },
-      "[direct] acp/streaming": {
-        "pass": 3
-      },
-      "[direct] binary": {
-        "pass": 3
-      },
-      "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[direct] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[direct] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[direct] hooks.install": {
-        "pass": 3
-      },
-      "[direct] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[direct] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[direct] session.answer": {
-        "pass": 3
-      },
-      "[direct] session.completed": {
-        "pass": 3
-      },
-      "[direct] session.start": {
-        "pass": 3
-      },
-      "[direct] skills": {
-        "pass": 3
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, belt hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 3
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 3
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 3
-      },
-      "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 3
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 3
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[headless, mock hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 3
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 3
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 3
-      },
-      "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 3
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 3
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 3
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 3
-      },
-      "[probes] acp/hook.post-tool": {
-        "pass": 3
-      },
-      "[probes] acp/hook.pre-tool": {
-        "pass": 3
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 3
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 3
-      },
-      "[probes] acp/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[probes] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[probes] acp/model": {
-        "pass": 3
-      },
-      "[probes] acp/requests": {
-        "pass": 3
-      },
-      "[probes] acp/streaming": {
-        "pass": 3
-      },
-      "[probes] binary": {
-        "pass": 3
-      },
-      "[probes] compact.context": {
-        "pass:summary": 3
-      },
-      "[probes] compact.run": {
-        "pass": 3
-      },
-      "[probes] deferred.armed": {
-        "pass": 3
-      },
-      "[probes] deferred.expanded": {
-        "pass:nothing-new": 3
-      },
-      "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[probes] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[probes] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[probes] hooks.install": {
-        "pass": 3
-      },
-      "[probes] images.declined": {
-        "pass": 3
-      },
-      "[probes] images.named": {
-        "pass": 3
-      },
-      "[probes] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[probes] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[probes] resume.context": {
-        "pass": 3
-      },
-      "[probes] resume.load": {
-        "pass": 3
-      },
-      "[probes] resume.replay": {
-        "pass": 3
-      },
-      "[probes] seed.appended": {
-        "pass": 3
-      },
-      "[probes] seed.hand-built": {
-        "pass": 3
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 3
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 3
-      },
-      "[probes] seedkinds.compaction.history": {
-        "pass": 3
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 3
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 3
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 3
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 3
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 3
-      },
-      "[probes] seedkinds.reasoning": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "pass": 3
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 3
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 3
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 3
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 3
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 3
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 3
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 3
-      },
-      "[probes] seedkinds.tool-image": {
-        "finding:not-given": 3
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 3
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 3
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 3
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 3
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 3
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 3
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 3
-      },
-      "[probes] session.answer": {
-        "pass": 3
-      },
-      "[probes] session.completed": {
-        "pass": 3
-      },
-      "[probes] session.start": {
-        "pass": 3
-      },
-      "[probes] skills": {
-        "pass": 3
-      },
-      "[probes] transcript": {
-        "pass": 3
-      },
-      "[probes] turn": {
-        "pass": 24
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 3
-      },
-      "[probes] usage.context": {
-        "finding:window-only": 3
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 3
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 3
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 3
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 3
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "pass": 3
-      },
-      "[resume-kill] acp/hook.pre-tool": {
-        "pass": 3
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 3
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 3
-      },
-      "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 3
-      },
-      "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[resume-kill] acp/model": {
-        "pass": 3
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 3
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 3
-      },
-      "[resume-kill] binary": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_MODELS_BASE_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.GROK_XAI_API_BASE_URL": {
-        "pass": 3
-      },
-      "[resume-kill] env.XAI_API_KEY": {
-        "pass": 3
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 3
-      },
-      "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 3
-      },
-      "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 3
-      },
-      "[resume-kill] resume.context": {
-        "pass": 3
-      },
-      "[resume-kill] resume.load": {
-        "pass": 3
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 3
-      },
-      "[resume-kill] session.answer": {
-        "pass": 3
-      },
-      "[resume-kill] session.completed": {
-        "pass": 3
-      },
-      "[resume-kill] session.start": {
-        "pass": 3
-      },
-      "[resume-kill] skills": {
-        "pass": 3
-      },
-      "[surface] binary": {
-        "pass": 3
-      }
-    },
-    "1.0.89": {
+    "1.0.100": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "pass": 2
       },
@@ -1662,10 +31,16 @@
       "[acp, belt hooks] acp/belt-hook.stop": {
         "pass": 2
       },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 2
+      },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
         "pass": 2
       },
       "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/isolation": {
         "pass": 2
       },
       "[acp, belt hooks] acp/model": {
@@ -1674,7 +49,13 @@
       "[acp, belt hooks] acp/requests": {
         "pass": 2
       },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 2
+      },
       "[acp, belt hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, belt hooks] binary": {
@@ -1725,6 +106,15 @@
       "[acp, belt hooks] skills": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/hook.post-tool": {
         "pass": 2
       },
@@ -1743,13 +133,22 @@
       "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/model": {
         "pass": 2
       },
       "[acp, mock hooks] acp/requests": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, mock hooks] binary": {
@@ -1800,6 +199,15 @@
       "[acp, mock hooks] skills": {
         "pass": 2
       },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[direct] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 2
+      },
       "[direct] acp/hook.post-tool": {
         "pass": 2
       },
@@ -1818,13 +226,22 @@
       "[direct] acp/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[direct] acp/isolation": {
+        "pass": 2
+      },
       "[direct] acp/model": {
         "pass": 2
       },
       "[direct] acp/requests": {
         "pass": 2
       },
+      "[direct] acp/skills.listed": {
+        "pass": 2
+      },
       "[direct] acp/streaming": {
+        "pass": 2
+      },
+      "[direct] acp/tool-names": {
         "pass": 2
       },
       "[direct] binary": {
@@ -1914,10 +331,16 @@
       "[headless, belt hooks] headless/belt-hook.stop": {
         "pass": 2
       },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 2
+      },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
         "pass": 2
       },
       "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/isolation": {
         "pass": 2
       },
       "[headless, belt hooks] headless/model": {
@@ -1926,7 +349,13 @@
       "[headless, belt hooks] headless/requests": {
         "pass": 2
       },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 2
+      },
       "[headless, belt hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, belt hooks] hooks.install": {
@@ -1971,6 +400,15 @@
       "[headless, mock hooks] env.XAI_API_KEY": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/hook.post-tool": {
         "pass": 2
       },
@@ -1989,13 +427,22 @@
       "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/model": {
         "pass": 2
       },
       "[headless, mock hooks] headless/requests": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, mock hooks] hooks.install": {
@@ -2061,10 +508,16 @@
       "[interactive, belt hooks] interactive/belt-hook.stop": {
         "pass": 2
       },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 2
+      },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
         "pass": 2
       },
       "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/isolation": {
         "pass": 2
       },
       "[interactive, belt hooks] interactive/model": {
@@ -2073,7 +526,13 @@
       "[interactive, belt hooks] interactive/requests": {
         "pass": 2
       },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 2
+      },
       "[interactive, belt hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
         "pass": 2
       },
       "[interactive, belt hooks] skills": {
@@ -2121,6 +580,15 @@
       "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/hook.post-tool": {
         "pass": 2
       },
@@ -2139,13 +607,22 @@
       "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/model": {
         "pass": 2
       },
       "[interactive, mock hooks] interactive/requests": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
         "pass": 2
       },
       "[interactive, mock hooks] skills": {
@@ -2155,6 +632,18 @@
         "pass": 2
       },
       "[interactive, mock hooks] tui.start": {
+        "pass": 2
+      },
+      "[probes] *": {
+        "pass": 18
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[probes] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[probes] acp/cache-prefix": {
         "pass": 2
       },
       "[probes] acp/hook.post-tool": {
@@ -2175,13 +664,22 @@
       "[probes] acp/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[probes] acp/isolation": {
+        "pass": 2
+      },
       "[probes] acp/model": {
         "pass": 2
       },
       "[probes] acp/requests": {
         "pass": 2
       },
+      "[probes] acp/skills.listed": {
+        "pass": 2
+      },
       "[probes] acp/streaming": {
+        "pass": 2
+      },
+      "[probes] acp/tool-names": {
         "pass": 2
       },
       "[probes] binary": {
@@ -2236,6 +734,21 @@
         "pass": 2
       },
       "[probes] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 2
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 2
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 2
+      },
+      "[probes] plugin.setup": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall.leftovers": {
         "pass": 2
       },
       "[probes] resume.context": {
@@ -2352,11 +865,17 @@
       "[probes] skills": {
         "pass": 2
       },
-      "[probes] transcript": {
+      "[probes] skills.reinstall": {
         "pass": 2
       },
-      "[probes] turn": {
-        "pass": 16
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 2
+      },
+      "[probes] skills.unlisted": {
+        "pass": 2
+      },
+      "[probes] transcript": {
+        "pass": 2
       },
       "[probes] usage.account": {
         "finding:not-reported": 2
@@ -2376,6 +895,39 @@
       "[probes] usage.turn": {
         "finding:not-reported": 2
       },
+      "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": {
+        "pass": 2
+      },
+      "[probes] ~usage: grok outside a session reports authenticated, subscription": {
+        "pass": 2
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[resume-kill] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 2
+      },
       "[resume-kill] acp/hook.post-tool": {
         "pass": 2
       },
@@ -2394,13 +946,22 @@
       "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
         "pass": 2
       },
+      "[resume-kill] acp/isolation": {
+        "pass": 2
+      },
       "[resume-kill] acp/model": {
         "pass": 2
       },
       "[resume-kill] acp/requests": {
         "pass": 2
       },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 2
+      },
       "[resume-kill] acp/streaming": {
+        "pass": 2
+      },
+      "[resume-kill] acp/tool-names": {
         "pass": 2
       },
       "[resume-kill] binary": {
@@ -2464,882 +1025,4035 @@
         "pass": 2
       }
     },
-    "1.0.92": {
+    "1.0.104": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 5
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 1
       },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
       },
       "[acp, belt hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] session.start": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, belt hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
       },
       "[acp, mock hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] session.start": {
-        "pass": 5
+        "pass": 1
       },
       "[acp, mock hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 1
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
       },
       "[direct] acp/model": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] acp/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[direct] acp/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
       },
       "[direct] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] session.answer": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] session.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] session.start": {
-        "pass": 5
+        "pass": 1
       },
       "[direct] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 5
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 1
       },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, belt hooks] turn": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[headless, mock hooks] turn": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 5
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
       },
       "[interactive, belt hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
       },
       "[interactive, mock hooks] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 5
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 9
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[probes] acp/cache-prefix": {
+        "pass": 1
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
       },
       "[probes] acp/model": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] acp/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[probes] acp/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
       },
       "[probes] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] compact.context": {
-        "pass:summary": 5
+        "pass:summary": 1
       },
       "[probes] compact.run": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] deferred.armed": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] deferred.expanded": {
-        "pass:nothing-new": 5
+        "pass:nothing-new": 1
       },
       "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] images.declined": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] images.named": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
       },
       "[probes] resume.context": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] resume.load": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] resume.replay": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seed.appended": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seed.hand-built": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 5
+        "pass:as-image": 1
       },
       "[probes] seedkinds.first user message": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 5
+        "pass:as-image": 1
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 5
+        "pass:as-image": 1
       },
       "[probes] seedkinds.reasoning": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.tool result": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.tool-image": {
-        "finding:not-given": 5
+        "finding:not-given": 1
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 5
+        "pass:sent": 1
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 5
+        "pass:sent": 1
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 5
+        "pass:as-text": 1
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 5
+        "pass:as-image": 1
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 5
+        "finding:not-kept": 1
       },
       "[probes] session.answer": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] session.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] session.start": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] skills": {
-        "pass": 5
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
       },
       "[probes] transcript": {
-        "pass": 5
-      },
-      "[probes] turn": {
-        "pass": 40
+        "pass": 1
       },
       "[probes] usage.account": {
-        "finding:not-reported": 5
+        "finding:not-reported": 1
       },
       "[probes] usage.context": {
-        "finding:window-only": 5
+        "finding:window-only": 1
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 5
+        "finding:not-reported": 1
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 5
+        "pass:unsupported": 1
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 5
+        "pass": 1
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 5
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: grok outside a session reports authenticated, subscription": {
+        "pass": 1
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 3
+        "pass": 1
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 3
+        "pass": 1
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 1
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
       },
       "[resume-kill] acp/model": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/requests": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 3
+        "pass": 1
       },
       "[resume-kill] acp/streaming": {
-        "pass": 5
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
       },
       "[resume-kill] binary": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_MODELS_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.GROK_XAI_API_BASE_URL": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] env.XAI_API_KEY": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] hooks.install": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] resume.context": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] resume.load": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] resume.replay": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] session.answer": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] session.completed": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] session.start": {
-        "pass": 5
+        "pass": 1
       },
       "[resume-kill] skills": {
-        "pass": 5
+        "pass": 1
       },
       "[surface] binary": {
-        "pass": 5
+        "pass": 1
+      }
+    },
+    "1.0.92": {
+      "[acp, belt hooks] acp/belt-hook.post-tool": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/belt-hook.pre-tool": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 4
+      },
+      "[acp, belt hooks] acp/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 4
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 9
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 11
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 4
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, belt hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 11
+      },
+      "[acp, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 11
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 11
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 11
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 4
+      },
+      "[acp, mock hooks] acp/hook.post-tool": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/hook.pre-tool": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 4
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 9
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 11
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 4
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[acp, mock hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 11
+      },
+      "[acp, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 11
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 11
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 11
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 11
+      },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[direct] acp/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 4
+      },
+      "[direct] acp/hook.post-tool": {
+        "pass": 11
+      },
+      "[direct] acp/hook.pre-tool": {
+        "pass": 11
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 11
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 11
+      },
+      "[direct] acp/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[direct] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[direct] acp/isolation": {
+        "pass": 4
+      },
+      "[direct] acp/model": {
+        "pass": 11
+      },
+      "[direct] acp/requests": {
+        "pass": 11
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 9
+      },
+      "[direct] acp/streaming": {
+        "pass": 11
+      },
+      "[direct] acp/tool-names": {
+        "pass": 4
+      },
+      "[direct] binary": {
+        "pass": 11
+      },
+      "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[direct] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[direct] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[direct] hooks.install": {
+        "pass": 11
+      },
+      "[direct] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[direct] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[direct] session.answer": {
+        "pass": 11
+      },
+      "[direct] session.completed": {
+        "pass": 11
+      },
+      "[direct] session.start": {
+        "pass": 11
+      },
+      "[direct] skills": {
+        "pass": 11
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, belt hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/belt-hook.post-tool": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/belt-hook.pre-tool": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 4
+      },
+      "[headless, belt hooks] headless/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 4
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 9
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 11
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 4
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 11
+      },
+      "[headless, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 11
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 11
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[headless, mock hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 4
+      },
+      "[headless, mock hooks] headless/hook.post-tool": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/hook.pre-tool": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 4
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 9
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 11
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 4
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 11
+      },
+      "[headless, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 11
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 4
+      },
+      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 4
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 9
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 4
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 11
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 4
+      },
+      "[interactive, mock hooks] interactive/hook.post-tool": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/hook.pre-tool": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 4
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 9
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 4
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 11
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 11
+      },
+      "[probes] *": {
+        "pass": 36
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[probes] acp/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[probes] acp/cache-prefix": {
+        "pass": 4
+      },
+      "[probes] acp/hook.post-tool": {
+        "pass": 11
+      },
+      "[probes] acp/hook.pre-tool": {
+        "pass": 11
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 11
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 11
+      },
+      "[probes] acp/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[probes] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[probes] acp/isolation": {
+        "pass": 4
+      },
+      "[probes] acp/model": {
+        "pass": 11
+      },
+      "[probes] acp/requests": {
+        "pass": 11
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 9
+      },
+      "[probes] acp/streaming": {
+        "pass": 11
+      },
+      "[probes] acp/tool-names": {
+        "pass": 4
+      },
+      "[probes] binary": {
+        "pass": 11
+      },
+      "[probes] compact.context": {
+        "pass:summary": 11
+      },
+      "[probes] compact.run": {
+        "pass": 11
+      },
+      "[probes] deferred.armed": {
+        "pass": 11
+      },
+      "[probes] deferred.expanded": {
+        "pass:nothing-new": 11
+      },
+      "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[probes] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[probes] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[probes] hooks.install": {
+        "pass": 11
+      },
+      "[probes] images.declined": {
+        "pass": 11
+      },
+      "[probes] images.named": {
+        "pass": 11
+      },
+      "[probes] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[probes] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 4
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 4
+      },
+      "[probes] plugin.setup": {
+        "pass": 4
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 4
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 4
+      },
+      "[probes] resume.context": {
+        "pass": 11
+      },
+      "[probes] resume.load": {
+        "pass": 11
+      },
+      "[probes] resume.replay": {
+        "pass": 11
+      },
+      "[probes] seed.appended": {
+        "pass": 11
+      },
+      "[probes] seed.hand-built": {
+        "pass": 11
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 11
+      },
+      "[probes] seedkinds.compaction.context": {
+        "pass": 11
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 11
+      },
+      "[probes] seedkinds.compaction.request": {
+        "pass": 11
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 11
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 11
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 11
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 11
+      },
+      "[probes] seedkinds.reasoning": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 11
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "pass": 11
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 11
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 11
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 11
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 11
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 11
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 11
+      },
+      "[probes] seedkinds.tool-image": {
+        "finding:not-given": 11
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 11
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 11
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 11
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 11
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 11
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 11
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "finding:not-kept": 11
+      },
+      "[probes] session.answer": {
+        "pass": 11
+      },
+      "[probes] session.completed": {
+        "pass": 11
+      },
+      "[probes] session.start": {
+        "pass": 11
+      },
+      "[probes] skills": {
+        "pass": 11
+      },
+      "[probes] skills.reinstall": {
+        "pass": 4
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 4
+      },
+      "[probes] skills.unlisted": {
+        "pass": 4
+      },
+      "[probes] transcript": {
+        "pass": 11
+      },
+      "[probes] turn": {
+        "pass": 56
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 11
+      },
+      "[probes] usage.context": {
+        "finding:window-only": 11
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 11
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 11
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 11
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 11
+      },
+      "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 4
+      },
+      "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": {
+        "pass": 4
+      },
+      "[probes] ~usage: grok outside a session reports authenticated, subscription": {
+        "pass": 4
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 9
+      },
+      "[resume-kill] acp/-hook.pre-tool.stdin": {
+        "pass": 9
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 4
+      },
+      "[resume-kill] acp/hook.post-tool": {
+        "pass": 11
+      },
+      "[resume-kill] acp/hook.pre-tool": {
+        "pass": 11
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 11
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 11
+      },
+      "[resume-kill] acp/instructions../AGENTS.md": {
+        "pass": 11
+      },
+      "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 4
+      },
+      "[resume-kill] acp/model": {
+        "pass": 11
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 11
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 9
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 11
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 4
+      },
+      "[resume-kill] binary": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_MODELS_BASE_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.GROK_XAI_API_BASE_URL": {
+        "pass": 11
+      },
+      "[resume-kill] env.XAI_API_KEY": {
+        "pass": 11
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 11
+      },
+      "[resume-kill] instructions.written../AGENTS.md": {
+        "pass": 11
+      },
+      "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 11
+      },
+      "[resume-kill] resume.context": {
+        "pass": 11
+      },
+      "[resume-kill] resume.load": {
+        "pass": 11
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 11
+      },
+      "[resume-kill] session.answer": {
+        "pass": 11
+      },
+      "[resume-kill] session.completed": {
+        "pass": 11
+      },
+      "[resume-kill] session.start": {
+        "pass": 11
+      },
+      "[resume-kill] skills": {
+        "pass": 11
+      },
+      "[surface] binary": {
+        "pass": 11
+      }
+    },
+    "1.0.97": {
+      "[acp, belt hooks] acp/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 1
+      },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[direct] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[direct] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[direct] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 1
+      },
+      "[direct] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
+      "[direct] acp/model": {
+        "pass": 1
+      },
+      "[direct] acp/requests": {
+        "pass": 1
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 1
+      },
+      "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
+      },
+      "[direct] binary": {
+        "pass": 1
+      },
+      "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[direct] hooks.install": {
+        "pass": 1
+      },
+      "[direct] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] session.answer": {
+        "pass": 1
+      },
+      "[direct] session.completed": {
+        "pass": 1
+      },
+      "[direct] session.start": {
+        "pass": 1
+      },
+      "[direct] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 1
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.pre-tool": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 1
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.pre-tool": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 9
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[probes] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[probes] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[probes] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[probes] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 1
+      },
+      "[probes] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
+      "[probes] acp/model": {
+        "pass": 1
+      },
+      "[probes] acp/requests": {
+        "pass": 1
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 1
+      },
+      "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
+      },
+      "[probes] binary": {
+        "pass": 1
+      },
+      "[probes] compact.context": {
+        "pass:summary": 1
+      },
+      "[probes] compact.run": {
+        "pass": 1
+      },
+      "[probes] deferred.armed": {
+        "pass": 1
+      },
+      "[probes] deferred.expanded": {
+        "pass:nothing-new": 1
+      },
+      "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[probes] hooks.install": {
+        "pass": 1
+      },
+      "[probes] images.declined": {
+        "pass": 1
+      },
+      "[probes] images.named": {
+        "pass": 1
+      },
+      "[probes] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
+      },
+      "[probes] resume.context": {
+        "pass": 1
+      },
+      "[probes] resume.load": {
+        "pass": 1
+      },
+      "[probes] resume.replay": {
+        "pass": 1
+      },
+      "[probes] seed.appended": {
+        "pass": 1
+      },
+      "[probes] seed.hand-built": {
+        "pass": 1
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.reasoning": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-image": {
+        "finding:not-given": 1
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 1
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "finding:not-kept": 1
+      },
+      "[probes] session.answer": {
+        "pass": 1
+      },
+      "[probes] session.completed": {
+        "pass": 1
+      },
+      "[probes] session.start": {
+        "pass": 1
+      },
+      "[probes] skills": {
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.context": {
+        "finding:window-only": 1
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 1
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 1
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: grok outside a session reports authenticated, subscription": {
+        "pass": 1
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[resume-kill] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
+      "[resume-kill] acp/model": {
+        "pass": 1
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 1
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 1
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
+      },
+      "[resume-kill] binary": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] resume.context": {
+        "pass": 1
+      },
+      "[resume-kill] resume.load": {
+        "pass": 1
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 1
+      },
+      "[resume-kill] session.answer": {
+        "pass": 1
+      },
+      "[resume-kill] session.completed": {
+        "pass": 1
+      },
+      "[resume-kill] session.start": {
+        "pass": 1
+      },
+      "[resume-kill] skills": {
+        "pass": 1
+      },
+      "[surface] binary": {
+        "pass": 1
+      }
+    },
+    "1.0.98": {
+      "[acp, belt hooks] acp/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 1
+      },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[direct] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[direct] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[direct] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 1
+      },
+      "[direct] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
+      "[direct] acp/model": {
+        "pass": 1
+      },
+      "[direct] acp/requests": {
+        "pass": 1
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 1
+      },
+      "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
+      },
+      "[direct] binary": {
+        "pass": 1
+      },
+      "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[direct] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[direct] hooks.install": {
+        "pass": 1
+      },
+      "[direct] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[direct] session.answer": {
+        "pass": 1
+      },
+      "[direct] session.completed": {
+        "pass": 1
+      },
+      "[direct] session.start": {
+        "pass": 1
+      },
+      "[direct] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 1
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.pre-tool": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 1
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.pre-tool": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 9
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[probes] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[probes] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[probes] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[probes] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 1
+      },
+      "[probes] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
+      "[probes] acp/model": {
+        "pass": 1
+      },
+      "[probes] acp/requests": {
+        "pass": 1
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 1
+      },
+      "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
+      },
+      "[probes] binary": {
+        "pass": 1
+      },
+      "[probes] compact.context": {
+        "pass:summary": 1
+      },
+      "[probes] compact.run": {
+        "pass": 1
+      },
+      "[probes] deferred.armed": {
+        "pass": 1
+      },
+      "[probes] deferred.expanded": {
+        "pass:nothing-new": 1
+      },
+      "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[probes] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[probes] hooks.install": {
+        "pass": 1
+      },
+      "[probes] images.declined": {
+        "pass": 1
+      },
+      "[probes] images.named": {
+        "pass": 1
+      },
+      "[probes] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
+      },
+      "[probes] resume.context": {
+        "pass": 1
+      },
+      "[probes] resume.load": {
+        "pass": 1
+      },
+      "[probes] resume.replay": {
+        "pass": 1
+      },
+      "[probes] seed.appended": {
+        "pass": 1
+      },
+      "[probes] seed.hand-built": {
+        "pass": 1
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.reasoning": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-image": {
+        "finding:not-given": 1
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 1
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "finding:not-kept": 1
+      },
+      "[probes] session.answer": {
+        "pass": 1
+      },
+      "[probes] session.completed": {
+        "pass": 1
+      },
+      "[probes] session.start": {
+        "pass": 1
+      },
+      "[probes] skills": {
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.context": {
+        "finding:window-only": 1
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 1
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 1
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: grok outside a session reports authenticated, subscription": {
+        "pass": 1
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[resume-kill] acp/-hook.pre-tool.stdin": {
+        "pass": 1
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.pre-tool": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions../AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
+      "[resume-kill] acp/model": {
+        "pass": 1
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 1
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 1
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
+      },
+      "[resume-kill] binary": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_FEEDBACK_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_MANAGED_CONFIG_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_MODELS_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_TRACE_UPLOAD_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GROK_XAI_API_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] env.XAI_API_KEY": {
+        "pass": 1
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written../AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written.~/.grok/AGENTS.md": {
+        "pass": 1
+      },
+      "[resume-kill] resume.context": {
+        "pass": 1
+      },
+      "[resume-kill] resume.load": {
+        "pass": 1
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 1
+      },
+      "[resume-kill] session.answer": {
+        "pass": 1
+      },
+      "[resume-kill] session.completed": {
+        "pass": 1
+      },
+      "[resume-kill] session.start": {
+        "pass": 1
+      },
+      "[resume-kill] skills": {
+        "pass": 1
+      },
+      "[surface] binary": {
+        "pass": 1
       }
     }
   }

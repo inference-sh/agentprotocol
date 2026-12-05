@@ -148,27 +148,35 @@ func fakeACPAgent(t *testing.T, replyToPrompt bool, opts ...func(*fakeAgentOpts)
       printf '%s\n' '{"jsonrpc":"2.0","method":"session/update","params":{"sessionId":"s1","update":{"sessionUpdate":"agent_message_chunk","content":{"type":"text","text":"CODENAME-OK"}}}}'
       printf '%s\n' '{"jsonrpc":"2.0","method":"session/update","params":{"sessionId":"s1","update":{"sessionUpdate":"turn_complete"}}}'
 `
+	end := ""
+	if replyToPrompt {
+		end = `      printf '{"jsonrpc":"2.0","id":%s,"result":{"stopReason":"end_turn"}}\n' "$id"
+`
+	}
+	load := ""
 	if cfg.askPermission {
+		// Like a real agent, it streams while the request is open and ends the
+		// turn only once the request is answered: the driver cancels a request
+		// still open when its turn ends.
 		options := cfg.options
 		if options == "" {
 			options = `[{"optionId":"no","kind":"reject_once"},{"optionId":"once","kind":"allow_once"}]`
 		}
-		ask := `      printf '%s\n' '{"jsonrpc":"2.0","id":9001,"method":"session/request_permission","params":{"sessionId":"s1","toolCall":{"toolCallId":"tc-1","title":"Read README.md"},"options":` + options + `}}'
-`
 		prompt = `      id=$(printf '%s' "$line" | sed -n 's/.*"id":\([0-9]*\).*/\1/p')
-` + ask + strings.TrimPrefix(prompt, `      id=$(printf '%s' "$line" | sed -n 's/.*"id":\([0-9]*\).*/\1/p')
-`)
-	}
-	if replyToPrompt {
-		prompt += `      printf '{"jsonrpc":"2.0","id":%s,"result":{"stopReason":"end_turn"}}\n' "$id"
+      printf '%s\n' '{"jsonrpc":"2.0","id":9001,"method":"session/request_permission","params":{"sessionId":"s1","toolCall":{"toolCallId":"tc-1","title":"Read README.md"},"options":` + options + `}}'
+      printf '%s\n' '{"jsonrpc":"2.0","method":"session/update","params":{"sessionId":"s1","update":{"sessionUpdate":"agent_message_chunk","content":{"type":"text","text":"CODENAME-OK"}}}}'
 `
-	}
-	load := ""
-	if cfg.replies != "" {
+		record := ""
+		if cfg.replies != "" {
+			record = `      printf '%s\n' "$line" >> ` + cfg.replies + `
+`
+		}
 		load += `    *'"id":9001'*)
-      printf '%s\n' "$line" >> ` + cfg.replies + `
-      ;;
+` + record + `      printf '%s\n' '{"jsonrpc":"2.0","method":"session/update","params":{"sessionId":"s1","update":{"sessionUpdate":"turn_complete"}}}'
+` + end + `      ;;
 `
+	} else {
+		prompt += end
 	}
 	if cfg.refuseLoadOnce != "" {
 		load += `    *'"method":"session/load"'*)

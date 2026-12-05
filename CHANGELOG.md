@@ -20,6 +20,14 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+### Library
+
+- ACP driver: a permission request still waiting on a person is answered
+  `cancelled` when the session is interrupted or its turn ends, and the caller
+  gets its `approval.resolved`. Before, it stayed parked until the session
+  closed, and an agent that waits for that answer could hang on interrupt. Two
+  requests sharing a tool-call id now stay separate (`call_x`, `call_x#1`).
+
 ### Agents
 
 - kimi 2.9.0: the first-run trust dialog is now "Trust this project?"; the

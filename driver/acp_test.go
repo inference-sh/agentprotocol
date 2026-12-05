@@ -247,8 +247,16 @@ func TestInterruptCancelsAParkedApproval(t *testing.T) {
 	// turn; the driver must cancel that request, so the agent receives its
 	// cancelled response and the onPermission goroutine returns, and must tell
 	// the caller the approval was cancelled, rather than leaving it dangling
-	// until the session is torn down.
-	b := backendRunning(t, "permission-cancel")
+	// until the session is torn down. Two agents: one ends the turn on cancel
+	// alone, one waits for the cancelled answer first, which only an interrupt
+	// that answers parked requests itself can give.
+	for _, script := range []string{"permission-cancel", "permission-cancel-wait"} {
+		t.Run(script, func(t *testing.T) { interruptCancelsAParkedApproval(t, script) })
+	}
+}
+
+func interruptCancelsAParkedApproval(t *testing.T, script string) {
+	b := backendRunning(t, script)
 	sess, err := b.Open(context.Background(), driver.SessionConfig{
 		RunID: "run_1", ChatID: "chat_1", WorkDir: t.TempDir(),
 	})
@@ -1006,7 +1014,7 @@ func runFakeAgent(script string) {
 				continue
 			}
 
-			if script == "permission" || script == "permission-cancel" {
+			if script == "permission" || script == "permission-cancel" || script == "permission-cancel-wait" {
 				pendingPrompt = *msg.ID
 				send(map[string]any{
 					"jsonrpc": "2.0",
@@ -1079,16 +1087,22 @@ func runFakeAgent(script string) {
 			}
 
 		case msg.IsResponse() && msg.ID != nil && *msg.ID == 9001:
-			if script == "permission-cancel" {
-				// The driver cancelled the open request after the turn ended.
-				// Echo the outcome it sent so the test can confirm the cancel
-				// reached the agent over the wire, not only the event stream.
+			if script == "permission-cancel" || script == "permission-cancel-wait" {
+				// The driver cancelled the open request. Echo the outcome it
+				// sent so the test can confirm the cancel reached the agent over
+				// the wire, not only the event stream.
 				var res acp.PermissionResponse
 				_ = json.Unmarshal(msg.Result, &res)
 				update(acp.SessionUpdate{
 					Kind:    acp.UpdateKindAgentMessageChunk,
 					Content: json.RawMessage(`{"type":"text","text":"wire-outcome:` + res.Outcome.Outcome + `"}`),
 				})
+				if script == "permission-cancel-wait" && pendingPrompt != 0 {
+					// This agent ends the cancelled turn only once its open
+					// permission request is answered.
+					reply(pendingPrompt, map[string]any{"stopReason": "cancelled"})
+					pendingPrompt = 0
+				}
 				continue
 			}
 			// The permission answer came back; finish the turn, naming the
@@ -1119,9 +1133,9 @@ func runFakeAgent(script string) {
 			os.Exit(0)
 
 		case msg.Method == acp.MethodSessionCancel:
-			// A spec-conformant agent abandons its open permission request and
-			// ends the turn on cancel; cancelling the request itself is the
-			// client's job.
+			// This agent abandons its open permission request and ends the turn
+			// on cancel; cancelling the request itself is the client's job.
+			// permission-cancel-wait instead waits for that answer.
 			if script == "permission-cancel" && pendingPrompt != 0 {
 				reply(pendingPrompt, map[string]any{"stopReason": "cancelled"})
 				pendingPrompt = 0

@@ -628,8 +628,17 @@ func isWork(u acp.SessionUpdate) bool {
 	return acp.IsConversation(u) || u.Kind == acp.UpdateKindPlan || acp.IsTurnDone(u)
 }
 
+// Interrupt sends session/cancel, then answers every parked request with
+// cancelled, as ACP asks of the client: an agent may wait for those answers
+// before it ends the turn, so leaving them to the turn-end sweep could hang.
 func (s *acpSession) Interrupt(ctx context.Context) error {
-	return s.proc.Cancel(ctx)
+	err := s.proc.Cancel(ctx)
+	s.mu.Lock()
+	if s.turns > 0 {
+		s.cancelParkedLocked("interrupted")
+	}
+	s.mu.Unlock()
+	return err
 }
 
 // Resolve answers a parked permission request.

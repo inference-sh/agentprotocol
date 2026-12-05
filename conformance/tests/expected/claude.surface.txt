@@ -1,5 +1,6 @@
 # claude: top-level commands and long flags from --help (regenerate: see README, CI)
 [commands]
+accept-program
 agents
 attach
 auth

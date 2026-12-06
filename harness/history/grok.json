@@ -266,15 +266,71 @@
     {
       "version": "1.0.92",
       "first": "2026-11-21",
-      "last": "2026-11-25",
-      "runs": 5,
+      "last": "2026-11-30",
+      "runs": 11,
       "sources": [
         "agentprotocol Nightly 44864182434",
-        "agentprotocol Nightly 45544174960"
+        "agentprotocol Nightly 46429998020"
       ],
       "suites": [
         "011272d86a30b6b9907932b972aa98810e36cd17",
-        "ffbc34eee6216ba1ed269fa938a20cd4074ab7c2"
+        "a6203b5fdd56cabf289d7ca0ba23a46d8dae3317"
+      ],
+      "green": true
+    },
+    {
+      "version": "1.0.97",
+      "first": "2026-12-01",
+      "last": "2026-12-01",
+      "runs": 1,
+      "sources": [
+        "agentprotocol Nightly 46573191414"
+      ],
+      "suites": [
+        "f77e9ba250d5c2be8de8a36415a9238bc010b752"
+      ],
+      "green": true
+    },
+    {
+      "version": "1.0.98",
+      "first": "2026-12-02",
+      "last": "2026-12-02",
+      "runs": 1,
+      "sources": [
+        "agentprotocol Nightly 46807267544"
+      ],
+      "suites": [
+        "e4fab00753d3a93e9d3f779232d22e374f53d439"
+      ],
+      "green": true
+    },
+    {
+      "version": "1.0.100",
+      "first": "2026-12-03",
+      "last": "2026-12-04",
+      "runs": 2,
+      "sources": [
+        "agentprotocol Nightly 47032479273",
+        "agentprotocol Nightly 47263677097"
+      ],
+      "suites": [
+        "e4fab00753d3a93e9d3f779232d22e374f53d439",
+        "e4fab00753d3a93e9d3f779232d22e374f53d439"
+      ],
+      "green": true
+    },
+    {
+      "version": "1.0.104",
+      "first": "2026-12-05",
+      "last": "2026-12-06",
+      "runs": 2,
+      "sources": [
+        "agentprotocol Nightly 47476544852",
+        "agentprotocol Nightly 47606265551"
+      ],
+      "suites": [
+        "b7e49377f8e60d1a4056ec034c34701680338e25",
+        "b178aae0c1a6ed2be307db69d640c8dca643f3b1"
       ],
       "green": true
     }
@@ -283,70 +339,91 @@
     "[acp, belt hooks] acp/belt-hook.post-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.pre-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.prompt": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.stop": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, belt hooks] acp/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/instructions../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, belt hooks] acp/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/model": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/requests": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/streaming": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, belt hooks] acp/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -360,126 +437,133 @@
     "[acp, belt hooks] binary": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] hooks.install": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] session.answer": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] session.completed": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] session.start": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] skills": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, mock hooks] acp/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -493,182 +577,196 @@
     "[acp, mock hooks] acp/hook.post-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.pre-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.prompt": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.stop": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/instructions../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, mock hooks] acp/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/model": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/requests": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/streaming": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[acp, mock hooks] acp/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] binary": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] hooks.install": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] session.answer": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] session.completed": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] session.start": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] skills": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -857,196 +955,217 @@
     "[direct] acp/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[direct] acp/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook.post-tool": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook.pre-tool": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook.prompt": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook.stop": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/instructions../AGENTS.md": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[direct] acp/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/model": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/requests": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] acp/streaming": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[direct] acp/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] binary": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] env.XAI_API_KEY": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] hooks.install": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] instructions.written../AGENTS.md": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] session.answer": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] session.completed": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] session.start": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[direct] skills": [
       {
         "from": "1.0.70",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -1060,245 +1179,273 @@
     "[headless, belt hooks] binary": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.post-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.pre-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.prompt": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.stop": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, belt hooks] headless/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/instructions../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, belt hooks] headless/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/model": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/requests": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/streaming": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, belt hooks] headless/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] hooks.install": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] skills": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] turn": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] binary": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, mock hooks] headless/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -1312,105 +1459,119 @@
     "[headless, mock hooks] headless/hook.post-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.pre-tool": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.prompt": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.stop": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/instructions../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, mock hooks] headless/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/model": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/requests": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/streaming": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[headless, mock hooks] headless/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] hooks.install": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] skills": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] turn": [
       {
         "from": "1.0.24",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -1585,484 +1746,554 @@
     "[interactive, belt hooks] binary": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] hooks.install": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.post-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.pre-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.prompt": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.stop": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, belt hooks] interactive/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/instructions../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, belt hooks] interactive/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/model": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/requests": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/streaming": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, belt hooks] interactive/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] skills": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] tui.completed": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] tui.start": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] binary": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.XAI_API_KEY": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] hooks.install": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] instructions.written../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, mock hooks] interactive/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.post-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.pre-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.prompt": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.stop": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/instructions../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, mock hooks] interactive/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/model": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/requests": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/streaming": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[interactive, mock hooks] interactive/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] skills": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] tui.completed": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] tui.start": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] *": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] acp/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook.post-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook.pre-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook.prompt": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook.stop": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/instructions../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] acp/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/model": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/requests": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] acp/streaming": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] acp/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] binary": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] compact.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:summary",
-        "message": "compaction: grok sent the model 7 message(s) but not the original wording, so the resume carries a summary"
+        "message": "compaction: grok sent the model the compaction's summary in place of the original wording"
       }
     ],
     "[probes] compact.run": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] deferred.armed": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] deferred.expanded": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:nothing-new",
         "message": "deferred tools: grok ran search_tool and declared nothing new — its search returns results to the model rather than expanding the tool list"
       }
@@ -2070,161 +2301,196 @@
     "[probes] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] env.XAI_API_KEY": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] hooks.install": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] images.declined": [
       {
         "from": "1.0.52",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] images.named": [
       {
         "from": "1.0.52",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] instructions.written../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] matchers.other.post-tool": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] plugin.reinstall": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] plugin.setup": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] plugin.uninstall": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] plugin.uninstall.leftovers": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] resume.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] resume.load": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] resume.replay": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seed.appended": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seed.hand-built": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.assistant text": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.compaction.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.compaction.history": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.compaction.request": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.file-uri": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:as-image",
         "message": "seed shapes (file-uri): grok sent the image's bytes (codec kept them inline: true)"
       }
@@ -2232,14 +2498,14 @@
     "[probes] seedkinds.first user message": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.image-only-result": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:as-image",
         "message": "seed shapes (image-only-result): grok sent the call and the image as image data"
       }
@@ -2247,7 +2513,7 @@
     "[probes] seedkinds.in-message-result": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:as-image",
         "message": "seed shapes (in-message-result): grok sent the result and the image as image data"
       }
@@ -2255,98 +2521,98 @@
     "[probes] seedkinds.reasoning": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-answer-as-summary.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-answer-as-summary.history": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-answer-as-summary.request": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-tool.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-tool.history": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-tool.request": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.second turn's answer": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.second turn's user message": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.shown-only": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool call arguments": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool result": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool-after-text": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool-image": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:not-given",
         "message": "seed kinds: grok's codec kept the image and the agent did not send it (result text sent: true)"
       }
@@ -2354,14 +2620,14 @@
     "[probes] seedkinds.trailing-prompt.history": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.trailing-prompt.request": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:sent",
         "message": "seed shapes (trailing-prompt): grok loaded the session and sent the last prompt"
       }
@@ -2369,14 +2635,14 @@
     "[probes] seedkinds.trailing-tool result.history": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.trailing-tool result.request": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:sent",
         "message": "seed shapes (trailing-tool-result): grok loaded the session and sent the last tool result"
       }
@@ -2384,7 +2650,7 @@
     "[probes] seedkinds.untyped-file-path": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:as-text",
         "message": "seed shapes (untyped-file-path): grok sent the file's content"
       }
@@ -2392,7 +2658,7 @@
     "[probes] seedkinds.user-attachments.image": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:as-image",
         "message": "seed shapes (user-attachments): grok sent the attached image as image data"
       }
@@ -2400,7 +2666,7 @@
     "[probes] seedkinds.user-attachments.pdf": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:not-kept",
         "message": "seed shapes (user-attachments): grok's codec kept no attached PDF"
       }
@@ -2408,35 +2674,56 @@
     "[probes] session.answer": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] session.completed": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] session.start": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] skills": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] skills.reinstall": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] skills.remove.neighbour-kept": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] skills.unlisted": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] transcript": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
@@ -2450,7 +2737,7 @@
     "[probes] usage.account": [
       {
         "from": "1.0.50",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:not-reported",
         "message": "usage: grok's driver reported no account"
       }
@@ -2469,7 +2756,7 @@
       },
       {
         "from": "1.0.77",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:window-only",
         "message": "usage: grok reported its context window (256000 tokens) and no fill after the turn"
       }
@@ -2477,7 +2764,7 @@
     "[probes] usage.limits": [
       {
         "from": "1.0.50",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:not-reported",
         "message": "usage: grok pushed no rate limits"
       }
@@ -2485,7 +2772,7 @@
     "[probes] usage.probe.limits": [
       {
         "from": "1.0.67",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass:unsupported",
         "message": "usage: grok's limits do not apply: grok reports no credit usage for this plan"
       }
@@ -2493,239 +2780,316 @@
     "[probes] usage.probe.no-model-call": [
       {
         "from": "1.0.67",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[probes] usage.turn": [
       {
         "from": "1.0.50",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "finding:not-reported",
         "message": "usage: grok's driver reported no usage for the turn"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model claude Edit (Edit) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model claude Read (Read) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model codex exec_command (exec_command) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model gemini write_file (write_file) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed kinds: grok gave the model nested arguments (read) as a tool call; its result was sent": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~seed shapes (parallel-same-id): grok sent N structured calls (N text mentions) and N of N results": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] ~usage: grok outside a session reports authenticated, subscription": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/-hook.post-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/-hook.pre-tool.stdin": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[resume-kill] acp/cache-prefix": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.post-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.pre-tool": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.prompt": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.stop": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/instructions../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/instructions.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[resume-kill] acp/isolation": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/model": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/requests": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/skills.listed": [
       {
         "from": "1.0.92",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/streaming": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
+        "outcome": "pass"
+      }
+    ],
+    "[resume-kill] acp/tool-names": [
+      {
+        "from": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] binary": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_CLI_CHAT_PROXY_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_CONVERSATIONS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_FEEDBACK_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_MANAGED_CONFIG_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_MODELS_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_TRACE_UPLOAD_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.GROK_XAI_API_BASE_URL": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.XAI_API_KEY": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] hooks.install": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] instructions.written../AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] instructions.written.~/.grok/AGENTS.md": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.context": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.load": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.replay": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] session.answer": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] session.completed": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] session.start": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[resume-kill] skills": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ],
     "[surface] binary": [
       {
         "from": "1.0.41",
-        "last": "1.0.92",
+        "last": "1.0.104",
         "outcome": "pass"
       }
     ]

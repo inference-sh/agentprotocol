@@ -28,9 +28,7 @@ concurrency:
   group: history
   cancel-in-progress: false
 
-permissions:
-  actions: read    # the run's jobs and logs
-  contents: write  # push history/auto
+permissions: {}
 
 defaults:
   run:
@@ -41,6 +39,9 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion != 'cancelled'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      actions: read    # the run's jobs and logs
+      contents: write  # push history/auto
     env:
       GH_TOKEN: ${{ github.token }}
       RUN: ${{ inputs.run || github.event.workflow_run.id }}

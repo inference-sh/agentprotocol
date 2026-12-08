@@ -328,15 +328,15 @@
     {
       "version": "1.8.0",
       "first": "2026-12-04",
-      "last": "2026-12-06",
-      "runs": 3,
+      "last": "2026-12-08",
+      "runs": 5,
       "sources": [
         "agentprotocol Nightly 47263677097",
-        "agentprotocol Nightly 47606265551"
+        "agentprotocol Nightly 47983545055"
       ],
       "suites": [
         "e4fab00753d3a93e9d3f779232d22e374f53d439",
-        "b178aae0c1a6ed2be307db69d640c8dca643f3b1"
+        "0515a301313b66a039d81b9531c52f1ae9de6895"
       ],
       "green": true
     }

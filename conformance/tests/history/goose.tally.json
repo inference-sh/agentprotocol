@@ -1,7 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 44983348684": "2026-11-22",
-    "agentprotocol Nightly 45109542501": "2026-11-23",
     "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
@@ -15,7 +13,9 @@
     "agentprotocol Nightly 47032479273": "2026-12-03",
     "agentprotocol Nightly 47263677097": "2026-12-04",
     "agentprotocol Nightly 47476544852": "2026-12-05",
-    "agentprotocol Nightly 47606265551": "2026-12-06"
+    "agentprotocol Nightly 47606265551": "2026-12-06",
+    "agentprotocol Nightly 47746576399": "2026-12-07",
+    "agentprotocol Nightly 47983545055": "2026-12-08"
   },
   "versions": {
     "1.60.2": {
@@ -1608,931 +1608,1857 @@
     },
     "1.61.1": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, belt hooks] acp/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[acp, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[direct] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[direct] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.call": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.messages": {
-        "pass:exact": 12
+        "pass:exact": 13
       },
       "[direct] direct.restart": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.result": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.system": {
-        "finding:added": 12
+        "finding:added": 13
       },
       "[direct] direct.tools": {
-        "finding:more": 12
+        "finding:more": 13
       },
       "[direct] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, belt hooks] headless/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] turn": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] turn": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, belt hooks] interactive/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[interactive, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] *": {
-        "pass": 90
+        "pass": 99
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 12
+        "pass:no-search-tool": 13
       },
       "[probes] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] images.sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] plugin.reinstall": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] plugin.setup": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] plugin.uninstall": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] resume.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] resume.load": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] resume.replay": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seed.appended": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seed.hand-built": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.first user message": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.reasoning": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool result": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 12
+        "pass:sent": 13
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 12
+        "pass:sent": 13
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 12
+        "pass:as-text": 13
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 12
+        "pass:as-document": 13
       },
       "[probes] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills.reinstall": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] skills.unlisted": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] transcript": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] turn": {
         "pass": 16
       },
       "[probes] usage.account": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] usage.context": {
-        "pass:with-window": 12
+        "pass:with-window": 13
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 12
+        "pass:unsupported": 13
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] ~seed kinds: goose gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed kinds: goose gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed kinds: goose gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed kinds: goose gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed kinds: goose gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed kinds: goose gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~seed shapes (parallel-same-id): goose sent N structured calls (N text mentions) and N of N results": {
-        "pass": 10
+        "pass": 11
       },
       "[probes] ~usage: goose outside a session reports authenticated, api_key": {
-        "pass": 10
+        "pass": 11
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 10
+        "pass": 11
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.session-start": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/instructions../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/instructions.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/isolation": {
-        "pass": 10
+        "pass": 11
       },
       "[resume-kill] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 10
+        "pass": 11
       },
       "[resume-kill] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.GOOSE_DISABLE_SESSION_NAMING": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.GOOSE_MODE": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.GOOSE_MODEL": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.GOOSE_PROVIDER": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] instructions.written../.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] instructions.written.~/.config/goose/.goosehints": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.context": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.load": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.replay": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[surface] binary": {
-        "pass": 12
+        "pass": 13
+      }
+    },
+    "1.62.0": {
+      "[acp, belt hooks] acp/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.session-start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.project-copy": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.session-start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 1
+      },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[direct] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[direct] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[direct] acp/hook.session-start": {
+        "pass": 1
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 1
+      },
+      "[direct] acp/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[direct] acp/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
+      "[direct] acp/model": {
+        "pass": 1
+      },
+      "[direct] acp/requests": {
+        "pass": 1
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 1
+      },
+      "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
+      },
+      "[direct] binary": {
+        "pass": 1
+      },
+      "[direct] direct.call": {
+        "pass": 1
+      },
+      "[direct] direct.messages": {
+        "pass:exact": 1
+      },
+      "[direct] direct.restart": {
+        "pass": 1
+      },
+      "[direct] direct.result": {
+        "pass": 1
+      },
+      "[direct] direct.system": {
+        "finding:added": 1
+      },
+      "[direct] direct.tools": {
+        "finding:more": 1
+      },
+      "[direct] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[direct] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[direct] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[direct] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[direct] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[direct] hooks.install": {
+        "pass": 1
+      },
+      "[direct] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[direct] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[direct] session.answer": {
+        "pass": 1
+      },
+      "[direct] session.completed": {
+        "pass": 1
+      },
+      "[direct] session.start": {
+        "pass": 1
+      },
+      "[direct] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.session-start": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.project-copy": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 1
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.post-tool": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.session-start": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 1
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.project-copy": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.session-start": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.post-tool": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.session-start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 9
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[probes] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[probes] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[probes] acp/hook.session-start": {
+        "pass": 1
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 1
+      },
+      "[probes] acp/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[probes] acp/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
+      "[probes] acp/model": {
+        "pass": 1
+      },
+      "[probes] acp/requests": {
+        "pass": 1
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 1
+      },
+      "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
+      },
+      "[probes] binary": {
+        "pass": 1
+      },
+      "[probes] deferred.armed": {
+        "pass:no-search-tool": 1
+      },
+      "[probes] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[probes] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[probes] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[probes] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[probes] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[probes] hooks.install": {
+        "pass": 1
+      },
+      "[probes] images.sent": {
+        "pass": 1
+      },
+      "[probes] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[probes] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
+      },
+      "[probes] resume.context": {
+        "pass": 1
+      },
+      "[probes] resume.load": {
+        "pass": 1
+      },
+      "[probes] resume.replay": {
+        "pass": 1
+      },
+      "[probes] seed.appended": {
+        "pass": 1
+      },
+      "[probes] seed.hand-built": {
+        "pass": 1
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.reasoning": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 1
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "pass:as-document": 1
+      },
+      "[probes] session.answer": {
+        "pass": 1
+      },
+      "[probes] session.completed": {
+        "pass": 1
+      },
+      "[probes] session.start": {
+        "pass": 1
+      },
+      "[probes] skills": {
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.context": {
+        "pass:with-window": 1
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 1
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 1
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: goose gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: goose gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: goose gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: goose gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: goose gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: goose gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): goose sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: goose outside a session reports authenticated, api_key": {
+        "pass": 1
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 1
+      },
+      "[resume-kill] acp/cache-prefix": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.post-tool": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.session-start": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions../.goosehints": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
+      "[resume-kill] acp/model": {
+        "pass": 1
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 1
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 1
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
+      },
+      "[resume-kill] binary": {
+        "pass": 1
+      },
+      "[resume-kill] env.GOOSE_DISABLE_SESSION_NAMING": {
+        "pass": 1
+      },
+      "[resume-kill] env.GOOSE_MODE": {
+        "pass": 1
+      },
+      "[resume-kill] env.GOOSE_MODEL": {
+        "pass": 1
+      },
+      "[resume-kill] env.GOOSE_PROVIDER": {
+        "pass": 1
+      },
+      "[resume-kill] env.OPENAI_API_KEY": {
+        "pass": 1
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written../.goosehints": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written.~/.config/goose/.goosehints": {
+        "pass": 1
+      },
+      "[resume-kill] resume.context": {
+        "pass": 1
+      },
+      "[resume-kill] resume.load": {
+        "pass": 1
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 1
+      },
+      "[resume-kill] session.answer": {
+        "pass": 1
+      },
+      "[resume-kill] session.completed": {
+        "pass": 1
+      },
+      "[resume-kill] session.start": {
+        "pass": 1
+      },
+      "[resume-kill] skills": {
+        "pass": 1
+      },
+      "[surface] binary": {
+        "pass": 1
       }
     }
   }

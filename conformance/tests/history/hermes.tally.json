@@ -1,7 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 44983348684": "2026-11-22",
-    "agentprotocol Nightly 45109542501": "2026-11-23",
     "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
@@ -15,147 +13,149 @@
     "agentprotocol Nightly 47032479273": "2026-12-03",
     "agentprotocol Nightly 47263677097": "2026-12-04",
     "agentprotocol Nightly 47476544852": "2026-12-05",
-    "agentprotocol Nightly 47606265551": "2026-12-06"
+    "agentprotocol Nightly 47606265551": "2026-12-06",
+    "agentprotocol Nightly 47746576399": "2026-12-07",
+    "agentprotocol Nightly 47983545055": "2026-12-08"
   },
   "versions": {
     "0.19.0": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 92
+        "pass": 94
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 82
+        "pass": 84
       },
       "[acp, belt hooks] binary": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] env.OPENROUTER_API_KEY": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] session.start": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, belt hooks] skills": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 92
+        "pass": 94
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[acp, mock hooks] binary": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] env.OPENROUTER_API_KEY": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] session.start": {
-        "pass": 86
+        "pass": 88
       },
       "[acp, mock hooks] skills": {
-        "pass": 86
+        "pass": 88
       },
       "[acp] acp/hook-injection": {
         "pass": 2
@@ -212,220 +212,220 @@
         "pass": 2
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[direct] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[direct] acp/hook-injection": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/hook.prompt": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/hook.stop": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/instructions../AGENTS.md": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[direct] acp/model": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/requests": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[direct] acp/streaming": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[direct] binary": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] direct.call": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] direct.messages": {
-        "pass:exact": 43
+        "pass:exact": 45
       },
       "[direct] direct.restart": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] direct.result": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] direct.system": {
-        "pass:exact": 43
+        "pass:exact": 45
       },
       "[direct] direct.tools": {
-        "pass:only": 43
+        "pass:only": 45
       },
       "[direct] env.OPENROUTER_API_KEY": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] env.OPENROUTER_BASE_URL": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] hooks.install": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] instructions.written../AGENTS.md": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] session.answer": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] session.completed": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] session.start": {
-        "pass": 43
+        "pass": 45
       },
       "[direct] skills": {
-        "pass": 43
+        "pass": 45
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 82
+        "pass": 84
       },
       "[headless, belt hooks] binary": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] env.OPENROUTER_API_KEY": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 92
+        "pass": 94
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] skills": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, belt hooks] turn": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] binary": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] env.OPENROUTER_API_KEY": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 92
+        "pass": 94
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] skills": {
-        "pass": 86
+        "pass": 88
       },
       "[headless, mock hooks] turn": {
-        "pass": 86
+        "pass": 88
       },
       "[headless] binary": {
         "pass": 11
@@ -476,662 +476,662 @@
         "pass": 11
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-cancel] acp/model": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-cancel] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 71
+        "finding:none": 73
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] session.answer": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] session.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] session.start": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-cancel] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-hold] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-hold] acp/model": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[inflight-hold] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] inflight.park": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 71
+        "finding:none": 73
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] session.answer": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] session.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] session.start": {
-        "pass": 71
+        "pass": 73
       },
       "[inflight-hold] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, belt hooks] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[interactive, mock hooks] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] *": {
-        "finding:no-result": 10,
-        "pass": 80
+        "finding:no-result": 12,
+        "pass": 96
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[probes] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] acp/hook-injection": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] acp/model": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[probes] acp/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 71
+        "pass:no-search-tool": 73
       },
       "[probes] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] images.sent": {
-        "pass": 54
+        "pass": 56
       },
       "[probes] inflight.park": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] inflight.reraise": {
-        "finding:none": 71
+        "finding:none": 73
       },
       "[probes] inflight.resume": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] inflight.resume-twice": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] plugin.reinstall": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] plugin.setup": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] plugin.uninstall": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] resume.context": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] resume.load": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] resume.replay": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seed.appended": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seed.hand-built": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 70
+        "pass:as-image": 72
       },
       "[probes] seedkinds.first user message": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 70
+        "pass:as-image": 72
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 70
+        "pass:as-image": 72
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 71
+        "finding:not-kept": 73
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.tool result": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 70
+        "pass:as-image": 72
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 70
+        "pass:sent": 72
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 70
+        "pass": 72
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 70
+        "pass:sent": 72
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 70
+        "pass:as-text": 72
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 70
+        "pass:as-image": 72
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 70
+        "finding:not-kept": 72
       },
       "[probes] session.answer": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] session.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] session.start": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] skills.reinstall": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] skills.unlisted": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] transcript": {
-        "pass": 71
+        "pass": 73
       },
       "[probes] turn": {
         "pass": 455
       },
       "[probes] usage.account": {
-        "finding:not-reported": 55
+        "finding:not-reported": 57
       },
       "[probes] usage.context": {
-        "pass:with-window": 55
+        "pass:with-window": 57
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 55
+        "finding:not-reported": 57
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 45
+        "pass:unsupported": 47
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 45
+        "pass": 47
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 55
+        "finding:not-reported": 57
       },
       "[probes] ~seed kinds: hermes gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed kinds: hermes gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed kinds: hermes gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed kinds: hermes gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed kinds: hermes gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed kinds: hermes gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~seed shapes (parallel-same-id): hermes sent N structured calls (N text mentions) and N of N results": {
-        "pass": 10
+        "pass": 12
       },
       "[probes] ~usage: hermes outside a session reports authenticated, api_key": {
-        "pass": 10
+        "pass": 12
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 15
+        "pass": 17
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 10
+        "pass": 12
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/isolation": {
-        "pass": 10
+        "pass": 12
       },
       "[resume-kill] acp/model": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/requests": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 15
+        "pass": 17
       },
       "[resume-kill] acp/streaming": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 10
+        "pass": 12
       },
       "[resume-kill] binary": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] env.OPENROUTER_API_KEY": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] env.OPENROUTER_BASE_URL": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] hooks.install": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] resume.context": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] resume.load": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] resume.replay": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] session.answer": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] session.completed": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] session.start": {
-        "pass": 71
+        "pass": 73
       },
       "[resume-kill] skills": {
-        "pass": 71
+        "pass": 73
       },
       "[surface] binary": {
-        "pass": 71
+        "pass": 73
       }
     }
   }

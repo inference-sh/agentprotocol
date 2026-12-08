@@ -829,15 +829,15 @@
     {
       "version": "2.1.337",
       "first": "2026-12-05",
-      "last": "2026-12-06",
-      "runs": 2,
+      "last": "2026-12-08",
+      "runs": 4,
       "sources": [
         "agentprotocol Nightly 47476544852",
-        "agentprotocol Nightly 47606265551"
+        "agentprotocol Nightly 47983545055"
       ],
       "suites": [
         "b7e49377f8e60d1a4056ec034c34701680338e25",
-        "b178aae0c1a6ed2be307db69d640c8dca643f3b1"
+        "0515a301313b66a039d81b9531c52f1ae9de6895"
       ],
       "green": true
     }
@@ -3568,7 +3568,7 @@
         "from": "2.1.296",
         "last": "2.1.337",
         "outcome": "pass:linked",
-        "message": "subagents: claude reported subagent a330d5e773a56fee7, started by tool call toolu_mock_1"
+        "message": "subagents: claude reported subagent ac29c225a283da3d6, started by tool call toolu_mock_1"
       }
     ],
     "[probes] transcript": [

@@ -480,15 +480,15 @@
     {
       "version": "0.174.0",
       "first": "2026-12-04",
-      "last": "2026-12-06",
-      "runs": 3,
+      "last": "2026-12-08",
+      "runs": 5,
       "sources": [
         "agentprotocol Nightly 47263677097",
-        "agentprotocol Nightly 47606265551"
+        "agentprotocol Nightly 47983545055"
       ],
       "suites": [
         "e4fab00753d3a93e9d3f779232d22e374f53d439",
-        "b178aae0c1a6ed2be307db69d640c8dca643f3b1"
+        "0515a301313b66a039d81b9531c52f1ae9de6895"
       ],
       "green": true
     }
@@ -1046,7 +1046,7 @@
         "from": "0.164.0",
         "last": "0.174.0",
         "outcome": "finding:added",
-        "message": "direct: codex added 166 characters to the conversation: \"# AGENTS.md instructions\\n\\n\u003cINSTRUCTIONS\u003e\\n\u003c!-- harness-test:start --\u003e\\nThe project codename is INSTR-USER-CODEX-1796530024707.\\n\u003c!-- harness-test:end --\u003e\\n\u003c/INSTRUCTIONS\u003e\""
+        "message": "direct: codex added 166 characters to the conversation: \"# AGENTS.md instructions\\n\\n\u003cINSTRUCTIONS\u003e\\n\u003c!-- harness-test:start --\u003e\\nThe project codename is INSTR-USER-CODEX-1796702858155.\\n\u003c!-- harness-test:end --\u003e\\n\u003c/INSTRUCTIONS\u003e\""
       }
     ],
     "[direct] direct.restart": [
@@ -3138,7 +3138,7 @@
         "from": "0.162.1",
         "last": "0.174.0",
         "outcome": "pass:idle",
-        "message": "subagents: codex reported subagent 01a24987-3f3d-7e33-b2d1-57436ed1bf60 waiting with its answer; it stays open until the agent closes it"
+        "message": "subagents: codex reported subagent 01a253d4-64fa-7ce3-b18a-971eca43e9a7 waiting with its answer; it stays open until the agent closes it"
       }
     ],
     "[probes] subagents.output": [
@@ -3153,7 +3153,7 @@
         "from": "0.162.1",
         "last": "0.174.0",
         "outcome": "pass:linked",
-        "message": "subagents: codex reported subagent 01a24987-3f3d-7e33-b2d1-57436ed1bf60, started by tool call call_mock_1"
+        "message": "subagents: codex reported subagent 01a253d4-64fa-7ce3-b18a-971eca43e9a7, started by tool call call_mock_1"
       }
     ],
     "[probes] transcript": [

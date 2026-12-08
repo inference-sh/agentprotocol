@@ -121,6 +121,7 @@ zsh
 --service-tier
 --session-dir
 --session-id
+--skill
 --skills
 --slow
 --smol

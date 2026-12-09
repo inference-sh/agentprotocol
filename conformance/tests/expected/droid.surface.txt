@@ -21,6 +21,8 @@ update
 --fork
 --help
 --last
+--no-cloud-sync
+--no-telemetry
 --resume
 --settings
 --use-spec

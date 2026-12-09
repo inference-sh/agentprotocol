@@ -29,7 +29,7 @@
         "acp/matchers.other.post-tool": "pass",
         "acp/matchers.shell": "skip:not-run",
         "acp/model": "pass",
-        "acp/parallel.interleaved": "pass:renamed-ids",
+        "acp/parallel.interleaved": "pass",
         "acp/parallel.reused-ids": "pass:renamed-ids",
         "acp/plugin.install": "pass:files",
         "acp/plugin.install.foreign-kept": "pass",

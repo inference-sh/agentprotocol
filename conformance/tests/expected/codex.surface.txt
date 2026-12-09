@@ -2,9 +2,7 @@
 [commands]
 agents
 app-server
-apply
 archive
-cloud
 completion
 debug
 delete

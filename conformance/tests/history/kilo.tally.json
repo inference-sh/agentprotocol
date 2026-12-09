@@ -1,6 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
     "agentprotocol Nightly 45937686117": "2026-11-27",
@@ -15,7 +14,8 @@
     "agentprotocol Nightly 47476544852": "2026-12-05",
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
-    "agentprotocol Nightly 47983545055": "2026-12-08"
+    "agentprotocol Nightly 47983545055": "2026-12-08",
+    "agentprotocol Nightly 48225600812": "2026-12-09"
   },
   "versions": {
     "7.8.32": {
@@ -963,1057 +963,1057 @@
     },
     "7.8.40": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[direct] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.call": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.messages": {
-        "pass:exact": 12
+        "pass:exact": 13
       },
       "[direct] direct.restart": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.result": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] direct.system": {
-        "pass:exact": 12
+        "pass:exact": 13
       },
       "[direct] direct.tools": {
-        "pass:only": 12
+        "pass:only": 13
       },
       "[direct] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[direct] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, belt hooks] turn": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[headless, mock hooks] turn": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 12
+        "finding:none": 13
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-cancel] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] inflight.park": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 12
+        "finding:none": 13
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[inflight-hold] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] *": {
-        "pass": 108
+        "pass": 117
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[probes] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 12
+        "pass:no-search-tool": 13
       },
       "[probes] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] images.declined": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] images.named": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] inflight.park": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] inflight.reraise": {
-        "finding:none": 12
+        "finding:none": 13
       },
       "[probes] inflight.resume": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] inflight.resume-twice": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] plugin.reinstall": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] plugin.setup": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] plugin.uninstall": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] resume.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] resume.load": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] resume.replay": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seed.appended": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seed.hand-built": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.file-uri": {
-        "finding:dropped": 12
+        "finding:dropped": 13
       },
       "[probes] seedkinds.first user message": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 12
+        "pass:as-image": 13
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 12
+        "finding:not-kept": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool result": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.tool-image": {
-        "finding:not-given": 12
+        "finding:not-given": 13
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 12
+        "pass:sent": 13
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 12
+        "pass:sent": 13
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 12
+        "pass:as-text": 13
       },
       "[probes] seedkinds.user-attachments.image": {
-        "finding:dropped": 12
+        "finding:dropped": 13
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-reference": 12
+        "pass:as-reference": 13
       },
       "[probes] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills.reinstall": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] skills.unlisted": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] transcript": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] usage.account": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] usage.context": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 12
+        "pass:unsupported": 13
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 12
+        "finding:not-reported": 13
       },
       "[probes] ~seed kinds: kilo gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed kinds: kilo gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed kinds: kilo gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed kinds: kilo gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed kinds: kilo gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed kinds: kilo gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~seed shapes (parallel-same-id): kilo sent N structured calls (N text mentions) and N of N results": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] ~usage: kilo outside a session reports authenticated, api_key": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/cache-prefix": {
-        "finding": 12
+        "finding": 13
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/instructions.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/model": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/requests": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/streaming": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] binary": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.OPENAI_API_KEY": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] env.OPENAI_BASE_URL": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] hooks.install": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] instructions.written.~/.kilocode/rules/belt.md": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.context": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.load": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] resume.replay": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.answer": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.completed": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] session.start": {
-        "pass": 12
+        "pass": 13
       },
       "[resume-kill] skills": {
-        "pass": 12
+        "pass": 13
       },
       "[surface] binary": {
-        "pass": 12
+        "pass": 13
       }
     }
   }

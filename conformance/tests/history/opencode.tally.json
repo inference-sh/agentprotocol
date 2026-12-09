@@ -1,6 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
     "agentprotocol Nightly 45937686117": "2026-11-27",
@@ -16,1089 +15,1090 @@
     "agentprotocol Nightly 47476544852": "2026-12-05",
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
-    "agentprotocol Nightly 47983545055": "2026-12-08"
+    "agentprotocol Nightly 47983545055": "2026-12-08",
+    "agentprotocol Nightly 48225600812": "2026-12-09"
   },
   "versions": {
     "1.19.6": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/requests": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 17
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 23
-      },
-      "[acp, belt hooks] acp/tool-names": {
-        "pass": 12
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 24
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 24
-      },
-      "[acp, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 24
-      },
-      "[acp, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 24
-      },
-      "[acp, belt hooks] hooks.project-copy": {
         "pass": 18
       },
-      "[acp, belt hooks] instructions.written../AGENTS.md": {
+      "[acp, belt hooks] acp/streaming": {
         "pass": 24
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 13
+      },
+      "[acp, belt hooks] belt-hook-shape": {
+        "pass": 25
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 25
+      },
+      "[acp, belt hooks] env.OPENAI_API_KEY": {
+        "pass": 25
+      },
+      "[acp, belt hooks] env.OPENAI_BASE_URL": {
+        "pass": 25
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 25
+      },
+      "[acp, belt hooks] hooks.project-copy": {
+        "pass": 19
+      },
+      "[acp, belt hooks] instructions.written../AGENTS.md": {
+        "pass": 25
       },
       "[acp, belt hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, belt hooks] session.start": {
         "fail": 1,
-        "pass": 23
-      },
-      "[acp, belt hooks] skills": {
         "pass": 24
       },
+      "[acp, belt hooks] skills": {
+        "pass": 25
+      },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 17
+        "pass": 18
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 17
+        "pass": 18
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/hook.prompt": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/hook.stop": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/requests": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 17
+        "pass": 18
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[acp, mock hooks] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] session.start": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[acp, mock hooks] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[direct] acp/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[direct] acp/hook-injection": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/instructions../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/model": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/requests": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/skills.listed": {
-        "pass": 18
+        "pass": 19
       },
       "[direct] acp/streaming": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] acp/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[direct] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] direct.call": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] direct.messages": {
-        "pass:exact": 24
+        "pass:exact": 25
       },
       "[direct] direct.restart": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] direct.result": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] direct.system": {
-        "pass:exact": 24
+        "pass:exact": 25
       },
       "[direct] direct.tools": {
-        "pass:only": 24
+        "pass:only": 25
       },
       "[direct] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] session.answer": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] session.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] session.start": {
-        "pass": 24
+        "pass": 25
       },
       "[direct] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/requests": {
         "fail": 2,
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 16
+        "pass": 17
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 18
+        "pass": 19
       },
       "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, belt hooks] turn": {
-        "pass": 22,
+        "pass": 23,
         "pass:nonzero-exit": 2
       },
       "[headless, mock hooks] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 16
+        "pass": 17
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 16
+        "pass": 17
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/hook.prompt": {
         "fail": 1,
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/requests": {
         "fail": 1,
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 16
+        "pass": 17
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 22
+        "pass": 23
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[headless, mock hooks] turn": {
-        "pass": 22,
+        "pass": 23,
         "pass:nonzero-exit": 2
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/instructions../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/model": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[inflight-cancel] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 24
+        "finding:none": 25
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] session.answer": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] session.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] session.start": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-cancel] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-hold] acp/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/instructions../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/model": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/requests": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 18
+        "pass": 19
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[inflight-hold] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] inflight.park": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 24
+        "finding:none": 25
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] session.answer": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] session.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] session.start": {
-        "pass": 24
+        "pass": 25
       },
       "[inflight-hold] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 18
+        "pass": 19
       },
       "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/requests": {
         "fail": 2,
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 16
+        "pass": 17
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[interactive, belt hooks] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 16
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 16
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
         "fail": 2,
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/requests": {
         "fail": 2,
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 16
+        "pass": 17
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 22
+        "pass": 23
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[interactive, mock hooks] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] *": {
-        "pass": 117
+        "pass": 126
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 17
+        "pass": 18
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 17
+        "pass": 18
       },
       "[probes] acp/cache-prefix": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] acp/hook-injection": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/hook.prompt": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/hook.stop": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/instructions../AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/model": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/requests": {
         "fail": 1,
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/skills.listed": {
-        "pass": 17
+        "pass": 18
       },
       "[probes] acp/streaming": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] acp/tool-names": {
-        "pass": 12
+        "pass": 13
       },
       "[probes] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 24
+        "pass:no-search-tool": 25
       },
       "[probes] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] hidden.*": {
-        "pass:help": 48
+        "pass:help": 50
       },
       "[probes] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] images.sent": {
         "fail": 2,
-        "pass": 22
+        "pass": 23
       },
       "[probes] inflight.park": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] inflight.reraise": {
-        "finding:none": 23
+        "finding:none": 24
       },
       "[probes] inflight.resume": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] inflight.resume-twice": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] plugin.reinstall": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] plugin.setup": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] plugin.uninstall": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] resume.context": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] resume.load": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] resume.replay": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] seed.appended": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seed.hand-built": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.file-uri": {
         "finding:dropped": 9,
-        "pass:as-image": 15
+        "pass:as-image": 16
       },
       "[probes] seedkinds.first user message": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 24
+        "pass:as-image": 25
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 24
+        "pass:as-image": 25
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 24
+        "finding:not-kept": 25
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.tool result": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 24
+        "pass:as-image": 25
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 24
+        "pass:sent": 25
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 24
+        "pass:sent": 25
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 24
+        "pass:as-text": 25
       },
       "[probes] seedkinds.user-attachments.image": {
         "finding:dropped": 9,
-        "pass:as-image": 15
+        "pass:as-image": 16
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-reference": 24
+        "pass:as-reference": 25
       },
       "[probes] session.answer": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] session.completed": {
-        "pass": 23
+        "pass": 24
       },
       "[probes] session.start": {
         "fail": 1,
-        "pass": 23
-      },
-      "[probes] skills": {
         "pass": 24
       },
+      "[probes] skills": {
+        "pass": 25
+      },
       "[probes] skills.reinstall": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] skills.unlisted": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] transcript": {
         "finding:no-session": 1,
-        "pass": 23
+        "pass": 24
       },
       "[probes] turn": {
         "pass": 88
       },
       "[probes] usage.account": {
-        "finding:not-reported": 24
+        "finding:not-reported": 25
       },
       "[probes] usage.context": {
-        "finding:not-reported": 24
+        "finding:not-reported": 25
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 24
+        "finding:not-reported": 25
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 24
+        "pass:unsupported": 25
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 24
+        "pass": 25
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 24
+        "finding:not-reported": 25
       },
       "[probes] ~seed kinds: opencode gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed kinds: opencode gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed kinds: opencode gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed kinds: opencode gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed kinds: opencode gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed kinds: opencode gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~seed shapes (parallel-same-id): opencode sent N structured calls (N text mentions) and N of N results": {
-        "pass": 13
+        "pass": 14
       },
       "[probes] ~usage: opencode outside a session reports authenticated, api_key": {
-        "pass": 13
+        "pass": 14
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 18
+        "pass": 19
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 13
+        "pass": 14
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/instructions.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/model": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/requests": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 18
+        "pass": 19
       },
       "[resume-kill] acp/streaming": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 13
+        "pass": 14
       },
       "[resume-kill] binary": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] env.OPENAI_API_KEY": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] env.OPENAI_BASE_URL": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] hooks.install": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] instructions.written.~/.config/opencode/AGENTS.md": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] resume.context": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] resume.load": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] resume.replay": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] session.answer": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] session.completed": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] session.start": {
-        "pass": 24
+        "pass": 25
       },
       "[resume-kill] skills": {
-        "pass": 24
+        "pass": 25
       },
       "[surface] binary": {
-        "pass": 24
+        "pass": 25
       }
     }
   }

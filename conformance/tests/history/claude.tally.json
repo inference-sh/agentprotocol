@@ -1,6 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
     "agentprotocol Nightly 45937686117": "2026-11-27",
@@ -15,1247 +14,10 @@
     "agentprotocol Nightly 47476544852": "2026-12-05",
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
-    "agentprotocol Nightly 47983545055": "2026-12-08"
+    "agentprotocol Nightly 47983545055": "2026-12-08",
+    "agentprotocol Nightly 48225600812": "2026-12-09"
   },
   "versions": {
-    "2.1.331": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.session-end": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook-injection": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 1
-      },
-      "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[direct] acp/hook-injection": {
-        "pass": 1
-      },
-      "[direct] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[direct] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[direct] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[direct] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[direct] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 1
-      },
-      "[direct] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[direct] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[direct] acp/model": {
-        "pass": 1
-      },
-      "[direct] acp/requests": {
-        "pass": 1
-      },
-      "[direct] acp/skills.listed": {
-        "pass": 1
-      },
-      "[direct] acp/streaming": {
-        "pass": 1
-      },
-      "[direct] binary": {
-        "pass": 1
-      },
-      "[direct] direct.call": {
-        "pass": 1
-      },
-      "[direct] direct.messages": {
-        "pass:exact": 1
-      },
-      "[direct] direct.restart": {
-        "pass": 1
-      },
-      "[direct] direct.result": {
-        "pass": 1
-      },
-      "[direct] direct.side-requests": {
-        "finding": 1
-      },
-      "[direct] direct.system": {
-        "finding:added": 1
-      },
-      "[direct] direct.tools": {
-        "pass:only": 1
-      },
-      "[direct] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[direct] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[direct] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[direct] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[direct] hooks.install": {
-        "pass": 1
-      },
-      "[direct] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[direct] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[direct] session.answer": {
-        "pass": 1
-      },
-      "[direct] session.completed": {
-        "pass": 1
-      },
-      "[direct] session.start": {
-        "pass": 1
-      },
-      "[direct] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.session-end": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 1
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook-injection": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.session-end": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 1
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/model": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-cancel] binary": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[inflight-cancel] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.answer": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.completed": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.start": {
-        "pass": 1
-      },
-      "[inflight-cancel] skills": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/model": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-hold] binary": {
-        "pass": 1
-      },
-      "[inflight-hold] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[inflight-hold] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[inflight-hold] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-hold] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[inflight-hold] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[inflight-hold] session.answer": {
-        "pass": 1
-      },
-      "[inflight-hold] session.completed": {
-        "pass": 1
-      },
-      "[inflight-hold] session.start": {
-        "pass": 1
-      },
-      "[inflight-hold] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.session-end": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.session-end": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 1
-      },
-      "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[probes] acp/hook-injection": {
-        "pass": 1
-      },
-      "[probes] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[probes] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[probes] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[probes] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[probes] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 1
-      },
-      "[probes] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[probes] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[probes] acp/model": {
-        "pass": 1
-      },
-      "[probes] acp/requests": {
-        "pass": 1
-      },
-      "[probes] acp/skills.listed": {
-        "pass": 1
-      },
-      "[probes] acp/streaming": {
-        "pass": 1
-      },
-      "[probes] binary": {
-        "pass": 1
-      },
-      "[probes] compact.context": {
-        "pass:summary": 1
-      },
-      "[probes] compact.run": {
-        "pass:reported": 1
-      },
-      "[probes] deferred.armed": {
-        "pass": 1
-      },
-      "[probes] deferred.expanded": {
-        "pass:revealed": 1
-      },
-      "[probes] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[probes] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[probes] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[probes] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[probes] hidden.*": {
-        "pass:help": 14
-      },
-      "[probes] hooks.install": {
-        "pass": 1
-      },
-      "[probes] images.sent": {
-        "pass": 1
-      },
-      "[probes] inflight.park": {
-        "pass": 1
-      },
-      "[probes] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[probes] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[probes] resume.context": {
-        "pass": 1
-      },
-      "[probes] resume.load": {
-        "pass:by-id": 1
-      },
-      "[probes] seed.appended": {
-        "pass": 1
-      },
-      "[probes] seed.hand-built": {
-        "pass": 1
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 1
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 1
-      },
-      "[probes] session.answer": {
-        "pass": 1
-      },
-      "[probes] session.completed": {
-        "pass": 1
-      },
-      "[probes] session.start": {
-        "pass": 1
-      },
-      "[probes] skills": {
-        "pass": 1
-      },
-      "[probes] subagents.completed": {
-        "pass": 1
-      },
-      "[probes] subagents.output": {
-        "pass": 1
-      },
-      "[probes] subagents.started": {
-        "pass:linked": 1
-      },
-      "[probes] transcript": {
-        "pass": 1
-      },
-      "[probes] turn": {
-        "pass": 9
-      },
-      "[probes] usage.context": {
-        "pass:with-window": 1
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 1
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 1
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 1
-      },
-      "[probes] usage.turn": {
-        "pass": 1
-      },
-      "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook-injection": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.pre-tool": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.session-end": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/model": {
-        "pass": 1
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 1
-      },
-      "[resume-kill] acp/skills.listed": {
-        "pass": 1
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 1
-      },
-      "[resume-kill] binary": {
-        "pass": 1
-      },
-      "[resume-kill] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[resume-kill] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[resume-kill] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[resume-kill] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[resume-kill] resume.context": {
-        "pass": 1
-      },
-      "[resume-kill] resume.load": {
-        "pass:by-id": 1
-      },
-      "[resume-kill] session.answer": {
-        "pass": 1
-      },
-      "[resume-kill] session.completed": {
-        "pass": 1
-      },
-      "[resume-kill] session.start": {
-        "pass": 1
-      },
-      "[resume-kill] skills": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] binary": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.session-end": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/belt-hook.stop": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/model": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/requests": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/skills.listed": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] sdk/streaming": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] skills": {
-        "pass": 1
-      },
-      "[sdk, belt hooks] turn": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] binary": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook-injection": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.post-tool": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.pre-compact": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.pre-tool": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.prompt": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.session-end": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.session-start": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/hook.stop": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/instructions../CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/instructions.~/.claude/CLAUDE.md": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/model": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/requests": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/skills.listed": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] sdk/streaming": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] skills": {
-        "pass": 1
-      },
-      "[sdk, mock hooks] turn": {
-        "pass": 1
-      },
-      "[surface] binary": {
-        "pass": 1
-      }
-    },
     "2.1.332": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "pass": 7
@@ -8326,1415 +7088,1415 @@
     },
     "2.1.337": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, belt hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[acp, mock hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] direct.call": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] direct.messages": {
-        "pass:exact": 4
+        "pass:exact": 5
       },
       "[direct] direct.restart": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] direct.result": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] direct.side-requests": {
-        "finding": 4
+        "finding": 5
       },
       "[direct] direct.system": {
-        "finding:added": 4
+        "finding:added": 5
       },
       "[direct] direct.tools": {
-        "pass:only": 4
+        "pass:only": 5
       },
       "[direct] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[direct] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, belt hooks] turn": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[headless, mock hooks] turn": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-cancel] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] inflight.park": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[inflight-hold] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] *": {
-        "finding:no-result": 4,
-        "pass": 40
+        "finding:no-result": 5,
+        "pass": 50
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] compact.context": {
-        "pass:summary": 4
+        "pass:summary": 5
       },
       "[probes] compact.run": {
-        "pass:reported": 4
+        "pass:reported": 5
       },
       "[probes] deferred.armed": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] deferred.expanded": {
-        "pass:revealed": 4
+        "pass:revealed": 5
       },
       "[probes] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] hidden.*": {
-        "pass:help": 60
+        "pass:help": 75
       },
       "[probes] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] images.sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] inflight.park": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] plugin.reinstall": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] plugin.setup": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] plugin.uninstall": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] resume.context": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] resume.load": {
-        "pass:by-id": 4
+        "pass:by-id": 5
       },
       "[probes] seed.appended": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seed.hand-built": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 4
+        "pass:as-image": 5
       },
       "[probes] seedkinds.first user message": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 4
+        "pass:as-image": 5
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 4
+        "pass:as-image": 5
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 4
+        "finding:not-kept": 5
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.tool result": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 4
+        "pass:as-image": 5
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 4
+        "pass:sent": 5
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 4
+        "pass:sent": 5
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 4
+        "pass:as-text": 5
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 4
+        "pass:as-image": 5
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 4
+        "pass:as-document": 5
       },
       "[probes] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] skills.reinstall": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] skills.unlisted": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] subagents.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] subagents.output": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] subagents.started": {
-        "pass:linked": 4
+        "pass:linked": 5
       },
       "[probes] transcript": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] usage.context": {
-        "pass:with-window": 4
+        "pass:with-window": 5
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 4
+        "finding:not-reported": 5
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 4
+        "pass:unsupported": 5
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] usage.turn": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed kinds: claude gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~seed shapes (parallel-same-id): claude sent N structured calls (N text mentions) and N of N results": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~usage: claude in a session reports authenticated, api_key": {
-        "pass": 4
+        "pass": 5
       },
       "[probes] ~usage: claude outside a session reports authenticated, api_key": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/model": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] resume.context": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] resume.load": {
-        "pass:by-id": 4
+        "pass:by-id": 5
       },
       "[resume-kill] session.answer": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] session.completed": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] session.start": {
-        "pass": 4
+        "pass": 5
       },
       "[resume-kill] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] belt-hook-shape": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] hooks.project-copy": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/belt-hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/model": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] sdk/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, belt hooks] turn": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] binary": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] env.ANTHROPIC_API_KEY": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] env.ANTHROPIC_AUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] env.ANTHROPIC_BASE_URL": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] env.CLAUDE_CODE_OAUTH_TOKEN": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] hooks.install": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] instructions.written../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] instructions.written.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/-hook.post-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/-hook.pre-tool.stdin": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/cache-prefix": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook-injection": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.post-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.pre-compact": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.pre-tool": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.prompt": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.session-end": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.session-start": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/hook.stop": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/instructions../CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/instructions.~/.claude/CLAUDE.md": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/isolation": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/model": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/requests": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/skills.listed": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/streaming": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] sdk/tool-names": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] skills": {
-        "pass": 4
+        "pass": 5
       },
       "[sdk, mock hooks] turn": {
-        "pass": 4
+        "pass": 5
       },
       "[surface] binary": {
-        "pass": 4
+        "pass": 5
       }
     }
   }

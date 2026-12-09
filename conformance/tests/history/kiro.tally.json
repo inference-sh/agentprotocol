@@ -1,6 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45323736354": "2026-11-24",
     "agentprotocol Nightly 45544174960": "2026-11-25",
     "agentprotocol Nightly 45752786005": "2026-11-26",
     "agentprotocol Nightly 45937686117": "2026-11-27",
@@ -15,894 +14,1018 @@
     "agentprotocol Nightly 47476544852": "2026-12-05",
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
-    "agentprotocol Nightly 47983545055": "2026-12-08"
+    "agentprotocol Nightly 47983545055": "2026-12-08",
+    "agentprotocol Nightly 48225600812": "2026-12-09"
   },
   "versions": {
-    "3.5.0": {
+    "3.10.0": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
       },
       "[acp, belt hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, belt hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
       },
       "[acp, mock hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[acp, mock hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[direct] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
       },
       "[direct] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[direct] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
       },
       "[direct] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] direct.call": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] direct.messages": {
-        "pass:exact": 6
+        "pass:exact": 1
       },
       "[direct] direct.restart": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] direct.result": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] direct.system": {
-        "finding:added": 6
+        "finding:added": 1
       },
       "[direct] direct.tools": {
-        "pass:only": 6
+        "pass:only": 1
       },
       "[direct] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[direct] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, belt hooks] turn": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[headless, mock hooks] turn": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[inflight-cancel] acp/isolation": {
+        "pass": 1
       },
       "[inflight-cancel] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[inflight-cancel] acp/tool-names": {
+        "pass": 1
       },
       "[inflight-cancel] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 6
+        "finding:none": 1
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-cancel] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[inflight-hold] acp/isolation": {
+        "pass": 1
       },
       "[inflight-hold] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[inflight-hold] acp/tool-names": {
+        "pass": 1
       },
       "[inflight-hold] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] inflight.park": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 6
+        "finding:none": 1
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[inflight-hold] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
       },
       "[interactive, belt hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
       },
       "[interactive, mock hooks] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 7
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[probes] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
       },
       "[probes] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[probes] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
       },
       "[probes] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 6
+        "pass:no-search-tool": 1
       },
       "[probes] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] hidden.*": {
+        "pass:help": 1
       },
       "[probes] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] images.sent": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] inflight.park": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] inflight.reraise": {
-        "finding:none": 6
+        "finding:none": 1
       },
       "[probes] inflight.resume": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] inflight.resume-twice": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
       },
       "[probes] resume.context": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] resume.load": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] resume.replay": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seed.appended": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seed.hand-built": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 6
+        "pass:as-image": 1
       },
       "[probes] seedkinds.first user message": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 6
+        "pass:as-image": 1
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 6
+        "pass:as-image": 1
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 6
+        "finding:not-kept": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.tool result": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 6
+        "pass:as-image": 1
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:not-sent": 6
+        "pass:not-sent": 1
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:not-sent": 6
+        "pass:not-sent": 1
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 6
+        "pass:as-text": 1
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 6
+        "pass:as-image": 1
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 6
+        "finding:not-kept": 1
       },
       "[probes] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] skills": {
-        "pass": 6
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
       },
       "[probes] transcript": {
-        "pass": 6
-      },
-      "[probes] turn": {
-        "pass": 48
+        "pass": 1
       },
       "[probes] usage.account": {
-        "finding:not-reported": 6
+        "finding:not-reported": 1
       },
       "[probes] usage.context": {
-        "finding:not-reported": 6
+        "finding:not-reported": 1
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 6
+        "finding:not-reported": 1
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 6
+        "pass:unsupported": 1
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 6
+        "pass": 1
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 6
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Edit (Edit) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Read (Read) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model codex apply_patch (apply_patch) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model codex exec_command (exec_command) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model gemini write_file (write_file) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): kiro sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: kiro outside a session reports authenticated, api_key": {
+        "pass": 1
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 2
+        "pass": 1
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/hook.session-start": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/instructions../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/instructions.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
       },
       "[resume-kill] acp/model": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/requests": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 2
+        "pass": 1
       },
       "[resume-kill] acp/streaming": {
-        "pass": 6
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
       },
       "[resume-kill] binary": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] env.KIRO_API_KEY": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] hooks.install": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] instructions.written../.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] instructions.written.~/.kiro/steering/belt.md": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] resume.context": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] resume.load": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] resume.replay": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] session.answer": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] session.completed": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] session.start": {
-        "pass": 6
+        "pass": 1
       },
       "[resume-kill] skills": {
-        "pass": 6
+        "pass": 1
       },
       "[surface] binary": {
-        "pass": 6
+        "pass": 1
       }
     },
     "3.6.0": {

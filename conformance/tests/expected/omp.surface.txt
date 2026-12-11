@@ -37,6 +37,7 @@ predict
 ps
 read
 render
+render-system
 say
 search
 secrets
@@ -47,6 +48,7 @@ share
 shell
 size-bench
 skill
+spot
 ssh
 stats
 stream
@@ -76,6 +78,7 @@ zsh
 --export
 --extension
 --external-thinking
+--from-agy
 --from-claude
 --from-codex
 --goal

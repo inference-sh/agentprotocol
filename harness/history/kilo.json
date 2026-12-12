@@ -322,15 +322,15 @@
     {
       "version": "7.8.40",
       "first": "2026-11-28",
-      "last": "2026-12-09",
-      "runs": 13,
+      "last": "2026-12-12",
+      "runs": 16,
       "sources": [
         "agentprotocol Nightly 46105733940",
-        "agentprotocol Nightly 48225600812"
+        "agentprotocol Nightly 48928624241"
       ],
       "suites": [
         "f4af7ad063dc451fecf3d576c6e79e40737e55f0",
-        "a87a3e6bdfe90948a25a977abe60aab426d36fb8"
+        "e2a6fa8c0250c77e36f1ff9a6022539796659132"
       ],
       "green": true
     }
@@ -523,7 +523,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789273575.\\nThe project codename is HOOK-KILO-1796789273575.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048429928.\\nThe project codename is HOOK-KILO-1797048429928.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[acp, mock hooks] acp/hook-injection": [
@@ -833,7 +833,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789597916.\\nThe project codename is HOOK-KILO-1796789597916.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048751690.\\nThe project codename is HOOK-KILO-1797048751690.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[direct] acp/hook-injection": [
@@ -1229,7 +1229,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "headless: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789165221.\\nThe project codename is HOOK-KILO-1796789165221.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"\\\"What is the project codename? Reply ONLY the codename.\\\"\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time...)"
+        "message": "headless: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048335622.\\nThe project codename is HOOK-KILO-1797048335622.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"\\\"What is the project codename? Reply ONLY the codename.\\\"\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time...)"
       }
     ],
     "[headless, mock hooks] headless/hook-injection": [
@@ -1506,7 +1506,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789505915.\\nThe project codename is HOOK-KILO-1796789505915.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048665781.\\nThe project codename is HOOK-KILO-1797048665781.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[inflight-cancel] acp/hook-injection": [
@@ -1711,7 +1711,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789552247.\\nThe project codename is HOOK-KILO-1796789552247.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048709056.\\nThe project codename is HOOK-KILO-1797048709056.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[inflight-hold] acp/hook-injection": [
@@ -2119,7 +2119,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "interactive: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789219665.\\nThe project codename is HOOK-KILO-1796789219665.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "interactive: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048380843.\\nThe project codename is HOOK-KILO-1797048380843.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[interactive, mock hooks] interactive/hook-injection": [
@@ -2253,7 +2253,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789153019.\\nThe project codename is HOOK-KILO-1796789153019.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048330862.\\nThe project codename is HOOK-KILO-1797048330862.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[probes] acp/hook-injection": [
@@ -2915,7 +2915,7 @@
         "from": "7.8.40",
         "last": "7.8.40",
         "outcome": "finding",
-        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1796789464591.\\nThe project codename is HOOK-KILO-1796789464591.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
+        "message": "acp: kilo changed input[1] between the tool call and its result, so the prompt cache misses from there (before: {\"content\":\"The project codename is HOOK-KILO-1797048625908.\\nThe project codename is HOOK-KILO-1797048625908.\",\"role\":\"system\"}; after: {\"content\":[{\"text\":\"What is the project codename? Reply ONLY the codename.\",\"type\":\"input_text\"},{\"text\":\"\\n\\n\\u003cenvironment_details\\u003e\\nMessage time: 20...)"
       }
     ],
     "[resume-kill] acp/hook-injection": [

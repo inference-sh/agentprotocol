@@ -225,15 +225,15 @@
     {
       "version": "1.19.6",
       "first": "2026-11-17",
-      "last": "2026-12-09",
-      "runs": 25,
+      "last": "2026-12-12",
+      "runs": 28,
       "sources": [
         "agentprotocol Nightly 44079124745",
-        "agentprotocol Nightly 48225600812"
+        "agentprotocol Nightly 48928624241"
       ],
       "suites": [
         "011272d86a30b6b9907932b972aa98810e36cd17",
-        "a87a3e6bdfe90948a25a977abe60aab426d36fb8"
+        "e2a6fa8c0250c77e36f1ff9a6022539796659132"
       ],
       "green": true
     }
@@ -2443,7 +2443,8 @@
       {
         "from": "1.19.6",
         "last": "1.19.6",
-        "outcome": "mixed"
+        "outcome": "pass:as-image",
+        "message": "seed shapes (file-uri): opencode sent the image's bytes (codec kept them inline: true)"
       }
     ],
     "[probes] seedkinds.first user message": [
@@ -2617,7 +2618,8 @@
       {
         "from": "1.19.6",
         "last": "1.19.6",
-        "outcome": "mixed"
+        "outcome": "pass:as-image",
+        "message": "seed shapes (user-attachments): opencode sent the attached image as image data"
       }
     ],
     "[probes] seedkinds.user-attachments.pdf": [

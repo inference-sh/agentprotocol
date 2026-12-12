@@ -268,13 +268,15 @@
     {
       "version": "0.73.0",
       "first": "2026-12-09",
-      "last": "2026-12-09",
-      "runs": 1,
+      "last": "2026-12-12",
+      "runs": 4,
       "sources": [
-        "agentprotocol Nightly 48225600812"
+        "agentprotocol Nightly 48225600812",
+        "agentprotocol Nightly 48928624241"
       ],
       "suites": [
-        "a87a3e6bdfe90948a25a977abe60aab426d36fb8"
+        "a87a3e6bdfe90948a25a977abe60aab426d36fb8",
+        "e2a6fa8c0250c77e36f1ff9a6022539796659132"
       ],
       "green": true
     }
@@ -945,7 +947,7 @@
         "from": "0.65.0",
         "last": "0.73.0",
         "outcome": "finding:added",
-        "message": "direct: gemini added 542 characters to the conversation: \"\u003csession_context\u003e\\nThis is the Gemini CLI. We are setting up the context for our chat.\\nToday's date is Wednesday, December 9, 2026 (formatted according to the user's locale).\\nMy operating system is: linux\\nThe project's temporary directory is: /tmp/harness-test-gemini-243863791/.gemini/tmp/llm-gemini-\""
+        "message": "direct: gemini added 536 characters to the conversation: \"\u003csession_context\u003e\\nThis is the Gemini CLI. We are setting up the context for our chat.\\nToday's date is Saturday, December 12, 2026 (formatted according to the user's locale).\\nMy operating system is: linux\\nThe project's temporary directory is: /tmp/harness-test-gemini-341621496/.gemini/tmp/llm-gemini-\""
       }
     ],
     "[direct] direct.restart": [

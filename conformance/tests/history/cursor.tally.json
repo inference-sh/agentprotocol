@@ -1,8 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45544174960": "2026-11-25",
-    "agentprotocol Nightly 45752786005": "2026-11-26",
-    "agentprotocol Nightly 45937686117": "2026-11-27",
     "agentprotocol Nightly 46105733940": "2026-11-28",
     "agentprotocol Nightly 46223097940": "2026-11-29",
     "agentprotocol Nightly 46350844581": "2026-11-30",
@@ -15,7 +12,10 @@
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
     "agentprotocol Nightly 47983545055": "2026-12-08",
-    "agentprotocol Nightly 48225600812": "2026-12-09"
+    "agentprotocol Nightly 48225600812": "2026-12-09",
+    "agentprotocol Nightly 48469121481": "2026-12-10",
+    "agentprotocol Nightly 48710475716": "2026-12-11",
+    "agentprotocol Nightly 48928624241": "2026-12-12"
   },
   "versions": {
     "2026.11.22": {
@@ -3893,1292 +3893,2582 @@
     },
     "2026.12.04": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, belt hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[acp, mock hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[direct] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[direct] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, belt hooks] turn": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[headless, mock hooks] turn": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 6
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-cancel] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] inflight.park": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 6
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[inflight-hold] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] *": {
-        "pass": 35
+        "pass": 42
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.agent_store_conflict_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.background_shell_spawn_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.canvas_diagnostics_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.computer_use_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.computer_use_end_turn_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.conversation_search_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.delete_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.diagnostics_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.execute_hook_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.fetch_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.force_background_shell_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.force_background_subagent_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.git_diff_request": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.grep_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.list_mcp_resources_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.ls_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.mcp_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.mcp_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.mcp_state_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.mini_swe_agent_bash_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.read_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.read_mcp_resource_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.record_screen_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.redacted_read_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.request_context_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.shell_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.shell_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.shell_stream_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.smart_mode_classifier_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.subagent_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.subagent_await_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.web_fetch_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.write_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.exec.write_shell_stdin_args": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/cursor.flag.*": {
-        "pass": 125
+        "pass": 150
       },
       "[probes] acp/cursor.snapshot": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[probes] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 5
+        "pass:no-search-tool": 6
       },
       "[probes] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] hidden.*": {
-        "pass:acp": 5,
-        "pass:help": 60
+        "pass:acp": 6,
+        "pass:help": 72
       },
       "[probes] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] images.declined": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] images.named": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] inflight.park": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 6
       },
       "[probes] inflight.resume": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] inflight.resume-twice": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] plugin.reinstall": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] plugin.setup": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] plugin.uninstall": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] resume.context": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] resume.load": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] resume.replay": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seed.appended": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seed.hand-built": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.compaction.history": {
-        "finding:summary-only": 5
+        "finding:summary-only": 6
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-reference": 5
+        "pass:as-reference": 6
       },
       "[probes] seedkinds.first user message": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.image-only-result": {
-        "finding:image-not-kept": 5
+        "finding:image-not-kept": 6
       },
       "[probes] seedkinds.in-message-result": {
-        "finding:image-not-kept": 5
+        "finding:image-not-kept": 6
       },
       "[probes] seedkinds.reasoning": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "finding:dropped-user": 5
+        "finding:dropped-user": 6
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.retired-tool.history": {
-        "finding:summary-only": 5
+        "finding:summary-only": 6
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.tool result": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.tool-image": {
-        "finding:not-kept": 5
+        "finding:not-kept": 6
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 5
+        "pass:sent": 6
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 5
+        "pass:sent": 6
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 5
+        "pass:as-text": 6
       },
       "[probes] seedkinds.user-attachments.image": {
-        "finding:not-kept": 5
+        "finding:not-kept": 6
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 5
+        "finding:not-kept": 6
       },
       "[probes] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] skills.reinstall": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] skills.unlisted": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] transcript": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] usage.account": {
-        "finding:not-reported": 5
+        "finding:not-reported": 6
       },
       "[probes] usage.context": {
-        "finding:not-reported": 5
+        "finding:not-reported": 6
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 5
+        "finding:not-reported": 6
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 5
+        "pass:unsupported": 6
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 5
+        "finding:not-reported": 6
       },
       "[probes] ~seed kinds: cursor gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed kinds: cursor gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed kinds: cursor gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed kinds: cursor gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed kinds: cursor gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed kinds: cursor gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~seed shapes (parallel-same-id): cursor sent N structured calls (N text mentions) and N of N results": {
-        "pass": 5
+        "pass": 6
       },
       "[probes] ~usage: cursor outside a session reports authenticated, api_key": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 6
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/model": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] acp/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] resume.context": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] resume.load": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] resume.replay": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] session.answer": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] session.completed": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] session.start": {
-        "pass": 5
+        "pass": 6
       },
       "[resume-kill] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[surface] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] binary": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] env.CURSOR_API_ENDPOINT": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] env.CURSOR_API_KEY": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.agent_store_conflict_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.background_shell_spawn_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.canvas_diagnostics_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.computer_use_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.computer_use_end_turn_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.conversation_search_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.delete_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.diagnostics_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.execute_hook_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.fetch_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.force_background_shell_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.force_background_subagent_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.git_diff_request": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.grep_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.list_mcp_resources_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.ls_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.mcp_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.mcp_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.mcp_state_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.mini_swe_agent_bash_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.read_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.read_mcp_resource_exec_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.record_screen_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.redacted_read_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.request_context_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.shell_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.shell_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.shell_stream_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.smart_mode_classifier_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.subagent_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.subagent_await_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.web_fetch_allowlist_precheck_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.write_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.exec.write_shell_stdin_args": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/cursor.flag.*": {
-        "pass": 125
+        "pass": 150
       },
       "[tools-headless] headless/cursor.snapshot": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook-injection": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.post-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.pre-compact": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.pre-tool": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.prompt": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.session-start": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/hook.stop": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/instructions../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/isolation": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/model": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/requests": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/skills.listed": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] headless/streaming": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] hooks.install": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] instructions.written../.cursor/rules/belt.mdc": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] skills": {
-        "pass": 5
+        "pass": 6
       },
       "[tools-headless] turn": {
-        "pass": 5
+        "pass": 6
+      }
+    },
+    "2026.12.10": {
+      "[acp, belt hooks] acp/belt-hook.post-tool": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/belt-hook.pre-compact": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/belt-hook.pre-tool": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/belt-hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, belt hooks] belt-hook-shape": {
+        "pass": 2
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 2
+      },
+      "[acp, belt hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[acp, belt hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 2
+      },
+      "[acp, belt hooks] hooks.project-copy": {
+        "pass": 2
+      },
+      "[acp, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 2
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 2
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 2
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook-injection": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 2
+      },
+      "[acp, mock hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[acp, mock hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 2
+      },
+      "[acp, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 2
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 2
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 2
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 2
+      },
+      "[direct] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[direct] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[direct] acp/hook-injection": {
+        "pass": 2
+      },
+      "[direct] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[direct] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[direct] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[direct] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 2
+      },
+      "[direct] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[direct] acp/isolation": {
+        "pass": 2
+      },
+      "[direct] acp/model": {
+        "pass": 2
+      },
+      "[direct] acp/requests": {
+        "pass": 2
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 2
+      },
+      "[direct] acp/streaming": {
+        "pass": 2
+      },
+      "[direct] binary": {
+        "pass": 2
+      },
+      "[direct] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[direct] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[direct] hooks.install": {
+        "pass": 2
+      },
+      "[direct] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[direct] session.answer": {
+        "pass": 2
+      },
+      "[direct] session.completed": {
+        "pass": 2
+      },
+      "[direct] session.start": {
+        "pass": 2
+      },
+      "[direct] skills": {
+        "pass": 2
+      },
+      "[headless, belt hooks] belt-hook-shape": {
+        "pass": 2
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 2
+      },
+      "[headless, belt hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[headless, belt hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.post-tool": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.pre-compact": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.pre-tool": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.session-start": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 2
+      },
+      "[headless, belt hooks] hooks.project-copy": {
+        "pass": 2
+      },
+      "[headless, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 2
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 2
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 2
+      },
+      "[headless, mock hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[headless, mock hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook-injection": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.post-tool": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.pre-compact": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.pre-tool": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.session-start": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 2
+      },
+      "[headless, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 2
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook-injection": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[inflight-cancel] acp/hook.stop": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/isolation": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/model": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/requests": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/skills.listed": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-cancel] binary": {
+        "pass": 2
+      },
+      "[inflight-cancel] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[inflight-cancel] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[inflight-cancel] hooks.install": {
+        "pass": 2
+      },
+      "[inflight-cancel] inflight.park": {
+        "pass": 2
+      },
+      "[inflight-cancel] inflight.reraise": {
+        "finding:none": 2
+      },
+      "[inflight-cancel] inflight.resume": {
+        "pass": 2
+      },
+      "[inflight-cancel] inflight.resume-twice": {
+        "pass": 2
+      },
+      "[inflight-cancel] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[inflight-cancel] session.answer": {
+        "pass": 2
+      },
+      "[inflight-cancel] session.completed": {
+        "pass": 2
+      },
+      "[inflight-cancel] session.start": {
+        "pass": 2
+      },
+      "[inflight-cancel] skills": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook-injection": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[inflight-hold] acp/hook.stop": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/isolation": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/model": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/requests": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/skills.listed": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-hold] binary": {
+        "pass": 2
+      },
+      "[inflight-hold] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[inflight-hold] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[inflight-hold] hooks.install": {
+        "pass": 2
+      },
+      "[inflight-hold] inflight.park": {
+        "pass": 2
+      },
+      "[inflight-hold] inflight.reraise": {
+        "finding:none": 2
+      },
+      "[inflight-hold] inflight.resume": {
+        "pass": 2
+      },
+      "[inflight-hold] inflight.resume-twice": {
+        "pass": 2
+      },
+      "[inflight-hold] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[inflight-hold] session.answer": {
+        "pass": 2
+      },
+      "[inflight-hold] session.completed": {
+        "pass": 2
+      },
+      "[inflight-hold] session.start": {
+        "pass": 2
+      },
+      "[inflight-hold] skills": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] belt-hook-shape": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] hooks.project-copy": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.session-start": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook-injection": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.post-tool": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.pre-compact": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.pre-tool": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.session-start": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 2
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 2
+      },
+      "[probes] *": {
+        "pass": 14
+      },
+      "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[probes] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.agent_store_conflict_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.background_shell_spawn_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.canvas_diagnostics_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.computer_use_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.computer_use_end_turn_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.conversation_search_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.delete_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.diagnostics_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.execute_hook_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.fetch_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.force_background_shell_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.force_background_subagent_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.git_diff_request": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.grep_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.list_mcp_resources_exec_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.ls_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.mcp_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.mcp_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.mcp_state_exec_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.mini_swe_agent_bash_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.read_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.read_mcp_resource_exec_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.record_screen_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.redacted_read_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.request_context_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.shell_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.shell_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.shell_stream_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.smart_mode_classifier_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.subagent_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.subagent_await_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.web_fetch_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.write_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.exec.write_shell_stdin_args": {
+        "pass": 2
+      },
+      "[probes] acp/cursor.flag.*": {
+        "pass": 50
+      },
+      "[probes] acp/cursor.snapshot": {
+        "pass": 2
+      },
+      "[probes] acp/hook-injection": {
+        "pass": 2
+      },
+      "[probes] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[probes] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[probes] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[probes] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 2
+      },
+      "[probes] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[probes] acp/isolation": {
+        "pass": 2
+      },
+      "[probes] acp/model": {
+        "pass": 2
+      },
+      "[probes] acp/requests": {
+        "pass": 2
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 2
+      },
+      "[probes] acp/streaming": {
+        "pass": 2
+      },
+      "[probes] binary": {
+        "pass": 2
+      },
+      "[probes] deferred.armed": {
+        "pass:no-search-tool": 2
+      },
+      "[probes] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[probes] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[probes] hidden.*": {
+        "pass:acp": 2,
+        "pass:help": 24
+      },
+      "[probes] hooks.install": {
+        "pass": 2
+      },
+      "[probes] images.declined": {
+        "pass": 2
+      },
+      "[probes] images.named": {
+        "pass": 2
+      },
+      "[probes] inflight.park": {
+        "pass": 2
+      },
+      "[probes] inflight.reraise": {
+        "finding:none": 2
+      },
+      "[probes] inflight.resume": {
+        "pass": 2
+      },
+      "[probes] inflight.resume-twice": {
+        "pass": 2
+      },
+      "[probes] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 2
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 2
+      },
+      "[probes] plugin.setup": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 2
+      },
+      "[probes] resume.context": {
+        "pass": 2
+      },
+      "[probes] resume.load": {
+        "pass": 2
+      },
+      "[probes] resume.replay": {
+        "pass": 2
+      },
+      "[probes] seed.appended": {
+        "pass": 2
+      },
+      "[probes] seed.hand-built": {
+        "pass": 2
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 2
+      },
+      "[probes] seedkinds.compaction.context": {
+        "pass": 2
+      },
+      "[probes] seedkinds.compaction.history": {
+        "finding:summary-only": 2
+      },
+      "[probes] seedkinds.compaction.request": {
+        "pass": 2
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-reference": 2
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 2
+      },
+      "[probes] seedkinds.image-only-result": {
+        "finding:image-not-kept": 2
+      },
+      "[probes] seedkinds.in-message-result": {
+        "finding:image-not-kept": 2
+      },
+      "[probes] seedkinds.reasoning": {
+        "pass": 2
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "pass": 2
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "finding:dropped-user": 2
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "pass": 2
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "pass": 2
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "finding:summary-only": 2
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "pass": 2
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 2
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 2
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 2
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 2
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 2
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 2
+      },
+      "[probes] seedkinds.tool-image": {
+        "finding:not-kept": 2
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 2
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 2
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 2
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 2
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 2
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "finding:not-kept": 2
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "finding:not-kept": 2
+      },
+      "[probes] session.answer": {
+        "pass": 2
+      },
+      "[probes] session.completed": {
+        "pass": 2
+      },
+      "[probes] session.start": {
+        "pass": 2
+      },
+      "[probes] skills": {
+        "pass": 2
+      },
+      "[probes] skills.reinstall": {
+        "pass": 2
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 2
+      },
+      "[probes] skills.unlisted": {
+        "pass": 2
+      },
+      "[probes] transcript": {
+        "pass": 2
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 2
+      },
+      "[probes] usage.context": {
+        "finding:not-reported": 2
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 2
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 2
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 2
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: cursor gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed shapes (parallel-same-id): cursor sent N structured calls (N text mentions) and N of N results": {
+        "pass": 2
+      },
+      "[probes] ~usage: cursor outside a session reports authenticated, api_key": {
+        "pass": 2
+      },
+      "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[resume-kill] acp/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook-injection": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook.post-tool": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook.pre-compact": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook.pre-tool": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 2
+      },
+      "[resume-kill] acp/hook.session-start": {
+        "skip:known-missing": 2
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 2
+      },
+      "[resume-kill] acp/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 2
+      },
+      "[resume-kill] acp/model": {
+        "pass": 2
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 2
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 2
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 2
+      },
+      "[resume-kill] binary": {
+        "pass": 2
+      },
+      "[resume-kill] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[resume-kill] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 2
+      },
+      "[resume-kill] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[resume-kill] resume.context": {
+        "pass": 2
+      },
+      "[resume-kill] resume.load": {
+        "pass": 2
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 2
+      },
+      "[resume-kill] session.answer": {
+        "pass": 2
+      },
+      "[resume-kill] session.completed": {
+        "pass": 2
+      },
+      "[resume-kill] session.start": {
+        "pass": 2
+      },
+      "[resume-kill] skills": {
+        "pass": 2
+      },
+      "[surface] binary": {
+        "pass": 2
+      },
+      "[tools-headless] binary": {
+        "pass": 2
+      },
+      "[tools-headless] env.CURSOR_API_ENDPOINT": {
+        "pass": 2
+      },
+      "[tools-headless] env.CURSOR_API_KEY": {
+        "pass": 2
+      },
+      "[tools-headless] headless/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[tools-headless] headless/-hook.pre-tool.stdin": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.agent_store_conflict_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.background_shell_spawn_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.canvas_diagnostics_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.computer_use_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.computer_use_end_turn_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.conversation_search_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.delete_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.diagnostics_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.execute_hook_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.fetch_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.force_background_shell_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.force_background_subagent_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.git_diff_request": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.grep_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.list_mcp_resources_exec_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.ls_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.mcp_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.mcp_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.mcp_state_exec_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.mini_swe_agent_bash_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.read_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.read_mcp_resource_exec_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.record_screen_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.redacted_read_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.request_context_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.shell_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.shell_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.shell_stream_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.smart_mode_classifier_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.subagent_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.subagent_await_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.web_fetch_allowlist_precheck_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.write_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.exec.write_shell_stdin_args": {
+        "pass": 2
+      },
+      "[tools-headless] headless/cursor.flag.*": {
+        "pass": 50
+      },
+      "[tools-headless] headless/cursor.snapshot": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook-injection": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.post-tool": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.pre-compact": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.pre-tool": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.prompt": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.session-start": {
+        "pass": 2
+      },
+      "[tools-headless] headless/hook.stop": {
+        "pass": 2
+      },
+      "[tools-headless] headless/instructions../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[tools-headless] headless/isolation": {
+        "pass": 2
+      },
+      "[tools-headless] headless/model": {
+        "pass": 2
+      },
+      "[tools-headless] headless/requests": {
+        "pass": 2
+      },
+      "[tools-headless] headless/skills.listed": {
+        "pass": 2
+      },
+      "[tools-headless] headless/streaming": {
+        "pass": 2
+      },
+      "[tools-headless] hooks.install": {
+        "pass": 2
+      },
+      "[tools-headless] instructions.written../.cursor/rules/belt.mdc": {
+        "pass": 2
+      },
+      "[tools-headless] skills": {
+        "pass": 2
+      },
+      "[tools-headless] turn": {
+        "pass": 2
       }
     }
   }

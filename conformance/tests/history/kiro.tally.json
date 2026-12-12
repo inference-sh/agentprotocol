@@ -1,8 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45544174960": "2026-11-25",
-    "agentprotocol Nightly 45752786005": "2026-11-26",
-    "agentprotocol Nightly 45937686117": "2026-11-27",
     "agentprotocol Nightly 46105733940": "2026-11-28",
     "agentprotocol Nightly 46223097940": "2026-11-29",
     "agentprotocol Nightly 46350844581": "2026-11-30",
@@ -15,7 +12,10 @@
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
     "agentprotocol Nightly 47983545055": "2026-12-08",
-    "agentprotocol Nightly 48225600812": "2026-12-09"
+    "agentprotocol Nightly 48225600812": "2026-12-09",
+    "agentprotocol Nightly 48469121481": "2026-12-10",
+    "agentprotocol Nightly 48710475716": "2026-12-11",
+    "agentprotocol Nightly 48928624241": "2026-12-12"
   },
   "versions": {
     "3.10.0": {
@@ -1028,7 +1028,7 @@
         "pass": 1
       }
     },
-    "3.6.0": {
+    "3.10.1": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "pass": 1
       },
@@ -1050,6 +1050,9 @@
       "[acp, belt hooks] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
       "[acp, belt hooks] acp/model": {
         "pass": 1
       },
@@ -1060,6 +1063,9 @@
         "pass": 1
       },
       "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
         "pass": 1
       },
       "[acp, belt hooks] binary": {
@@ -1122,6 +1128,9 @@
       "[acp, mock hooks] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
       "[acp, mock hooks] acp/model": {
         "pass": 1
       },
@@ -1132,6 +1141,9 @@
         "pass": 1
       },
       "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
         "pass": 1
       },
       "[acp, mock hooks] binary": {
@@ -1191,6 +1203,9 @@
       "[direct] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
       "[direct] acp/model": {
         "pass": 1
       },
@@ -1201,6 +1216,9 @@
         "pass": 1
       },
       "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
         "pass": 1
       },
       "[direct] binary": {
@@ -1269,6 +1287,9 @@
       "[headless, belt hooks] headless/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
       "[headless, belt hooks] headless/model": {
         "pass": 1
       },
@@ -1279,6 +1300,9 @@
         "pass": 1
       },
       "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
         "pass": 1
       },
       "[headless, belt hooks] hooks.install": {
@@ -1323,6 +1347,9 @@
       "[headless, mock hooks] headless/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
       "[headless, mock hooks] headless/model": {
         "pass": 1
       },
@@ -1333,6 +1360,9 @@
         "pass": 1
       },
       "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
         "pass": 1
       },
       "[headless, mock hooks] hooks.install": {
@@ -1380,6 +1410,9 @@
       "[inflight-cancel] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[inflight-cancel] acp/isolation": {
+        "pass": 1
+      },
       "[inflight-cancel] acp/model": {
         "pass": 1
       },
@@ -1390,6 +1423,9 @@
         "pass": 1
       },
       "[inflight-cancel] acp/streaming": {
+        "pass": 1
+      },
+      "[inflight-cancel] acp/tool-names": {
         "pass": 1
       },
       "[inflight-cancel] binary": {
@@ -1461,6 +1497,9 @@
       "[inflight-hold] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[inflight-hold] acp/isolation": {
+        "pass": 1
+      },
       "[inflight-hold] acp/model": {
         "pass": 1
       },
@@ -1471,6 +1510,9 @@
         "pass": 1
       },
       "[inflight-hold] acp/streaming": {
+        "pass": 1
+      },
+      "[inflight-hold] acp/tool-names": {
         "pass": 1
       },
       "[inflight-hold] binary": {
@@ -1545,6 +1587,9 @@
       "[interactive, belt hooks] interactive/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
       "[interactive, belt hooks] interactive/model": {
         "pass": 1
       },
@@ -1555,6 +1600,9 @@
         "pass": 1
       },
       "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
         "pass": 1
       },
       "[interactive, belt hooks] skills": {
@@ -1599,6 +1647,9 @@
       "[interactive, mock hooks] interactive/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
       "[interactive, mock hooks] interactive/model": {
         "pass": 1
       },
@@ -1611,6 +1662,9 @@
       "[interactive, mock hooks] interactive/streaming": {
         "pass": 1
       },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
       "[interactive, mock hooks] skills": {
         "pass": 1
       },
@@ -1619,6 +1673,9 @@
       },
       "[interactive, mock hooks] tui.start": {
         "pass": 1
+      },
+      "[probes] *": {
+        "pass": 7
       },
       "[probes] acp/-hook.post-tool.stdin": {
         "pass": 1
@@ -1650,6 +1707,9 @@
       "[probes] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
       "[probes] acp/model": {
         "pass": 1
       },
@@ -1660,6 +1720,9 @@
         "pass": 1
       },
       "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
         "pass": 1
       },
       "[probes] binary": {
@@ -1696,6 +1759,27 @@
         "pass": 1
       },
       "[probes] instructions.written.~/.kiro/steering/belt.md": {
+        "pass": 1
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 1
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
         "pass": 1
       },
       "[probes] resume.context": {
@@ -1812,11 +1896,17 @@
       "[probes] skills": {
         "pass": 1
       },
-      "[probes] transcript": {
+      "[probes] skills.reinstall": {
         "pass": 1
       },
-      "[probes] turn": {
-        "pass": 8
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
       },
       "[probes] usage.account": {
         "finding:not-reported": 1
@@ -1835,6 +1925,30 @@
       },
       "[probes] usage.turn": {
         "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Edit (Edit) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Read (Read) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model codex apply_patch (apply_patch) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model codex exec_command (exec_command) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model gemini write_file (write_file) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: kiro gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): kiro sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: kiro outside a session reports authenticated, api_key": {
+        "pass": 1
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
         "pass": 1
@@ -1866,6 +1980,9 @@
       "[resume-kill] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 1
       },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
       "[resume-kill] acp/model": {
         "pass": 1
       },
@@ -1876,6 +1993,9 @@
         "pass": 1
       },
       "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
         "pass": 1
       },
       "[resume-kill] binary": {
@@ -1918,7 +2038,7 @@
         "pass": 1
       }
     },
-    "3.6.2": {
+    "3.10.2": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "pass": 2
       },
@@ -1940,6 +2060,9 @@
       "[acp, belt hooks] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 2
+      },
       "[acp, belt hooks] acp/model": {
         "pass": 2
       },
@@ -1950,6 +2073,9 @@
         "pass": 2
       },
       "[acp, belt hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, belt hooks] binary": {
@@ -2012,6 +2138,9 @@
       "[acp, mock hooks] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/model": {
         "pass": 2
       },
@@ -2022,6 +2151,9 @@
         "pass": 2
       },
       "[acp, mock hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, mock hooks] binary": {
@@ -2081,6 +2213,9 @@
       "[direct] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[direct] acp/isolation": {
+        "pass": 2
+      },
       "[direct] acp/model": {
         "pass": 2
       },
@@ -2091,6 +2226,9 @@
         "pass": 2
       },
       "[direct] acp/streaming": {
+        "pass": 2
+      },
+      "[direct] acp/tool-names": {
         "pass": 2
       },
       "[direct] binary": {
@@ -2159,6 +2297,9 @@
       "[headless, belt hooks] headless/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 2
+      },
       "[headless, belt hooks] headless/model": {
         "pass": 2
       },
@@ -2169,6 +2310,9 @@
         "pass": 2
       },
       "[headless, belt hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, belt hooks] hooks.install": {
@@ -2213,6 +2357,9 @@
       "[headless, mock hooks] headless/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/model": {
         "pass": 2
       },
@@ -2223,6 +2370,9 @@
         "pass": 2
       },
       "[headless, mock hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, mock hooks] hooks.install": {
@@ -2270,6 +2420,9 @@
       "[inflight-cancel] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[inflight-cancel] acp/isolation": {
+        "pass": 2
+      },
       "[inflight-cancel] acp/model": {
         "pass": 2
       },
@@ -2280,6 +2433,9 @@
         "pass": 2
       },
       "[inflight-cancel] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/tool-names": {
         "pass": 2
       },
       "[inflight-cancel] binary": {
@@ -2351,6 +2507,9 @@
       "[inflight-hold] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[inflight-hold] acp/isolation": {
+        "pass": 2
+      },
       "[inflight-hold] acp/model": {
         "pass": 2
       },
@@ -2361,6 +2520,9 @@
         "pass": 2
       },
       "[inflight-hold] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/tool-names": {
         "pass": 2
       },
       "[inflight-hold] binary": {
@@ -2435,6 +2597,9 @@
       "[interactive, belt hooks] interactive/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 2
+      },
       "[interactive, belt hooks] interactive/model": {
         "pass": 2
       },
@@ -2445,6 +2610,9 @@
         "pass": 2
       },
       "[interactive, belt hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
         "pass": 2
       },
       "[interactive, belt hooks] skills": {
@@ -2489,6 +2657,9 @@
       "[interactive, mock hooks] interactive/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/model": {
         "pass": 2
       },
@@ -2501,6 +2672,9 @@
       "[interactive, mock hooks] interactive/streaming": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 2
+      },
       "[interactive, mock hooks] skills": {
         "pass": 2
       },
@@ -2509,6 +2683,9 @@
       },
       "[interactive, mock hooks] tui.start": {
         "pass": 2
+      },
+      "[probes] *": {
+        "pass": 14
       },
       "[probes] acp/-hook.post-tool.stdin": {
         "pass": 2
@@ -2540,6 +2717,9 @@
       "[probes] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[probes] acp/isolation": {
+        "pass": 2
+      },
       "[probes] acp/model": {
         "pass": 2
       },
@@ -2550,6 +2730,9 @@
         "pass": 2
       },
       "[probes] acp/streaming": {
+        "pass": 2
+      },
+      "[probes] acp/tool-names": {
         "pass": 2
       },
       "[probes] binary": {
@@ -2586,6 +2769,27 @@
         "pass": 2
       },
       "[probes] instructions.written.~/.kiro/steering/belt.md": {
+        "pass": 2
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 2
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 2
+      },
+      "[probes] plugin.setup": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall.leftovers": {
         "pass": 2
       },
       "[probes] resume.context": {
@@ -2702,11 +2906,17 @@
       "[probes] skills": {
         "pass": 2
       },
-      "[probes] transcript": {
+      "[probes] skills.reinstall": {
         "pass": 2
       },
-      "[probes] turn": {
-        "pass": 16
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 2
+      },
+      "[probes] skills.unlisted": {
+        "pass": 2
+      },
+      "[probes] transcript": {
+        "pass": 2
       },
       "[probes] usage.account": {
         "finding:not-reported": 2
@@ -2725,6 +2935,30 @@
       },
       "[probes] usage.turn": {
         "finding:not-reported": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Edit (Edit) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model claude Read (Read) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model codex apply_patch (apply_patch) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model codex exec_command (exec_command) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model gemini write_file (write_file) as a tool call named \"dummy\"; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kiro gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed shapes (parallel-same-id): kiro sent N structured calls (N text mentions) and N of N results": {
+        "pass": 2
+      },
+      "[probes] ~usage: kiro outside a session reports authenticated, api_key": {
+        "pass": 2
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
         "pass": 2
@@ -2756,6 +2990,9 @@
       "[resume-kill] acp/instructions.~/.kiro/steering/belt.md": {
         "pass": 2
       },
+      "[resume-kill] acp/isolation": {
+        "pass": 2
+      },
       "[resume-kill] acp/model": {
         "pass": 2
       },
@@ -2766,6 +3003,9 @@
         "pass": 2
       },
       "[resume-kill] acp/streaming": {
+        "pass": 2
+      },
+      "[resume-kill] acp/tool-names": {
         "pass": 2
       },
       "[resume-kill] binary": {

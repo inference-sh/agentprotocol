@@ -1,8 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 45544174960": "2026-11-25",
-    "agentprotocol Nightly 45752786005": "2026-11-26",
-    "agentprotocol Nightly 45937686117": "2026-11-27",
     "agentprotocol Nightly 46105733940": "2026-11-28",
     "agentprotocol Nightly 46223097940": "2026-11-29",
     "agentprotocol Nightly 46350844581": "2026-11-30",
@@ -15,10 +12,13 @@
     "agentprotocol Nightly 47606265551": "2026-12-06",
     "agentprotocol Nightly 47746576399": "2026-12-07",
     "agentprotocol Nightly 47983545055": "2026-12-08",
-    "agentprotocol Nightly 48225600812": "2026-12-09"
+    "agentprotocol Nightly 48225600812": "2026-12-09",
+    "agentprotocol Nightly 48469121481": "2026-12-10",
+    "agentprotocol Nightly 48710475716": "2026-12-11",
+    "agentprotocol Nightly 48928624241": "2026-12-12"
   },
   "versions": {
-    "2.7.3": {
+    "2.10.0": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "pass": 2
       },
@@ -31,10 +31,16 @@
       "[acp, belt hooks] acp/belt-hook.stop": {
         "pass": 2
       },
+      "[acp, belt hooks] acp/cache-prefix": {
+        "pass": 2
+      },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
         "pass": 2
       },
       "[acp, belt hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/isolation": {
         "pass": 2
       },
       "[acp, belt hooks] acp/model": {
@@ -47,6 +53,9 @@
         "pass": 2
       },
       "[acp, belt hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, belt hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, belt hooks] belt-hook-shape": {
@@ -85,6 +94,9 @@
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/cache-prefix": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/hook-injection": {
         "pass": 2
       },
@@ -106,6 +118,9 @@
       "[acp, mock hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 2
+      },
       "[acp, mock hooks] acp/model": {
         "pass": 2
       },
@@ -116,6 +131,9 @@
         "pass": 2
       },
       "[acp, mock hooks] acp/streaming": {
+        "pass": 2
+      },
+      "[acp, mock hooks] acp/tool-names": {
         "pass": 2
       },
       "[acp, mock hooks] binary": {
@@ -148,6 +166,9 @@
       "[direct] acp/-hook.post-tool.stdin": {
         "pass": 2
       },
+      "[direct] acp/cache-prefix": {
+        "pass": 2
+      },
       "[direct] acp/hook-injection": {
         "pass": 2
       },
@@ -169,6 +190,9 @@
       "[direct] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[direct] acp/isolation": {
+        "pass": 2
+      },
       "[direct] acp/model": {
         "pass": 2
       },
@@ -179,6 +203,9 @@
         "pass": 2
       },
       "[direct] acp/streaming": {
+        "pass": 2
+      },
+      "[direct] acp/tool-names": {
         "pass": 2
       },
       "[direct] binary": {
@@ -200,7 +227,7 @@
         "pass:exact": 2
       },
       "[direct] direct.tools": {
-        "finding:more": 2
+        "pass:only": 2
       },
       "[direct] env.KIMI_CODE_BASE_URL": {
         "pass": 2
@@ -247,10 +274,16 @@
       "[headless, belt hooks] headless/belt-hook.stop": {
         "pass": 2
       },
+      "[headless, belt hooks] headless/cache-prefix": {
+        "pass": 2
+      },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
         "pass": 2
       },
       "[headless, belt hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/isolation": {
         "pass": 2
       },
       "[headless, belt hooks] headless/model": {
@@ -263,6 +296,9 @@
         "pass": 2
       },
       "[headless, belt hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, belt hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, belt hooks] hooks.install": {
@@ -292,6 +328,9 @@
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/cache-prefix": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/hook-injection": {
         "pass": 2
       },
@@ -313,6 +352,9 @@
       "[headless, mock hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 2
+      },
       "[headless, mock hooks] headless/model": {
         "pass": 2
       },
@@ -323,6 +365,9 @@
         "pass": 2
       },
       "[headless, mock hooks] headless/streaming": {
+        "pass": 2
+      },
+      "[headless, mock hooks] headless/tool-names": {
         "pass": 2
       },
       "[headless, mock hooks] hooks.install": {
@@ -341,6 +386,9 @@
         "pass": 2
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/cache-prefix": {
         "pass": 2
       },
       "[inflight-cancel] acp/hook-injection": {
@@ -364,6 +412,9 @@
       "[inflight-cancel] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[inflight-cancel] acp/isolation": {
+        "pass": 2
+      },
       "[inflight-cancel] acp/model": {
         "pass": 2
       },
@@ -374,6 +425,9 @@
         "pass": 2
       },
       "[inflight-cancel] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-cancel] acp/tool-names": {
         "pass": 2
       },
       "[inflight-cancel] binary": {
@@ -418,6 +472,9 @@
       "[inflight-hold] acp/-hook.post-tool.stdin": {
         "pass": 2
       },
+      "[inflight-hold] acp/cache-prefix": {
+        "pass": 2
+      },
       "[inflight-hold] acp/hook-injection": {
         "pass": 2
       },
@@ -439,6 +496,9 @@
       "[inflight-hold] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[inflight-hold] acp/isolation": {
+        "pass": 2
+      },
       "[inflight-hold] acp/model": {
         "pass": 2
       },
@@ -449,6 +509,9 @@
         "pass": 2
       },
       "[inflight-hold] acp/streaming": {
+        "pass": 2
+      },
+      "[inflight-hold] acp/tool-names": {
         "pass": 2
       },
       "[inflight-hold] binary": {
@@ -523,10 +586,16 @@
       "[interactive, belt hooks] interactive/belt-hook.stop": {
         "pass": 2
       },
+      "[interactive, belt hooks] interactive/cache-prefix": {
+        "pass": 2
+      },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
         "pass": 2
       },
       "[interactive, belt hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/isolation": {
         "pass": 2
       },
       "[interactive, belt hooks] interactive/model": {
@@ -539,6 +608,9 @@
         "pass": 2
       },
       "[interactive, belt hooks] interactive/streaming": {
+        "pass": 2
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
         "pass": 2
       },
       "[interactive, belt hooks] skills": {
@@ -568,6 +640,9 @@
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/cache-prefix": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/hook-injection": {
         "pass": 2
       },
@@ -589,6 +664,9 @@
       "[interactive, mock hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 2
+      },
       "[interactive, mock hooks] interactive/model": {
         "pass": 2
       },
@@ -601,6 +679,9 @@
       "[interactive, mock hooks] interactive/streaming": {
         "pass": 2
       },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 2
+      },
       "[interactive, mock hooks] skills": {
         "pass": 2
       },
@@ -610,7 +691,14 @@
       "[interactive, mock hooks] tui.start": {
         "pass": 2
       },
+      "[probes] *": {
+        "pass": 16,
+        "pass:renamed-ids": 2
+      },
       "[probes] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[probes] acp/cache-prefix": {
         "pass": 2
       },
       "[probes] acp/hook-injection": {
@@ -634,6 +722,9 @@
       "[probes] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[probes] acp/isolation": {
+        "pass": 2
+      },
       "[probes] acp/model": {
         "pass": 2
       },
@@ -644,6 +735,9 @@
         "pass": 2
       },
       "[probes] acp/streaming": {
+        "pass": 2
+      },
+      "[probes] acp/tool-names": {
         "pass": 2
       },
       "[probes] binary": {
@@ -680,6 +774,27 @@
         "pass": 2
       },
       "[probes] instructions.written.~/.kimi-code/AGENTS.md": {
+        "pass": 2
+      },
+      "[probes] matchers.other.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.post-tool": {
+        "pass": 2
+      },
+      "[probes] matchers.shell.pre-tool": {
+        "pass": 2
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 2
+      },
+      "[probes] plugin.setup": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 2
+      },
+      "[probes] plugin.uninstall.leftovers": {
         "pass": 2
       },
       "[probes] resume.context": {
@@ -796,11 +911,17 @@
       "[probes] skills": {
         "pass": 2
       },
-      "[probes] transcript": {
+      "[probes] skills.reinstall": {
         "pass": 2
       },
-      "[probes] turn": {
-        "pass": 16
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 2
+      },
+      "[probes] skills.unlisted": {
+        "pass": 2
+      },
+      "[probes] transcript": {
+        "pass": 2
       },
       "[probes] usage.account": {
         "finding:not-reported": 2
@@ -820,7 +941,34 @@
       "[probes] usage.turn": {
         "finding:not-reported": 2
       },
+      "[probes] ~seed kinds: kimi gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kimi gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kimi gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kimi gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kimi gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed kinds: kimi gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 2
+      },
+      "[probes] ~seed shapes (parallel-same-id): kimi sent N structured calls (N text mentions) and N of N results": {
+        "pass": 2
+      },
+      "[probes] ~usage: kimi outside a session reports authenticated, api_key": {
+        "pass": 2
+      },
       "[resume-kill] acp/-hook.post-tool.stdin": {
+        "pass": 2
+      },
+      "[resume-kill] acp/cache-prefix": {
         "pass": 2
       },
       "[resume-kill] acp/hook-injection": {
@@ -844,6 +992,9 @@
       "[resume-kill] acp/instructions.~/.kimi-code/AGENTS.md": {
         "pass": 2
       },
+      "[resume-kill] acp/isolation": {
+        "pass": 2
+      },
       "[resume-kill] acp/model": {
         "pass": 2
       },
@@ -854,6 +1005,9 @@
         "pass": 2
       },
       "[resume-kill] acp/streaming": {
+        "pass": 2
+      },
+      "[resume-kill] acp/tool-names": {
         "pass": 2
       },
       "[resume-kill] binary": {
@@ -894,884 +1048,6 @@
       },
       "[surface] binary": {
         "pass": 2
-      }
-    },
-    "2.8.0": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook-injection": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 1
-      },
-      "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[direct] acp/hook-injection": {
-        "pass": 1
-      },
-      "[direct] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[direct] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 1
-      },
-      "[direct] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[direct] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[direct] acp/model": {
-        "pass": 1
-      },
-      "[direct] acp/requests": {
-        "pass": 1
-      },
-      "[direct] acp/skills.listed": {
-        "pass": 1
-      },
-      "[direct] acp/streaming": {
-        "pass": 1
-      },
-      "[direct] binary": {
-        "pass": 1
-      },
-      "[direct] direct.call": {
-        "pass": 1
-      },
-      "[direct] direct.messages": {
-        "finding:added": 1
-      },
-      "[direct] direct.restart": {
-        "pass": 1
-      },
-      "[direct] direct.result": {
-        "pass": 1
-      },
-      "[direct] direct.system": {
-        "pass:exact": 1
-      },
-      "[direct] direct.tools": {
-        "pass:only": 1
-      },
-      "[direct] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[direct] hooks.install": {
-        "pass": 1
-      },
-      "[direct] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[direct] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[direct] session.answer": {
-        "pass": 1
-      },
-      "[direct] session.completed": {
-        "pass": 1
-      },
-      "[direct] session.start": {
-        "pass": 1
-      },
-      "[direct] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 1
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook-injection": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 1
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/model": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-cancel] binary": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-cancel] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[inflight-cancel] inflight.resume": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.answer": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.completed": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.start": {
-        "pass": 1
-      },
-      "[inflight-cancel] skills": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/model": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-hold] binary": {
-        "pass": 1
-      },
-      "[inflight-hold] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-hold] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[inflight-hold] inflight.resume": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[inflight-hold] session.answer": {
-        "pass": 1
-      },
-      "[inflight-hold] session.completed": {
-        "pass": 1
-      },
-      "[inflight-hold] session.start": {
-        "pass": 1
-      },
-      "[inflight-hold] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 1
-      },
-      "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[probes] acp/hook-injection": {
-        "pass": 1
-      },
-      "[probes] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[probes] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 1
-      },
-      "[probes] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[probes] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[probes] acp/model": {
-        "pass": 1
-      },
-      "[probes] acp/requests": {
-        "pass": 1
-      },
-      "[probes] acp/skills.listed": {
-        "pass": 1
-      },
-      "[probes] acp/streaming": {
-        "pass": 1
-      },
-      "[probes] binary": {
-        "pass": 1
-      },
-      "[probes] deferred.armed": {
-        "pass:no-search-tool": 1
-      },
-      "[probes] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[probes] hidden.*": {
-        "pass:help": 2
-      },
-      "[probes] hooks.install": {
-        "pass": 1
-      },
-      "[probes] images.sent": {
-        "pass": 1
-      },
-      "[probes] inflight.park": {
-        "pass": 1
-      },
-      "[probes] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[probes] inflight.resume": {
-        "pass": 1
-      },
-      "[probes] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[probes] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[probes] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[probes] resume.context": {
-        "pass": 1
-      },
-      "[probes] resume.load": {
-        "pass": 1
-      },
-      "[probes] resume.replay": {
-        "pass": 1
-      },
-      "[probes] seed.appended": {
-        "pass": 1
-      },
-      "[probes] seed.hand-built": {
-        "pass": 1
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.reasoning": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 1
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 1
-      },
-      "[probes] session.answer": {
-        "pass": 1
-      },
-      "[probes] session.completed": {
-        "pass": 1
-      },
-      "[probes] session.start": {
-        "pass": 1
-      },
-      "[probes] skills": {
-        "pass": 1
-      },
-      "[probes] transcript": {
-        "pass": 1
-      },
-      "[probes] turn": {
-        "pass": 8
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 1
-      },
-      "[probes] usage.context": {
-        "pass:with-window": 1
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 1
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 1
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 1
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 1
-      },
-      "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook-injection": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.session-start": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/model": {
-        "pass": 1
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 1
-      },
-      "[resume-kill] acp/skills.listed": {
-        "pass": 1
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 1
-      },
-      "[resume-kill] binary": {
-        "pass": 1
-      },
-      "[resume-kill] env.KIMI_CODE_BASE_URL": {
-        "pass": 1
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 1
-      },
-      "[resume-kill] resume.context": {
-        "pass": 1
-      },
-      "[resume-kill] resume.load": {
-        "pass": 1
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 1
-      },
-      "[resume-kill] session.answer": {
-        "pass": 1
-      },
-      "[resume-kill] session.completed": {
-        "pass": 1
-      },
-      "[resume-kill] session.start": {
-        "pass": 1
-      },
-      "[resume-kill] skills": {
-        "pass": 1
-      },
-      "[surface] binary": {
-        "pass": 1
       }
     },
     "2.8.1": {
@@ -3845,1034 +3121,1034 @@
     },
     "2.9.1": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, belt hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[acp, mock hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] direct.call": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] direct.messages": {
-        "finding:added": 2
+        "finding:added": 3
       },
       "[direct] direct.restart": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] direct.result": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] direct.system": {
-        "pass:exact": 2
+        "pass:exact": 3
       },
       "[direct] direct.tools": {
-        "pass:only": 2
+        "pass:only": 3
       },
       "[direct] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[direct] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, belt hooks] turn": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[headless, mock hooks] turn": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 2
+        "finding:none": 3
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-cancel] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] inflight.park": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 2
+        "finding:none": 3
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[inflight-hold] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] *": {
-        "pass": 16,
-        "pass:renamed-ids": 2
+        "pass": 24,
+        "pass:renamed-ids": 3
       },
       "[probes] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 2
+        "pass:no-search-tool": 3
       },
       "[probes] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] hidden.*": {
-        "pass:help": 4
+        "pass:help": 6
       },
       "[probes] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] images.sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] inflight.park": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] inflight.reraise": {
-        "finding:none": 2
+        "finding:none": 3
       },
       "[probes] inflight.resume": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] inflight.resume-twice": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] matchers.other.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] matchers.shell.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] matchers.shell.pre-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] plugin.reinstall": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] plugin.setup": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] plugin.uninstall": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] resume.context": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] resume.load": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] resume.replay": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seed.appended": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seed.hand-built": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.compaction.history": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 2
+        "pass:as-image": 3
       },
       "[probes] seedkinds.first user message": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 2
+        "pass:as-image": 3
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 2
+        "pass:as-image": 3
       },
       "[probes] seedkinds.reasoning": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-tool.history": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.tool result": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 2
+        "pass:as-image": 3
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 2
+        "pass:sent": 3
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 2
+        "pass:sent": 3
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 2
+        "pass:as-text": 3
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 2
+        "pass:as-image": 3
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "finding:not-kept": 2
+        "finding:not-kept": 3
       },
       "[probes] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] skills.reinstall": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] skills.unlisted": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] transcript": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] usage.account": {
-        "finding:not-reported": 2
+        "finding:not-reported": 3
       },
       "[probes] usage.context": {
-        "pass:with-window": 2
+        "pass:with-window": 3
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 2
+        "finding:not-reported": 3
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 2
+        "pass:unsupported": 3
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 2
+        "finding:not-reported": 3
       },
       "[probes] ~seed kinds: kimi gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed kinds: kimi gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed kinds: kimi gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed kinds: kimi gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed kinds: kimi gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed kinds: kimi gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~seed shapes (parallel-same-id): kimi sent N structured calls (N text mentions) and N of N results": {
-        "pass": 2
+        "pass": 3
       },
       "[probes] ~usage: kimi outside a session reports authenticated, api_key": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/-hook.post-tool.stdin": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/hook.post-tool": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/hook.session-start": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/instructions../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/instructions.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/isolation": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/model": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/requests": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/streaming": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] binary": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] env.KIMI_CODE_BASE_URL": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] hooks.install": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] instructions.written../AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] instructions.written.~/.kimi-code/AGENTS.md": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] resume.context": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] resume.load": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] resume.replay": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] session.answer": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] session.completed": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] session.start": {
-        "pass": 2
+        "pass": 3
       },
       "[resume-kill] skills": {
-        "pass": 2
+        "pass": 3
       },
       "[surface] binary": {
-        "pass": 2
+        "pass": 3
       }
     }
   }

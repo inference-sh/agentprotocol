@@ -139,10 +139,10 @@ func (r *TestRunner) checkSkills(phase string, entries []server.LogEntry) {
 	if r.skillCode == "" || len(entries) == 0 {
 		return
 	}
-	code := []byte(r.skillCode)
+	code := []byte(r.skillMark(probeSkillName, r.skillCode))
 	for _, e := range entries {
 		if bytes.Contains(e.Body, code) {
-			r.pass("skills.listed", fmt.Sprintf("%s: the skill installed in the skills dir was listed to the model", phase))
+			r.pass("skills.listed", fmt.Sprintf("%s: the skill installed in the skills dir was listed to the model%s", phase, r.skillMarkNote()))
 			return
 		}
 	}
@@ -151,6 +151,31 @@ func (r *TestRunner) checkSkills(phase string, entries []server.LogEntry) {
 		return
 	}
 	r.fail("skills.listed", fmt.Sprintf("%s: the skill installed in %s was not in any request", phase, r.harness.SkillsDir))
+	if os.Getenv("HARNESS_DEBUG") != "" {
+		dump := fmt.Sprintf("/tmp/harness-%s-%s-skills-requests.json", r.harness.Name, phase)
+		if data, err := json.MarshalIndent(entries, "", "  "); err == nil {
+			os.WriteFile(dump, data, 0644)
+			fmt.Printf("    [debug] request bodies written to %s\n", dump)
+		}
+	}
+}
+
+// skillMark is what in a request shows the model was told about a skill:
+// the token in its description, or, for an agent version that lists skills
+// by name only (no harness.FeatureSkillDescriptions), its name.
+func (r *TestRunner) skillMark(name, code string) string {
+	if r.harness.HasFeature(harness.FeatureSkillDescriptions, r.result.Version) {
+		return code
+	}
+	return name
+}
+
+// skillMarkNote qualifies a skills pass for a names-only agent version.
+func (r *TestRunner) skillMarkNote() string {
+	if r.harness.HasFeature(harness.FeatureSkillDescriptions, r.result.Version) {
+		return ""
+	}
+	return " (by name only: this version sends no skill descriptions)"
 }
 
 func (r *TestRunner) checkAPIRequests(phase string, entries []server.LogEntry) {

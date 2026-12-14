@@ -1305,11 +1305,15 @@ export const Direct = async () => ({
 				"settings.json":                  `{"hooks":{"hooksDisabled":true},"blockOnMcpLoad":true}`,
 				"{{.WorkDir}}/.factory/mcp.json": `{"mcpServers":{"agentbrowser":{"type":"http","url":"{{.MCPURL}}","headers":{"Authorization":"Bearer {{.MCPToken}}"}}}}`,
 			},
-			MCPInArgs:      true,
-			ToolName:       "agentbrowser___{{.Tool}}",
-			ApprovalPrefix: "agentbrowser: ",
-			Measured:       "1.0.0 2026-10-30",
-			Partial:        "ACP keeps droid's own system prompt and its 15 built-in tools; only stream-jsonrpc sessions can replace them",
+			MCPInArgs: true,
+			// droid 1.32.2 gives the model an MCP tool as server__tool
+			// (llmId); "___" stays the separator of tool ids in settings
+			// and permissions.
+			ToolName:         "agentbrowser__{{.Tool}}",
+			ToolNameVersions: map[string]VersionRange{"agentbrowser___{{.Tool}}": {Before: "1.32.2"}},
+			ApprovalPrefix:   "agentbrowser: ",
+			Measured:         "1.33.0 2026-12-14",
+			Partial:          "ACP keeps droid's own system prompt and its 15 built-in tools; only stream-jsonrpc sessions can replace them",
 		},
 	},
 

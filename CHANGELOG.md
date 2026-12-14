@@ -22,6 +22,14 @@ Releases before v0.29.0 have no entries here; see the
 
 ### Library
 
+- `harness.Direct.ToolNameVersions` and `ToolNameAt(version)`: a direct row's
+  tool-name template can differ by installed version. droid 1.32.2 names MCP
+  tools `server__tool` (was `server___tool`); its row now uses the new name and
+  keeps the old one for earlier versions. `llm.Harness.Version` picks between
+  them (empty is the newest).
+- `harness.FeatureSkillDescriptions`: whether an agent sends installed skills'
+  descriptions to the model. codex from 0.176.0 and qwen from 0.30.0 send
+  names only, so `Compatibility` reports the feature missing there.
 - ACP driver: a permission request still waiting on a person is answered
   `cancelled` when the session is interrupted or its turn ends, and the caller
   gets its `approval.resolved`. Before, it stayed parked until the session

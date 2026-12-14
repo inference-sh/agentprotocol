@@ -33,7 +33,8 @@ const (
 //     skills.unlisted: the agent stops sending it.
 //
 // Each skill's description carries a token of its own, so what the model
-// was sent is the evidence, not the agent's answer.
+// was sent is the evidence, not the agent's answer. An agent version that
+// lists skills by name only is matched on the name (TestRunner.skillMark).
 func (r *TestRunner) probeSkillsLifecycle() {
 	h := r.harness
 	fmt.Println("[probe] skills (install, replace and remove through the library)")
@@ -95,10 +96,10 @@ func (r *TestRunner) probeSkillsLifecycle() {
 	if !ok {
 		return
 	}
-	userSeen := entriesContain(sent, user1)
+	userSeen := entriesContain(sent, r.skillMark(lifeUser, user1))
 	r.reportSeen("skills.listed.user", userSeen, true, lifeUser)
 	if project {
-		r.reportSeen("skills.listed.project", entriesContain(sent, proj), true, lifeProject)
+		r.reportSeen("skills.listed.project", entriesContain(sent, r.skillMark(lifeProject, proj)), true, lifeProject)
 	}
 
 	// Replace: a new description and no notes/ directory.
@@ -145,13 +146,14 @@ func (r *TestRunner) probeSkillsLifecycle() {
 	if !ok {
 		return
 	}
-	gone := !entriesContain(sent, user2) && !entriesContain(sent, user1) && (!project || !entriesContain(sent, proj))
+	gone := !entriesContain(sent, r.skillMark(lifeUser, user2)) && !entriesContain(sent, r.skillMark(lifeUser, user1)) &&
+		(!project || !entriesContain(sent, r.skillMark(lifeProject, proj)))
 	switch {
 	case !userSeen:
 		// The agent never sent the skill, so its absence now proves nothing.
 		r.skip("skills.unlisted:never-listed", "skills: the agent did not send the skill while it was installed, so its removal cannot be seen")
 	case gone:
-		r.pass("skills.unlisted", fmt.Sprintf("skills: after removal the agent no longer sends the skill (the neighbour: sent %t)", entriesContain(sent, neighbour)))
+		r.pass("skills.unlisted", fmt.Sprintf("skills: after removal the agent no longer sends the skill (the neighbour: sent %t)%s", entriesContain(sent, r.skillMark(lifeNeighbour, neighbour)), r.skillMarkNote()))
 	default:
 		r.finding("skills.unlisted:still-sent", "skills: the agent still sends a removed skill to the model")
 	}
@@ -186,6 +188,10 @@ func (r *TestRunner) reportListed(label string, scope harness.InstallScope, skil
 // reportSeen reports whether the agent sent a skill to the model.
 func (r *TestRunner) reportSeen(label string, seen, want bool, skill string) {
 	if seen == want {
+		if note := r.skillMarkNote(); note != "" {
+			r.pass(label, fmt.Sprintf("skills: the agent sent %s to the model%s", skill, note))
+			return
+		}
 		r.pass(label, fmt.Sprintf("skills: the agent sent %s's description to the model", skill))
 		return
 	}

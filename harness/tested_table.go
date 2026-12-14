@@ -99,6 +99,15 @@ var features = map[string]map[string]VersionRange{
 		// ID" (pi CHANGELOG, 0.76.0).
 		FeatureSessionID: {From: "0.76.0"},
 	},
+	"qwen": {
+		// 0.30.0 lists skills to the model by name only, in a
+		// <system-reminder> ("Names only; ... Use the Skill tool's `query`
+		// parameter to read a skill's description"): settings
+		// skills.listing defaults to "names" ("full" restores descriptions).
+		// Measured against the mock: 0.29.10 sends the description, 0.30.0
+		// only the name.
+		FeatureSkillDescriptions: {Before: "0.30.0"},
+	},
 	"codex": {
 		// turn/steer, which the codex driver sends a prompt into a running
 		// turn with: in app-server-protocol common.rs at rust-v0.99.0, absent
@@ -111,6 +120,13 @@ var features = map[string]map[string]VersionRange{
 		// mock: 0.137.0 still offers update_plan, 0.148.0 and 0.156.1 offer
 		// only the caller's tools.
 		FeatureOnlyCallerTools: {From: "0.146.0"},
+		// Skill descriptions in the developer message's skills catalog:
+		// rust-v0.176.0 (#65812, "Omit skill descriptions from model-facing
+		// catalogs by default") lists each skill as name and SKILL.md path;
+		// features.omit_skill_descriptions=false restores them. Measured
+		// with `codex debug prompt-input`: 0.175.0 sends the description,
+		// 0.177.4 only "harness-probe: (file: r0/harness-probe/SKILL.md)".
+		FeatureSkillDescriptions: {Before: "0.176.0"},
 	},
 }
 
@@ -123,6 +139,11 @@ const FeatureOnlyCallerTools = "only-caller-tools"
 
 // FeatureSessionID is an agent's --session-id flag.
 const FeatureSessionID = "session-id"
+
+// FeatureSkillDescriptions is an agent that sends each installed skill's
+// description to the model. Without it the model sees the skill's name (and
+// path) only and has to open the skill to learn what it is for.
+const FeatureSkillDescriptions = "skill-descriptions"
 
 func init() {
 	for name, t := range testedTable {

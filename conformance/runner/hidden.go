@@ -42,6 +42,22 @@ var hiddenCandidates = [][]string{
 	{"--mode", "rpc"}, {"--mode", "acp"}, {"--output-format", "acp"},
 }
 
+// knownHidden are command names an agent's package registered in an earlier
+// release whose current package has no source left to read them from. claude
+// 2.1.341 ships its bun binary as bytecode without the JS text (428 MB in
+// 2.1.337, 301 MB in 2.1.341): the names survive only as string constants
+// and minedCommands finds none of them. They are asked for their help, like a
+// mined name, so one a release drops stops passing.
+var knownHidden = map[string][]string{
+	// Mined from claude 2.1.337, the last release with its source in the binary.
+	"claude": {
+		"design-login", "edit-chrome-settings", "edit-hook", "edit-memory-settings",
+		"edit-permission-rules", "edit-sandbox-settings", "edit-skill-overrides",
+		"import-conversations", "project", "remote-control", "remote-control-only-plugins",
+		"sandbox", "workspace-trust", "worktree-hook",
+	},
+}
+
 // acpInitialize is the first line an ACP client sends. Any JSON-RPC server
 // answers it, with a result or an error, so one line tells an ACP server,
 // another JSON-RPC server, and a CLI that read it as a prompt apart.
@@ -67,6 +83,7 @@ var hiddenRejectedRe = regexp.MustCompile(`(?i)unknown (command|argument|option|
 type hiddenResult struct {
 	args   []string
 	mined  bool   // found registered in the package, not in hiddenCandidates
+	known  bool   // from knownHidden, not found in the package
 	marker string // in the initialize line, to find it in a prompt
 	how    string // one of the hidden* outcomes, from both runs
 	detail string
@@ -103,6 +120,12 @@ func (r *TestRunner) probeHidden() {
 	for _, m := range mined {
 		if !fixed[m] {
 			cands = append(cands, hiddenResult{args: []string{m}, mined: true})
+			fixed[m] = true
+		}
+	}
+	for _, k := range knownHidden[r.harness.Name] {
+		if !fixed[k] {
+			cands = append(cands, hiddenResult{args: []string{k}, mined: true, known: true})
 		}
 	}
 
@@ -225,7 +248,10 @@ func (r *TestRunner) probeHidden() {
 		}
 		entry := hiddenEntryID(c.args)
 		source := "a fixed candidate"
-		if c.mined {
+		switch {
+		case c.known:
+			source = "registered in an earlier release"
+		case c.mined:
 			source = "registered in the package"
 		}
 		r.pass("hidden."+entry+":"+c.how, fmt.Sprintf("hidden: %s %s works (%s: %s) and --help does not list it (%s)",

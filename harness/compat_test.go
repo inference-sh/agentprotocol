@@ -43,6 +43,12 @@ func TestCompatibilityDirect(t *testing.T) {
 	if s, _ := Compatibility("droid", "1.10.0").Feature(FeatureDirect, ""); s.State != FeaturePartial || s.Versions != (VersionRange{}) {
 		t.Errorf("droid direct = %+v, want partial on every version", s)
 	}
+	// droid 1.32.2 dropped one underscore from the MCP tool names it gives the model.
+	for v, want := range map[string]string{"1.31.0": "agentbrowser___{{.Tool}}", "1.32.2": "agentbrowser__{{.Tool}}", "": "agentbrowser__{{.Tool}}"} {
+		if got := All["droid"].Direct.ToolNameAt(v); got != want {
+			t.Errorf("droid ToolNameAt(%q) = %q, want %q", v, got, want)
+		}
+	}
 	if _, ok := Compatibility("windsurf", "").Feature(FeatureDirect, ""); ok {
 		t.Error("windsurf lists direct, but has no direct row")
 	}

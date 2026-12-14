@@ -438,7 +438,11 @@ func (m *claudeMock) tool(name, args string) {
 }
 func (m *claudeMock) clear() { m.do("DELETE", "/log", nil) }
 
-// lastRequest is the body of the last Messages API request, as text.
+// lastRequest is the body of the last main-loop Messages request: the last one
+// that offers the model tools. The CLI also sends side requests with no
+// tools, a session-title request among them; 2.1.346 started sending one
+// after the turn as well as at its start, so the last request in the log is
+// no longer the turn's.
 func (m *claudeMock) lastRequest() string {
 	var log []struct {
 		Path string          `json:"path"`
@@ -446,7 +450,11 @@ func (m *claudeMock) lastRequest() string {
 	}
 	_ = json.Unmarshal(m.do("GET", "/log", nil), &log)
 	for i := len(log) - 1; i >= 0; i-- {
-		if strings.HasSuffix(log[i].Path, "/messages") {
+		var body struct {
+			Tools []json.RawMessage `json:"tools"`
+		}
+		_ = json.Unmarshal(log[i].Body, &body)
+		if strings.HasSuffix(log[i].Path, "/messages") && len(body.Tools) > 0 {
 			return string(log[i].Body)
 		}
 	}

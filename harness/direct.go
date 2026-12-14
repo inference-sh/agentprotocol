@@ -40,6 +40,11 @@ type Direct struct {
 	// Empty is the tool's own name. History a restart writes names the
 	// caller's tool calls the same way, so they match the tools offered.
 	ToolName string
+	// ToolNameVersions are the ToolName templates of earlier versions, each
+	// with the versions that used it; ToolName holds for the rest. droid
+	// gave "agentbrowser___probe_echo" before 1.32.2 and
+	// "agentbrowser__probe_echo" from it.
+	ToolNameVersions map[string]VersionRange
 
 	// ApprovalPrefix starts the title the harness gives a permission
 	// request for one of the caller's tools, for a harness that titles them
@@ -87,6 +92,17 @@ func (d *Direct) Pure() bool { return d != nil && d.Partial == "" }
 // PureAt is Pure for one installed version, with PartialVersions applied.
 func (d *Direct) PureAt(version string) bool {
 	return d != nil && (d.Partial == "" || !d.PartialVersions.Contains(version))
+}
+
+// ToolNameAt is ToolName for one installed version, with ToolNameVersions
+// applied. A version that cannot be read gets ToolName.
+func (d *Direct) ToolNameAt(version string) string {
+	for name, r := range d.ToolNameVersions {
+		if r.Contains(version) {
+			return name
+		}
+	}
+	return d.ToolName
 }
 
 // DirectRequest is one request of Direct.Requests: a method and its params,

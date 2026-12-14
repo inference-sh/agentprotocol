@@ -161,11 +161,12 @@ func (r *TestRunner) directModel() (llm.Model, string, bool) {
 		Harness: h,
 		Backend: func() (driver.Backend, error) { return backend(diagnose), nil },
 		Home:    r.agentHome(),
+		Version: r.result.Version,
 		Settle:  2 * time.Second,
 	}
 	visible := directTool
-	if h.Direct.ToolName != "" {
-		visible = strings.NewReplacer("{{.Server}}", "tools", "{{.Tool}}", directTool).Replace(h.Direct.ToolName)
+	if name := h.Direct.ToolNameAt(r.result.Version); name != "" {
+		visible = strings.NewReplacer("{{.Server}}", "tools", "{{.Tool}}", directTool).Replace(name)
 	}
 	return m, visible, true
 }

@@ -6,7 +6,6 @@ daemon
 doctor
 exec
 help
-loop
 mcp
 plugin
 resume
@@ -19,6 +18,7 @@ update
 --cwd
 --disable-builtin-skills
 --fork
+--fork-at
 --help
 --last
 --no-cloud-sync

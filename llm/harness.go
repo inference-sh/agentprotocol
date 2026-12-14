@@ -60,6 +60,11 @@ type Harness struct {
 	// Env is the child environment for the default Backend. Nil inherits.
 	Env []string
 
+	// Version is the agent's installed version, for the parts of the
+	// Direct row that differ by version (Direct.ToolNameAt). Empty is the
+	// newest the row knows.
+	Version string
+
 	// Home is where the agent keeps sessions, for writing the session a
 	// restart resumes. Empty is the user's home.
 	Home string
@@ -218,11 +223,12 @@ func expand(s string, v directValues) (string, error) {
 }
 
 // visibleName is the name the model is given for a caller's tool.
-func visibleName(d *harness.Direct, tool string) string {
-	if d.ToolName == "" {
+func visibleName(d *harness.Direct, version, tool string) string {
+	tmpl := d.ToolNameAt(version)
+	if tmpl == "" {
 		return tool
 	}
-	name, err := expand(d.ToolName, directValues{Server: claudeServer, Tool: tool})
+	name, err := expand(tmpl, directValues{Server: claudeServer, Tool: tool})
 	if err != nil {
 		return tool
 	}
@@ -293,7 +299,7 @@ func (h *Harness) start(ctx context.Context, req Request, onDelta func(Delta)) (
 		tools = nil
 	}
 	for _, t := range tools {
-		c.names[t.Name] = visibleName(d, t.Name)
+		c.names[t.Name] = visibleName(d, h.Version, t.Name)
 	}
 	c.server = &toolServer{name: claudeServer, tools: tools, call: c.toolCall}
 	cfg := driver.SessionConfig{WorkDir: dir, Model: req.Model}

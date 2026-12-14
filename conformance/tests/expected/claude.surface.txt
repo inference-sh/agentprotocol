@@ -24,6 +24,7 @@ update
 --agent
 --agents
 --all
+--allow-account-switch
 --allow-dangerously-skip-permissions
 --allowed-tools
 --allowedTools

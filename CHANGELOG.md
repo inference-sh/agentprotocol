@@ -43,6 +43,8 @@ Releases before v0.29.0 have no entries here; see the
 - cursor 2026.12.14: `cursor-agent acp` refuses an untrusted folder
   ("Workspace Trust Required"). Only the suite starts it with `--trust`, for
   its own test repo; the driver leaves that choice to the user.
+- qwen 0.30.1: a new built-in tool, `prune_tool_result`, is now in the direct
+  row's `tools.disabled`, so direct sessions still offer only the caller's tools.
 
 ## v0.29.5 (2026-12-01)
 

@@ -1139,6 +1139,8 @@ export const Direct = async () => ({
 		// tool_search's deferred set. ACP sessions discover MCP in the
 		// background and the first turn goes out without it;
 		// QWEN_CODE_LEGACY_MCP_BLOCKING=1 makes discovery finish first.
+		// qwen 0.30.1 added prune_tool_result, registered like agent and
+		// task_stop, so tools.disabled turns it off too.
 		// context.fileName names no file, so no QWEN.md/AGENTS.md is read.
 		// qwen always writes ~/.qwen/output-language.md and adds it to the
 		// prompt, unless <project>/.qwen/output-language.md exists, which
@@ -1155,7 +1157,7 @@ export const Direct = async () => ({
 			Files: map[string]string{
 				"settings.json": `{"mcpServers":{"tools":{"httpUrl":"{{.MCPURL}}","headers":{"Authorization":"Bearer {{.MCPToken}}"},"trust":true,"alwaysLoadTools":true}},` +
 					`"tools":{"toolSearch":{"enabled":false},"disabled":["ask_user_question","enter_plan_mode","exit_plan_mode","skill","tool_call","tool_search",` +
-					`"agent","enter_worktree","exit_worktree","get_goal","list_agents","record_artifact","report_findings","send_message","task_stop","update_goal"]},` +
+					`"agent","enter_worktree","exit_worktree","get_goal","list_agents","prune_tool_result","record_artifact","report_findings","send_message","task_stop","update_goal"]},` +
 					`"context":{"fileName":["__direct_none__.md"]},` +
 					`"memory":{"enableManagedAutoMemory":false,"enableManagedAutoDream":false,"enableAutoSkill":false},` +
 					`"model":{"skipStartupContext":true},"disableAllHooks":true}`,

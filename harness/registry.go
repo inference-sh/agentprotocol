@@ -1378,12 +1378,18 @@ export const Direct = async () => ({
 		// server over stdio that takes no options of its own. The endpoint
 		// comes from CURSOR_API_ENDPOINT like the other modes, the model from
 		// the backend's default, and approvals are asked of the client, which
-		// the runner answers, so neither ACPArgs nor ACPAutoApproveArgs is
-		// needed. It is launched as cursor-agent, the name detection uses,
-		// because a session driver resolving "agent" can find grok's.
+		// the runner answers, so ACPAutoApproveArgs is not needed. It is
+		// launched as cursor-agent, the name detection uses, because a session
+		// driver resolving "agent" can find grok's.
 		// It keeps running after its stdin closes; acp.Process.Wait kills it
 		// after ExitGrace.
 		ACPCmd: []string{"cursor-agent", "acp"},
+		// From 2026.12.14-b001b4d, session/new and session/load refuse a folder
+		// the user has not trusted ("Workspace Trust Required"). The suite
+		// trusts its own test repo, as headless and interactive do with
+		// --trust. driver.ForHarness leaves ACPArgs out, so a library user's
+		// cursor still asks them to trust their folder.
+		ACPArgs: []string{"--trust"},
 		// No Direct row: Cursor's backend owns the system prompt and the ~21 built-in tools; the client sends only MCP tools (mcp_tools, our server reaches it as tools-probe_echo) and rules, and the ACP run request drops the hidden --system-prompt/--exclude-workspace-context/--exclude-tools (fields 8, 12 unset) (measured 2026-10-17, 2026.10.16-e3cb207).
 	},
 	// Windsurf: ~/.codeium/windsurf/hooks.json, {"hooks":{event:[{command}]}} with

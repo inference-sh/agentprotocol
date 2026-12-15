@@ -40,6 +40,9 @@ Releases before v0.29.0 have no entries here; see the
 
 - kimi 2.9.0: the first-run trust dialog is now "Trust this project?"; the
   interactive driver matches both it and the older "Trust this folder?".
+- cursor 2026.12.14: `cursor-agent acp` refuses an untrusted folder
+  ("Workspace Trust Required"). Only the suite starts it with `--trust`, for
+  its own test repo; the driver leaves that choice to the user.
 
 ## v0.29.5 (2026-12-01)
 

@@ -22,6 +22,7 @@ worker
 [flags]
 --add-dir
 --api-key
+--api-key-file
 --approve-mcps
 --auto-review
 --continue

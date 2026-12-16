@@ -1,5 +1,6 @@
 # droid: top-level commands and long flags from --help (regenerate: see README, CI)
 [commands]
+acp
 analytics
 computer
 daemon

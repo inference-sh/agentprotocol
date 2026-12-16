@@ -1,8 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 46350844581": "2026-11-30",
-    "agentprotocol Nightly 46429998020": "2026-11-30",
-    "agentprotocol Nightly 46573191414": "2026-12-01",
     "agentprotocol Nightly 46807267544": "2026-12-02",
     "agentprotocol Nightly 47032479273": "2026-12-03",
     "agentprotocol Nightly 47263677097": "2026-12-04",
@@ -15,821 +12,11 @@
     "agentprotocol Nightly 48710475716": "2026-12-11",
     "agentprotocol Nightly 48928624241": "2026-12-12",
     "agentprotocol Nightly 49064703426": "2026-12-13",
-    "agentprotocol Nightly 49209653169": "2026-12-14"
+    "agentprotocol Nightly 49209653169": "2026-12-14",
+    "agentprotocol Nightly 49460012641": "2026-12-15",
+    "agentprotocol Nightly 49714990550": "2026-12-16"
   },
   "versions": {
-    "1.0.117": {
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/isolation": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/skills.listed": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/tool-names": {
-        "pass": 5
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[acp, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 5
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook-injection": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/isolation": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/skills.listed": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/tool-names": {
-        "pass": 5
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[acp, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 5
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 5
-      },
-      "[direct] acp/hook-injection": {
-        "pass": 5
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 5
-      },
-      "[direct] acp/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[direct] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[direct] acp/isolation": {
-        "pass": 5
-      },
-      "[direct] acp/model": {
-        "pass": 5
-      },
-      "[direct] acp/requests": {
-        "pass": 5
-      },
-      "[direct] acp/skills.listed": {
-        "pass": 5
-      },
-      "[direct] acp/streaming": {
-        "pass": 5
-      },
-      "[direct] acp/tool-names": {
-        "pass": 5
-      },
-      "[direct] binary": {
-        "pass": 5
-      },
-      "[direct] direct.call": {
-        "pass": 5
-      },
-      "[direct] direct.messages": {
-        "finding:added": 5
-      },
-      "[direct] direct.restart": {
-        "pass": 5
-      },
-      "[direct] direct.result": {
-        "pass": 5
-      },
-      "[direct] direct.system": {
-        "finding:added": 5
-      },
-      "[direct] direct.tools": {
-        "finding:more": 5
-      },
-      "[direct] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[direct] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[direct] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[direct] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[direct] hooks.install": {
-        "pass": 5
-      },
-      "[direct] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[direct] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[direct] session.answer": {
-        "pass": 5
-      },
-      "[direct] session.completed": {
-        "pass": 5
-      },
-      "[direct] session.start": {
-        "pass": 5
-      },
-      "[direct] skills": {
-        "pass": 5
-      },
-      "[headless, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/isolation": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/skills.listed": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/tool-names": {
-        "pass": 5
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[headless, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 5
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 5
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook-injection": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/isolation": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/skills.listed": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/tool-names": {
-        "pass": 5
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[headless, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 5
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/isolation": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/isolation": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 5
-      },
-      "[probes] *": {
-        "pass": 35
-      },
-      "[probes] acp/hook-injection": {
-        "pass": 5
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 5
-      },
-      "[probes] acp/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[probes] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[probes] acp/isolation": {
-        "pass": 5
-      },
-      "[probes] acp/model": {
-        "pass": 5
-      },
-      "[probes] acp/requests": {
-        "pass": 5
-      },
-      "[probes] acp/skills.listed": {
-        "pass": 5
-      },
-      "[probes] acp/streaming": {
-        "pass": 5
-      },
-      "[probes] acp/tool-names": {
-        "pass": 5
-      },
-      "[probes] binary": {
-        "pass": 5
-      },
-      "[probes] deferred.armed": {
-        "pass:no-search-tool": 5
-      },
-      "[probes] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[probes] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[probes] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[probes] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[probes] hooks.install": {
-        "pass": 5
-      },
-      "[probes] images.sent": {
-        "pass": 5
-      },
-      "[probes] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[probes] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[probes] plugin.reinstall": {
-        "pass": 5
-      },
-      "[probes] plugin.setup": {
-        "pass": 5
-      },
-      "[probes] plugin.uninstall": {
-        "pass": 5
-      },
-      "[probes] plugin.uninstall.leftovers": {
-        "pass": 5
-      },
-      "[probes] resume.context": {
-        "pass": 5
-      },
-      "[probes] resume.load": {
-        "pass": 5
-      },
-      "[probes] resume.replay": {
-        "pass": 5
-      },
-      "[probes] seed.appended": {
-        "pass": 5
-      },
-      "[probes] seed.hand-built": {
-        "pass": 5
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 5
-      },
-      "[probes] seedkinds.compaction.context": {
-        "finding:retired-kept": 5
-      },
-      "[probes] seedkinds.compaction.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.compaction.request": {
-        "finding:retired-sent": 5
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 5
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "finding:retired-kept": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "finding:retired-sent": 5
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "finding:retired-kept-*": 5
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "finding:retired-sent-*": 5
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 5
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 5
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool-image": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 5
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 5
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 5
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-reference": 5
-      },
-      "[probes] session.answer": {
-        "pass": 5
-      },
-      "[probes] session.completed": {
-        "pass": 5
-      },
-      "[probes] session.start": {
-        "pass": 5
-      },
-      "[probes] skills": {
-        "pass": 5
-      },
-      "[probes] skills.reinstall": {
-        "pass": 5
-      },
-      "[probes] skills.remove.neighbour-kept": {
-        "pass": 5
-      },
-      "[probes] skills.unlisted": {
-        "pass": 5
-      },
-      "[probes] transcript": {
-        "pass": 5
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 5
-      },
-      "[probes] usage.context": {
-        "pass:with-window": 5
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 5
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 5
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 5
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: copilot gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed shapes (parallel-same-id): copilot sent N structured calls (N text mentions) and N of N results": {
-        "pass": 5
-      },
-      "[probes] ~usage: copilot outside a session reports authenticated, api_key": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook-injection": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 5
-      },
-      "[resume-kill] acp/instructions../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[resume-kill] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[resume-kill] acp/isolation": {
-        "pass": 5
-      },
-      "[resume-kill] acp/model": {
-        "pass": 5
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 5
-      },
-      "[resume-kill] acp/skills.listed": {
-        "pass": 5
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 5
-      },
-      "[resume-kill] acp/tool-names": {
-        "pass": 5
-      },
-      "[resume-kill] binary": {
-        "pass": 5
-      },
-      "[resume-kill] env.COPILOT_ALLOW_ALL": {
-        "pass": 5
-      },
-      "[resume-kill] env.COPILOT_MODEL": {
-        "pass": 5
-      },
-      "[resume-kill] env.COPILOT_PROVIDER_API_KEY": {
-        "pass": 5
-      },
-      "[resume-kill] env.COPILOT_PROVIDER_BASE_URL": {
-        "pass": 5
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 5
-      },
-      "[resume-kill] instructions.written../.github/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[resume-kill] instructions.written.~/.copilot/instructions/belt.instructions.md": {
-        "pass": 5
-      },
-      "[resume-kill] resume.context": {
-        "pass": 5
-      },
-      "[resume-kill] resume.load": {
-        "pass": 5
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 5
-      },
-      "[resume-kill] session.answer": {
-        "pass": 5
-      },
-      "[resume-kill] session.completed": {
-        "pass": 5
-      },
-      "[resume-kill] session.start": {
-        "pass": 5
-      },
-      "[resume-kill] skills": {
-        "pass": 5
-      },
-      "[surface] binary": {
-        "pass": 5
-      }
-    },
     "1.0.118": {
       "[acp, belt hooks] acp/belt-hook.prompt": {
         "pass": 1
@@ -7324,6 +6511,1630 @@
       },
       "[surface] binary": {
         "pass": 3
+      }
+    },
+    "1.0.126": {
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook-injection": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 1
+      },
+      "[direct] acp/hook-injection": {
+        "pass": 1
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 1
+      },
+      "[direct] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
+      "[direct] acp/model": {
+        "pass": 1
+      },
+      "[direct] acp/requests": {
+        "pass": 1
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 1
+      },
+      "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
+      },
+      "[direct] binary": {
+        "pass": 1
+      },
+      "[direct] direct.call": {
+        "pass": 1
+      },
+      "[direct] direct.messages": {
+        "finding:added": 1
+      },
+      "[direct] direct.restart": {
+        "pass": 1
+      },
+      "[direct] direct.result": {
+        "pass": 1
+      },
+      "[direct] direct.system": {
+        "finding:added": 1
+      },
+      "[direct] direct.tools": {
+        "finding:more": 1
+      },
+      "[direct] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] hooks.install": {
+        "pass": 1
+      },
+      "[direct] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] session.answer": {
+        "pass": 1
+      },
+      "[direct] session.completed": {
+        "pass": 1
+      },
+      "[direct] session.start": {
+        "pass": 1
+      },
+      "[direct] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 1
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook-injection": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 1
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook-injection": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 7
+      },
+      "[probes] acp/hook-injection": {
+        "pass": 1
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 1
+      },
+      "[probes] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
+      "[probes] acp/model": {
+        "pass": 1
+      },
+      "[probes] acp/requests": {
+        "pass": 1
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 1
+      },
+      "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
+      },
+      "[probes] binary": {
+        "pass": 1
+      },
+      "[probes] deferred.armed": {
+        "pass:no-search-tool": 1
+      },
+      "[probes] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] hooks.install": {
+        "pass": 1
+      },
+      "[probes] images.sent": {
+        "pass": 1
+      },
+      "[probes] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
+      },
+      "[probes] resume.context": {
+        "pass": 1
+      },
+      "[probes] resume.load": {
+        "pass": 1
+      },
+      "[probes] resume.replay": {
+        "pass": 1
+      },
+      "[probes] seed.appended": {
+        "pass": 1
+      },
+      "[probes] seed.hand-built": {
+        "pass": 1
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.context": {
+        "finding:retired-kept": 1
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.request": {
+        "finding:retired-sent": 1
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.reasoning": {
+        "finding:not-kept": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "finding:retired-kept": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "finding:retired-sent": 1
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "finding:retired-kept-*": 1
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "finding:retired-sent-*": 1
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 1
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "pass:as-reference": 1
+      },
+      "[probes] session.answer": {
+        "pass": 1
+      },
+      "[probes] session.completed": {
+        "pass": 1
+      },
+      "[probes] session.start": {
+        "pass": 1
+      },
+      "[probes] skills": {
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.context": {
+        "pass:with-window": 1
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 1
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 1
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): copilot sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: copilot outside a session reports authenticated, api_key": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook-injection": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
+      "[resume-kill] acp/model": {
+        "pass": 1
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 1
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 1
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
+      },
+      "[resume-kill] binary": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] resume.context": {
+        "pass": 1
+      },
+      "[resume-kill] resume.load": {
+        "pass": 1
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 1
+      },
+      "[resume-kill] session.answer": {
+        "pass": 1
+      },
+      "[resume-kill] session.completed": {
+        "pass": 1
+      },
+      "[resume-kill] session.start": {
+        "pass": 1
+      },
+      "[resume-kill] skills": {
+        "pass": 1
+      },
+      "[surface] binary": {
+        "pass": 1
+      }
+    },
+    "1.0.127": {
+      "[acp, belt hooks] acp/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/belt-hook.stop": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, belt hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[acp, belt hooks] binary": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[acp, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, belt hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, belt hooks] skills": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook-injection": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/hook.stop": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/isolation": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/model": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/requests": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/skills.listed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/streaming": {
+        "pass": 1
+      },
+      "[acp, mock hooks] acp/tool-names": {
+        "pass": 1
+      },
+      "[acp, mock hooks] binary": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[acp, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[acp, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.answer": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.completed": {
+        "pass": 1
+      },
+      "[acp, mock hooks] session.start": {
+        "pass": 1
+      },
+      "[acp, mock hooks] skills": {
+        "pass": 1
+      },
+      "[direct] acp/hook-injection": {
+        "pass": 1
+      },
+      "[direct] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[direct] acp/hook.stop": {
+        "pass": 1
+      },
+      "[direct] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] acp/isolation": {
+        "pass": 1
+      },
+      "[direct] acp/model": {
+        "pass": 1
+      },
+      "[direct] acp/requests": {
+        "pass": 1
+      },
+      "[direct] acp/skills.listed": {
+        "pass": 1
+      },
+      "[direct] acp/streaming": {
+        "pass": 1
+      },
+      "[direct] acp/tool-names": {
+        "pass": 1
+      },
+      "[direct] binary": {
+        "pass": 1
+      },
+      "[direct] direct.call": {
+        "pass": 1
+      },
+      "[direct] direct.messages": {
+        "finding:added": 1
+      },
+      "[direct] direct.restart": {
+        "pass": 1
+      },
+      "[direct] direct.result": {
+        "pass": 1
+      },
+      "[direct] direct.system": {
+        "finding:added": 1
+      },
+      "[direct] direct.tools": {
+        "finding:more": 1
+      },
+      "[direct] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[direct] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[direct] hooks.install": {
+        "pass": 1
+      },
+      "[direct] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[direct] session.answer": {
+        "pass": 1
+      },
+      "[direct] session.completed": {
+        "pass": 1
+      },
+      "[direct] session.start": {
+        "pass": 1
+      },
+      "[direct] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[headless, belt hooks] binary": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[headless, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/belt-hook.stop": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, belt hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, belt hooks] skills": {
+        "pass": 1
+      },
+      "[headless, belt hooks] turn": {
+        "pass": 1
+      },
+      "[headless, mock hooks] binary": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[headless, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook-injection": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.prompt": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/hook.stop": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/isolation": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/model": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/requests": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/skills.listed": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/streaming": {
+        "pass": 1
+      },
+      "[headless, mock hooks] headless/tool-names": {
+        "pass": 1
+      },
+      "[headless, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[headless, mock hooks] skills": {
+        "pass": 1
+      },
+      "[headless, mock hooks] turn": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] belt-hook-shape": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/belt-hook.stop": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, belt hooks] tui.start": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] binary": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] hooks.install": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook-injection": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.prompt": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/hook.stop": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/isolation": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/model": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/requests": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/skills.listed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/streaming": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] interactive/tool-names": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] skills": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.completed": {
+        "pass": 1
+      },
+      "[interactive, mock hooks] tui.start": {
+        "pass": 1
+      },
+      "[probes] *": {
+        "pass": 7
+      },
+      "[probes] acp/hook-injection": {
+        "pass": 1
+      },
+      "[probes] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[probes] acp/hook.stop": {
+        "pass": 1
+      },
+      "[probes] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] acp/isolation": {
+        "pass": 1
+      },
+      "[probes] acp/model": {
+        "pass": 1
+      },
+      "[probes] acp/requests": {
+        "pass": 1
+      },
+      "[probes] acp/skills.listed": {
+        "pass": 1
+      },
+      "[probes] acp/streaming": {
+        "pass": 1
+      },
+      "[probes] acp/tool-names": {
+        "pass": 1
+      },
+      "[probes] binary": {
+        "pass": 1
+      },
+      "[probes] deferred.armed": {
+        "pass:no-search-tool": 1
+      },
+      "[probes] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[probes] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[probes] hooks.install": {
+        "pass": 1
+      },
+      "[probes] images.sent": {
+        "pass": 1
+      },
+      "[probes] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[probes] plugin.reinstall": {
+        "pass": 1
+      },
+      "[probes] plugin.setup": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall": {
+        "pass": 1
+      },
+      "[probes] plugin.uninstall.leftovers": {
+        "pass": 1
+      },
+      "[probes] resume.context": {
+        "pass": 1
+      },
+      "[probes] resume.load": {
+        "pass": 1
+      },
+      "[probes] resume.replay": {
+        "pass": 1
+      },
+      "[probes] seed.appended": {
+        "pass": 1
+      },
+      "[probes] seed.hand-built": {
+        "pass": 1
+      },
+      "[probes] seedkinds.assistant text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.context": {
+        "finding:retired-kept": 1
+      },
+      "[probes] seedkinds.compaction.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.compaction.request": {
+        "finding:retired-sent": 1
+      },
+      "[probes] seedkinds.file-uri": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.first user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.image-only-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.in-message-result": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.reasoning": {
+        "finding:not-kept": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.context": {
+        "finding:retired-kept": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-answer-as-summary.request": {
+        "finding:retired-sent": 1
+      },
+      "[probes] seedkinds.retired-tool.context": {
+        "finding:retired-kept-*": 1
+      },
+      "[probes] seedkinds.retired-tool.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.retired-tool.request": {
+        "finding:retired-sent-*": 1
+      },
+      "[probes] seedkinds.second turn's answer": {
+        "pass": 1
+      },
+      "[probes] seedkinds.second turn's user message": {
+        "pass": 1
+      },
+      "[probes] seedkinds.shown-only": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool call arguments": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool result": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-after-text": {
+        "pass": 1
+      },
+      "[probes] seedkinds.tool-image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.trailing-prompt.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-prompt.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.trailing-tool result.history": {
+        "pass": 1
+      },
+      "[probes] seedkinds.trailing-tool result.request": {
+        "pass:sent": 1
+      },
+      "[probes] seedkinds.untyped-file-path": {
+        "pass:as-text": 1
+      },
+      "[probes] seedkinds.user-attachments.image": {
+        "pass:as-image": 1
+      },
+      "[probes] seedkinds.user-attachments.pdf": {
+        "pass:as-reference": 1
+      },
+      "[probes] session.answer": {
+        "pass": 1
+      },
+      "[probes] session.completed": {
+        "pass": 1
+      },
+      "[probes] session.start": {
+        "pass": 1
+      },
+      "[probes] skills": {
+        "pass": 1
+      },
+      "[probes] skills.reinstall": {
+        "pass": 1
+      },
+      "[probes] skills.remove.neighbour-kept": {
+        "pass": 1
+      },
+      "[probes] skills.unlisted": {
+        "pass": 1
+      },
+      "[probes] transcript": {
+        "pass": 1
+      },
+      "[probes] usage.account": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.context": {
+        "pass:with-window": 1
+      },
+      "[probes] usage.limits": {
+        "finding:not-reported": 1
+      },
+      "[probes] usage.probe.limits": {
+        "pass:unsupported": 1
+      },
+      "[probes] usage.probe.no-model-call": {
+        "pass": 1
+      },
+      "[probes] usage.turn": {
+        "finding:not-reported": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model claude Edit (Edit) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model claude Read (Read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model gemini write_file (write_file) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed kinds: copilot gave the model nested arguments (read) as a tool call; its result was sent": {
+        "pass": 1
+      },
+      "[probes] ~seed shapes (parallel-same-id): copilot sent N structured calls (N text mentions) and N of N results": {
+        "pass": 1
+      },
+      "[probes] ~usage: copilot outside a session reports authenticated, api_key": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook-injection": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.prompt": {
+        "pass": 1
+      },
+      "[resume-kill] acp/hook.stop": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/instructions.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] acp/isolation": {
+        "pass": 1
+      },
+      "[resume-kill] acp/model": {
+        "pass": 1
+      },
+      "[resume-kill] acp/requests": {
+        "pass": 1
+      },
+      "[resume-kill] acp/skills.listed": {
+        "pass": 1
+      },
+      "[resume-kill] acp/streaming": {
+        "pass": 1
+      },
+      "[resume-kill] acp/tool-names": {
+        "pass": 1
+      },
+      "[resume-kill] binary": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_ALLOW_ALL": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_MODEL": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_PROVIDER_API_KEY": {
+        "pass": 1
+      },
+      "[resume-kill] env.COPILOT_PROVIDER_BASE_URL": {
+        "pass": 1
+      },
+      "[resume-kill] hooks.install": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written../.github/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] instructions.written.~/.copilot/instructions/belt.instructions.md": {
+        "pass": 1
+      },
+      "[resume-kill] resume.context": {
+        "pass": 1
+      },
+      "[resume-kill] resume.load": {
+        "pass": 1
+      },
+      "[resume-kill] resume.replay": {
+        "pass": 1
+      },
+      "[resume-kill] session.answer": {
+        "pass": 1
+      },
+      "[resume-kill] session.completed": {
+        "pass": 1
+      },
+      "[resume-kill] session.start": {
+        "pass": 1
+      },
+      "[resume-kill] skills": {
+        "pass": 1
+      },
+      "[surface] binary": {
+        "pass": 1
       }
     }
   }

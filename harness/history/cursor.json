@@ -351,13 +351,37 @@
         "e2a6fa8c0250c77e36f1ff9a6022539796659132"
       ],
       "green": true
+    },
+    {
+      "version": "2026.12.14",
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "runs": 1,
+      "sources": [
+        "agentprotocol Nightly 49460012641"
+      ],
+      "suites": [
+        "3c5ac0d1f05a0b8ae33b345c677d8fe92e9e07ce"
+      ]
+    },
+    {
+      "version": "2026.12.15",
+      "first": "2026-12-16",
+      "last": "2026-12-16",
+      "runs": 1,
+      "sources": [
+        "agentprotocol Nightly 49714990550"
+      ],
+      "suites": [
+        "cd49fd7fc26f9e8083982ec77e04a8fbbd267280"
+      ]
     }
   ],
   "checks": {
     "[acp, belt hooks] acp/belt-hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -366,26 +390,37 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: belt pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.prompt": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/belt-hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: belt session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -395,6 +430,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: belt stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/instructions../.cursor/rules/belt.mdc": [
@@ -402,12 +448,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -416,12 +473,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -430,6 +498,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] acp/streaming": [
@@ -437,68 +516,79 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] belt-hook-shape": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] hooks.project-copy": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, belt hooks] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -507,40 +597,51 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-913344898/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-913344898/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, belt hooks] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook-injection": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -549,12 +650,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -563,12 +675,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -578,6 +701,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/instructions../.cursor/rules/belt.mdc": [
@@ -585,12 +719,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -599,12 +744,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -613,6 +769,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] acp/streaming": [
@@ -620,54 +787,65 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[acp, mock hooks] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -676,40 +854,51 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3708999345/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3708999345/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[acp, mock hooks] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook-injection": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/hook.post-tool": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -718,12 +907,23 @@
         "from": "2026.10.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[direct] acp/hook.pre-tool": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -732,12 +932,23 @@
         "from": "2026.10.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[direct] acp/hook.session-start": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -747,96 +958,107 @@
         "from": "2026.10.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[direct] acp/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/model": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/requests": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] acp/streaming": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] binary": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] env.CURSOR_API_KEY": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] hooks.install": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] session.answer": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[direct] session.completed": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -845,47 +1067,58 @@
         "from": "2026.10.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3035754788/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3035754788/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[direct] skills": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] belt-hook-shape": [
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] binary": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.post-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -898,14 +1131,14 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.pre-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -918,14 +1151,14 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/belt-hook.session-start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -938,133 +1171,133 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/model": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/requests": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] headless/streaming": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] hooks.install": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] hooks.project-copy": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] skills": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, belt hooks] turn": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] binary": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook-injection": [
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.post-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1077,14 +1310,14 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.pre-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1097,14 +1330,14 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/hook.session-start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1117,77 +1350,77 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/model": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/requests": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] headless/streaming": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] hooks.install": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] skills": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[headless, mock hooks] turn": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1292,28 +1525,28 @@
     "[inflight-cancel] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/hook-injection": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1322,12 +1555,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1336,12 +1580,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -1351,6 +1606,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/instructions../.cursor/rules/belt.mdc": [
@@ -1358,12 +1624,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1372,12 +1649,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1386,6 +1674,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] acp/streaming": [
@@ -1393,47 +1692,58 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] inflight.park": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] inflight.reraise": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:none",
         "message": "in-flight: cursor does not re-raise the parked approval on resume"
       }
@@ -1441,35 +1751,35 @@
     "[inflight-cancel] inflight.resume": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] inflight.resume-twice": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-cancel] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1478,40 +1788,51 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-4228906640/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-4228906640/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-cancel] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/hook-injection": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1520,12 +1841,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1534,12 +1866,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -1549,6 +1892,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/instructions../.cursor/rules/belt.mdc": [
@@ -1556,12 +1910,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1570,12 +1935,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1584,6 +1960,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] acp/streaming": [
@@ -1591,47 +1978,58 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] inflight.park": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] inflight.reraise": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:none",
         "message": "in-flight: cursor does not re-raise the parked approval on resume"
       }
@@ -1639,35 +2037,35 @@
     "[inflight-hold] inflight.resume": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] inflight.resume-twice": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[inflight-hold] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1676,68 +2074,79 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-1077104786/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-1077104786/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[inflight-hold] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] belt-hook-shape": [
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] binary": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] hooks.install": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] hooks.project-copy": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.post-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1750,161 +2159,161 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.pre-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.prompt": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.session-start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/belt-hook.stop": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/model": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/requests": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] interactive/streaming": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] skills": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] tui.completed": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, belt hooks] tui.start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] binary": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] hooks.install": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook-injection": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.post-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -1917,98 +2326,98 @@
       },
       {
         "from": "2026.09.10",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.pre-tool": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.prompt": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.session-start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/hook.stop": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/model": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/requests": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] interactive/streaming": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] skills": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] tui.completed": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[interactive, mock hooks] tui.start": [
       {
         "from": "2026.09.08",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2141,21 +2550,21 @@
     "[probes] *": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2169,140 +2578,140 @@
     "[probes] acp/cursor.exec.agent_store_conflict_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.background_shell_spawn_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.canvas_diagnostics_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.computer_use_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.computer_use_end_turn_args": [
       {
         "from": "2026.11.17",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.conversation_search_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.delete_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.diagnostics_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.execute_hook_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.fetch_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.force_background_shell_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.force_background_subagent_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.git_diff_request": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.grep_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.list_mcp_resources_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.ls_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.mcp_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.mcp_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.mcp_state_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.mini_swe_agent_bash_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2358,126 +2767,134 @@
     "[probes] acp/cursor.exec.read_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.read_mcp_resource_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.record_screen_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.redacted_read_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.request_context_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.shell_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.shell_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.shell_stream_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.smart_mode_classifier_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.subagent_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.subagent_await_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.web_fetch_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.write_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.exec.write_shell_stdin_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/cursor.flag.*": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
+      }
+    ],
+    "[probes] acp/cursor.flags": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the client sent no run_request or request context"
       }
     ],
     "[probes] acp/cursor.snapshot": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook-injection": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] acp/hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2486,12 +2903,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2500,12 +2928,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -2515,6 +2954,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/instructions../.cursor/rules/belt.mdc": [
@@ -2522,12 +2972,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2536,12 +2997,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2550,6 +3022,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] acp/streaming": [
@@ -2557,19 +3040,30 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] deferred.armed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:no-search-tool",
         "message": "deferred tools: cursor declares no tool-search tool, so its 0 declared tools are the whole surface it offers on a turn"
       }
@@ -2577,21 +3071,21 @@
     "[probes] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] hidden.*": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:help",
         "message": "hidden: cursor-agent worker-server works (help: its own help, 4 lines: \"Usage: agent worker-server [options]\") and --help does not list it (registered in the package)"
       }
@@ -2599,35 +3093,35 @@
     "[probes] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] images.declined": [
       {
         "from": "2026.10.14",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] images.named": [
       {
         "from": "2026.10.14",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] inflight.park": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] inflight.reraise": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:none",
         "message": "in-flight: cursor does not re-raise the parked approval on resume"
       }
@@ -2635,98 +3129,186 @@
     "[probes] inflight.resume": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] inflight.resume-twice": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] matchers.other.post-tool": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] matchers.shell.post-tool": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] matchers.shell.pre-tool": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] plugin.reinstall": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] plugin.setup": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] plugin.uninstall": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] plugin.uninstall.leftovers": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] resume.context": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] resume.load": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] resume.replay": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
+      }
+    ],
+    "[probes] seed shapes (file-uri).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (file-uri): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"49720073-a62f-4ddf-abcb-d831811b1662\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (image-only-result).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (image-only-result): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"3a9c47f5-2fbc-44b2-91cf-dcf3a234b19c\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (in-message-result).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (in-message-result): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"7ae631f8-6076-4609-9f39-8fcbea335211\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (parallel-same-id).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (parallel-same-id): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"9a7d97b9-bb41-4769-a1a0-a598662eb92c\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (retired-answer-as-summary).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (retired-answer-as-summary): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"6d04a84d-e682-491c-be0e-581cf8249eeb\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (retired-tool).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (retired-tool): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"6ec3d439-5c39-41ae-bfc1-f00a31e9fb75\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (tool-after-text).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (tool-after-text): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"c5b3d001-4d74-4bf8-99c0-048dfa5e44e8\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (trailing-prompt).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (trailing-prompt): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"1e4b7594-bd54-4e49-93dd-4dd2426f412e\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (trailing-tool-result).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (trailing-tool-result): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"dc0f8a5f-5a3e-4881-93cc-f9cfa0244858\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (untyped-file-path).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (untyped-file-path): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"3a328e34-4fe2-4b2b-ab88-77ea3911ba0c\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      }
+    ],
+    "[probes] seed shapes (user-attachments).prompt": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding",
+        "message": "seed shapes (user-attachments): cursor failed before any request carried the prompt: driver: resume acp session: acp: load session \"c29419a3-654d-4da1-867f-4a17e96d7623\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
       }
     ],
     "[probes] seed.appended": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2735,26 +3317,45 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding:load-rejected",
+        "message": "seed (hand-built): cursor rejected session/load of 2a22b0a4-a848-4e2d-a90e-32af976855df: driver: resume acp session: acp: load session \"2a22b0a4-a848-4e2d-a90e-32af976855df\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
+      }
+    ],
+    "[probes] seed.kinds": [
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding:load-rejected",
+        "message": "seed (kinds): cursor rejected session/load of 660f4649-2981-4878-ab0e-66985bc1c9db: driver: resume acp session: acp: load session \"660f4649-2981-4878-ab0e-66985bc1c9db\": acp: session/load: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
       }
     ],
     "[probes] seedkinds.assistant text": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.compaction.context": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.compaction.history": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:summary-only",
         "message": "seed kinds: cursor's session has no compaction and no retired turn: the writer applied the compaction (Lower without Compaction); the shown-only entry is not kept"
       }
@@ -2762,14 +3363,14 @@
     "[probes] seedkinds.compaction.request": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.file-uri": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:as-reference",
         "message": "seed shapes (file-uri): cursor sent the image's path and not its bytes"
       }
@@ -2777,14 +3378,14 @@
     "[probes] seedkinds.first user message": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.image-only-result": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:image-not-kept",
         "message": "seed shapes (image-only-result): cursor sent the call; its codec kept no image"
       }
@@ -2792,7 +3393,7 @@
     "[probes] seedkinds.in-message-result": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:image-not-kept",
         "message": "seed shapes (in-message-result): cursor sent the result; its codec kept no image"
       }
@@ -2800,21 +3401,21 @@
     "[probes] seedkinds.reasoning": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-answer-as-summary.context": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-answer-as-summary.history": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:dropped-user",
         "message": "seed shapes (retired-answer-as-summary): cursor's Linearize() lost the retired prompt (answer kept: false)"
       }
@@ -2822,21 +3423,21 @@
     "[probes] seedkinds.retired-answer-as-summary.request": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-tool.context": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.retired-tool.history": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:summary-only",
         "message": "seed shapes (retired-tool): cursor's writer applied the compaction; no retired entry is kept"
       }
@@ -2844,56 +3445,56 @@
     "[probes] seedkinds.retired-tool.request": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.second turn's answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.second turn's user message": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.shown-only": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool call arguments": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool result": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool-after-text": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.tool-image": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-kept",
         "message": "seed kinds: cursor's codec kept no image in the session's context (result text sent: true)"
       }
@@ -2901,14 +3502,14 @@
     "[probes] seedkinds.trailing-prompt.history": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.trailing-prompt.request": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:sent",
         "message": "seed shapes (trailing-prompt): cursor loaded the session and sent the last prompt"
       }
@@ -2916,14 +3517,14 @@
     "[probes] seedkinds.trailing-tool result.history": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] seedkinds.trailing-tool result.request": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:sent",
         "message": "seed shapes (trailing-tool-result): cursor loaded the session and sent the last tool result"
       }
@@ -2931,7 +3532,7 @@
     "[probes] seedkinds.untyped-file-path": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:as-text",
         "message": "seed shapes (untyped-file-path): cursor sent the file's content"
       }
@@ -2939,7 +3540,7 @@
     "[probes] seedkinds.user-attachments.image": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-kept",
         "message": "seed shapes (user-attachments): cursor's codec kept no attached image"
       }
@@ -2947,7 +3548,7 @@
     "[probes] seedkinds.user-attachments.pdf": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-kept",
         "message": "seed shapes (user-attachments): cursor's codec kept no attached PDF"
       }
@@ -2955,14 +3556,14 @@
     "[probes] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -2971,33 +3572,44 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-3505986055/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-3505986055/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[probes] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] skills.reinstall": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] skills.remove.neighbour-kept": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] skills.unlisted": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3005,6 +3617,17 @@
       {
         "from": "2026.09.23",
         "last": "2026.12.10",
+        "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "finding:no-session",
+        "message": "transcript: cursor stored no session the codec can find for /tmp/harness-test-cursor-3505986055/test-repo"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3018,7 +3641,7 @@
     "[probes] usage.account": [
       {
         "from": "2026.10.01",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-reported",
         "message": "usage: cursor's driver reported no account"
       }
@@ -3026,7 +3649,7 @@
     "[probes] usage.context": [
       {
         "from": "2026.10.01",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-reported",
         "message": "usage: cursor reported no context window fill"
       }
@@ -3034,7 +3657,7 @@
     "[probes] usage.limits": [
       {
         "from": "2026.10.01",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-reported",
         "message": "usage: cursor pushed no rate limits"
       }
@@ -3042,7 +3665,7 @@
     "[probes] usage.probe.limits": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass:unsupported",
         "message": "usage: cursor's limits do not apply: the plan has no included usage to measure"
       }
@@ -3050,14 +3673,14 @@
     "[probes] usage.probe.no-model-call": [
       {
         "from": "2026.10.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] usage.turn": [
       {
         "from": "2026.10.01",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "finding:not-reported",
         "message": "usage: cursor's driver reported no usage for the turn"
       }
@@ -3065,84 +3688,84 @@
     "[probes] ~seed kinds: cursor gave the model claude Edit (Edit) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed kinds: cursor gave the model claude Read (Read) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed kinds: cursor gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed kinds: cursor gave the model codex exec_command (exec_command) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed kinds: cursor gave the model gemini write_file (write_file) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed kinds: cursor gave the model nested arguments (read) as a tool call; its result was sent": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~seed shapes (parallel-same-id): cursor sent N structured calls (N text mentions) and N of N results": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[probes] ~usage: cursor outside a session reports authenticated, api_key": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook-injection": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.post-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3151,12 +3774,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: pre-compact hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.pre-tool": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3165,12 +3799,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: prompt hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/hook.session-start": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "skip:known-missing",
         "message": "acp: session-start hook not fired — cursor runs sessionStart only in runAgent, the TUI and --print path; the ACP server module never calls it (bundle 2026.09.23: 1699.index.js has no sessionStart reference) and the hook did not fire under the mock"
       }
@@ -3180,6 +3825,17 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: stop hook did not fire"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/instructions../.cursor/rules/belt.mdc": [
@@ -3187,12 +3843,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: ./.cursor/rules/belt.mdc not found in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3201,12 +3868,23 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: model gpt-4o-mini not found in requests"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/requests": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3215,6 +3893,17 @@
         "from": "2026.11.22",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: the skill installed in .cursor/skills was not in any request"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] acp/streaming": [
@@ -3222,75 +3911,86 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "acp: no streaming requests observed"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] hooks.install": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.context": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.load": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] resume.replay": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] session.answer": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[resume-kill] session.completed": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3299,54 +3999,65 @@
         "from": "2026.09.23",
         "last": "2026.12.10",
         "outcome": "pass"
+      },
+      {
+        "from": "2026.12.14",
+        "last": "2026.12.14",
+        "outcome": "fail",
+        "message": "ACP start: driver: open acp session: acp: session/new: Invalid request: Workspace Trust Required: /tmp/harness-test-cursor-291547909/test-repo is not trusted. Run 'agent' in this folder interactively to decide, or start the ACP server with --trust, --yolo, or -f if you trust it.: {\"workspacePath\":\"/tmp/harness-test-cursor-291547909/test-repo\"}"
+      },
+      {
+        "from": "2026.12.15",
+        "last": "2026.12.15",
+        "outcome": "pass"
       }
     ],
     "[resume-kill] skills": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[surface] binary": [
       {
         "from": "2026.09.23",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] binary": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] env.CURSOR_API_ENDPOINT": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] env.CURSOR_API_KEY": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/-hook.post-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/-hook.pre-tool.stdin": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3360,140 +4071,140 @@
     "[tools-headless] headless/cursor.exec.agent_store_conflict_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.background_shell_spawn_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.canvas_diagnostics_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.computer_use_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.computer_use_end_turn_args": [
       {
         "from": "2026.11.17",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.conversation_search_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.delete_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.diagnostics_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.execute_hook_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.fetch_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.force_background_shell_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.force_background_subagent_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.git_diff_request": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.grep_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.list_mcp_resources_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.ls_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.mcp_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.mcp_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.mcp_state_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.mini_swe_agent_bash_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
@@ -3549,231 +4260,231 @@
     "[tools-headless] headless/cursor.exec.read_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.read_mcp_resource_exec_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.record_screen_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.redacted_read_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.request_context_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.shell_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.shell_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.shell_stream_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.smart_mode_classifier_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.subagent_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.subagent_await_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.web_fetch_allowlist_precheck_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.write_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.exec.write_shell_stdin_args": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.flag.*": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/cursor.snapshot": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook-injection": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.post-tool": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.pre-compact": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.pre-tool": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.prompt": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.session-start": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/hook.stop": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/instructions../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/isolation": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/model": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/requests": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/skills.listed": [
       {
         "from": "2026.11.22",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] headless/streaming": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] hooks.install": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] instructions.written../.cursor/rules/belt.mdc": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] skills": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ],
     "[tools-headless] turn": [
       {
         "from": "2026.09.26",
-        "last": "2026.12.10",
+        "last": "2026.12.15",
         "outcome": "pass"
       }
     ]

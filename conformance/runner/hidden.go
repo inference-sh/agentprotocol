@@ -50,6 +50,7 @@ var hiddenCandidates = [][]string{
 // mined name, so one a release drops stops passing.
 var knownHidden = map[string][]string{
 	// Mined from claude 2.1.337, the last release with its source in the binary.
+	// design-login is gone from 2.1.351; it stays listed so a return shows.
 	"claude": {
 		"design-login", "edit-chrome-settings", "edit-hook", "edit-memory-settings",
 		"edit-permission-rules", "edit-sandbox-settings", "edit-skill-overrides",

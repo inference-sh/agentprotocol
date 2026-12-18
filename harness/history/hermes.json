@@ -4,15 +4,15 @@
     {
       "version": "0.19.0",
       "first": "2026-08-29",
-      "last": "2026-12-16",
-      "runs": 107,
+      "last": "2026-12-18",
+      "runs": 109,
       "sources": [
         "harness-test Nightly 33239663195",
-        "agentprotocol Nightly 49714990550"
+        "agentprotocol Nightly 50221686218"
       ],
       "suites": [
         "82a63934d6d4693b3dc4103acde3cf279bb99b6e",
-        "cd49fd7fc26f9e8083982ec77e04a8fbbd267280"
+        "b1132b35a69f1d0b34d07512a37b1d49deef0a7c"
       ],
       "green": true
     }

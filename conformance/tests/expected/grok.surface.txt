@@ -42,6 +42,7 @@ wrap
 --disallowed-tools
 --disallowedTools
 --effort
+--fork
 --fork-session
 --fullscreen
 --help

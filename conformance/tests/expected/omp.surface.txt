@@ -60,7 +60,6 @@ update
 usage
 wm-bench
 worktree
-wrapped
 zsh
 [flags]
 --add-dir

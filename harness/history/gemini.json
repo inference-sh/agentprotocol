@@ -298,13 +298,15 @@
     {
       "version": "0.74.1",
       "first": "2026-12-18",
-      "last": "2026-12-18",
-      "runs": 1,
+      "last": "2026-12-21",
+      "runs": 5,
       "sources": [
-        "agentprotocol Nightly 50221686218"
+        "agentprotocol Nightly 50221686218",
+        "agentprotocol Nightly 50725293742"
       ],
       "suites": [
-        "b1132b35a69f1d0b34d07512a37b1d49deef0a7c"
+        "b1132b35a69f1d0b34d07512a37b1d49deef0a7c",
+        "c81013b44d64551ffd8fc3fa3b46d42cba9ae1b5"
       ],
       "green": true
     }
@@ -975,7 +977,7 @@
         "from": "0.65.0",
         "last": "0.74.1",
         "outcome": "finding:added",
-        "message": "direct: gemini added 540 characters to the conversation: \"\u003csession_context\u003e\\nThis is the Gemini CLI. We are setting up the context for our chat.\\nToday's date is Friday, December 18, 2026 (formatted according to the user's locale).\\nMy operating system is: linux\\nThe project's temporary directory is: /tmp/harness-test-gemini-700525503/.gemini/tmp/llm-gemini-28\""
+        "message": "direct: gemini added 541 characters to the conversation: \"\u003csession_context\u003e\\nThis is the Gemini CLI. We are setting up the context for our chat.\\nToday's date is Monday, December 21, 2026 (formatted according to the user's locale).\\nMy operating system is: linux\\nThe project's temporary directory is: /tmp/harness-test-gemini-2959939557/.gemini/tmp/llm-gemini-3\""
       }
     ],
     "[direct] direct.restart": [
@@ -997,7 +999,7 @@
         "from": "0.65.0",
         "last": "0.74.1",
         "outcome": "finding:added",
-        "message": "direct: gemini added 1195 characters to the probe's system prompt: \"…\\n\\n# Contextual Instructions (__direct_none__.md, GEMINI.md)\\nThe following content is loaded from local and global configuration files.\\n**Context Precedence:**\\n- **Global (~/.gemini/):** foundational user preferences. Apply these broadly.\\n- **Extensions:** supplementary knowledge and capabilities.\\n-\""
+        "message": "direct: gemini added 1197 characters to the probe's system prompt: \"…\\n\\n# Contextual Instructions (__direct_none__.md, GEMINI.md)\\nThe following content is loaded from local and global configuration files.\\n**Context Precedence:**\\n- **Global (~/.gemini/):** foundational user preferences. Apply these broadly.\\n- **Extensions:** supplementary knowledge and capabilities.\\n-\""
       }
     ],
     "[direct] direct.tools": [

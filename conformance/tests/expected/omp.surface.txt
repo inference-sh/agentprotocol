@@ -78,6 +78,7 @@ zsh
 --export
 --extension
 --external-thinking
+--fork
 --from-agy
 --from-claude
 --from-codex
@@ -120,10 +121,13 @@ zsh
 --print-thoughts
 --profile
 --project
+--prompt-cache-key
 --provider
+--provider-session-id
 --restore
 --resume
 --service-tier
+--session
 --session-dir
 --session-id
 --skill
@@ -135,6 +139,7 @@ zsh
 --system-prompt-template
 --thinking
 --tools
+--trusted-extension
 --view
 --wait-async
 --warn-cost

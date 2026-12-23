@@ -299,15 +299,15 @@
     {
       "version": "1.64.0",
       "first": "2026-12-18",
-      "last": "2026-12-21",
-      "runs": 5,
+      "last": "2026-12-23",
+      "runs": 7,
       "sources": [
         "agentprotocol Nightly 50221686218",
-        "agentprotocol Nightly 50725293742"
+        "agentprotocol Nightly 51243253590"
       ],
       "suites": [
         "b1132b35a69f1d0b34d07512a37b1d49deef0a7c",
-        "c81013b44d64551ffd8fc3fa3b46d42cba9ae1b5"
+        "a7b6349ff234b2bf15d9c7d18d7daab7809f7d0b"
       ],
       "green": true
     }

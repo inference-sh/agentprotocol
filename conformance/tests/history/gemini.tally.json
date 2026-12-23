@@ -1,7 +1,5 @@
 {
   "ingested": {
-    "agentprotocol Nightly 47746576399": "2026-12-07",
-    "agentprotocol Nightly 47983545055": "2026-12-08",
     "agentprotocol Nightly 48225600812": "2026-12-09",
     "agentprotocol Nightly 48469121481": "2026-12-10",
     "agentprotocol Nightly 48710475716": "2026-12-11",
@@ -15,2299 +13,11 @@
     "agentprotocol Nightly 50303669502": "2026-12-18",
     "agentprotocol Nightly 50441028151": "2026-12-19",
     "agentprotocol Nightly 50578692207": "2026-12-20",
-    "agentprotocol Nightly 50725293742": "2026-12-21"
+    "agentprotocol Nightly 50725293742": "2026-12-21",
+    "agentprotocol Nightly 50968478549": "2026-12-22",
+    "agentprotocol Nightly 51243253590": "2026-12-23"
   },
   "versions": {
-    "0.72.0": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/isolation": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/skills.listed": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 5
-      },
-      "[acp, belt hooks] acp/tool-names": {
-        "pass": 5
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[acp, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[acp, belt hooks] hooks.project-copy": {
-        "pass": 5
-      },
-      "[acp, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 5
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 5
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook-injection": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/isolation": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/skills.listed": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 5
-      },
-      "[acp, mock hooks] acp/tool-names": {
-        "pass": 5
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[acp, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[acp, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 5
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 5
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 5
-      },
-      "[direct] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[direct] acp/hook-injection": {
-        "pass": 5
-      },
-      "[direct] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[direct] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[direct] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[direct] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 5
-      },
-      "[direct] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[direct] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[direct] acp/isolation": {
-        "pass": 5
-      },
-      "[direct] acp/model": {
-        "pass": 5
-      },
-      "[direct] acp/requests": {
-        "pass": 5
-      },
-      "[direct] acp/skills.listed": {
-        "pass": 5
-      },
-      "[direct] acp/streaming": {
-        "pass": 5
-      },
-      "[direct] acp/tool-names": {
-        "pass": 5
-      },
-      "[direct] binary": {
-        "pass": 5
-      },
-      "[direct] direct.call": {
-        "pass": 5
-      },
-      "[direct] direct.messages": {
-        "finding:added": 5
-      },
-      "[direct] direct.restart": {
-        "pass": 5
-      },
-      "[direct] direct.result": {
-        "pass": 5
-      },
-      "[direct] direct.system": {
-        "finding:added": 5
-      },
-      "[direct] direct.tools": {
-        "pass:only": 5
-      },
-      "[direct] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[direct] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[direct] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[direct] hooks.install": {
-        "pass": 5
-      },
-      "[direct] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[direct] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[direct] session.answer": {
-        "pass": 5
-      },
-      "[direct] session.completed": {
-        "pass": 5
-      },
-      "[direct] session.start": {
-        "pass": 5
-      },
-      "[direct] skills": {
-        "pass": 5
-      },
-      "[headless, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[headless, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/isolation": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/skills.listed": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 5
-      },
-      "[headless, belt hooks] headless/tool-names": {
-        "pass": 5
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[headless, belt hooks] hooks.project-copy": {
-        "pass": 5
-      },
-      "[headless, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 5
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 5
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[headless, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook-injection": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/isolation": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/skills.listed": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 5
-      },
-      "[headless, mock hooks] headless/tool-names": {
-        "pass": 5
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[headless, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 5
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/hook-injection": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[inflight-cancel] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[inflight-cancel] acp/hook.stop": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/isolation": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/model": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/requests": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/skills.listed": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/streaming": {
-        "pass": 5
-      },
-      "[inflight-cancel] acp/tool-names": {
-        "pass": 5
-      },
-      "[inflight-cancel] binary": {
-        "pass": 5
-      },
-      "[inflight-cancel] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[inflight-cancel] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[inflight-cancel] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[inflight-cancel] hooks.install": {
-        "pass": 5
-      },
-      "[inflight-cancel] inflight.park": {
-        "pass": 5
-      },
-      "[inflight-cancel] inflight.reraise": {
-        "finding:none": 5
-      },
-      "[inflight-cancel] inflight.resume": {
-        "pass": 5
-      },
-      "[inflight-cancel] inflight.resume-twice": {
-        "pass": 5
-      },
-      "[inflight-cancel] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-cancel] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-cancel] session.answer": {
-        "pass": 5
-      },
-      "[inflight-cancel] session.completed": {
-        "pass": 5
-      },
-      "[inflight-cancel] session.start": {
-        "pass": 5
-      },
-      "[inflight-cancel] skills": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/hook-injection": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[inflight-hold] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[inflight-hold] acp/hook.stop": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/isolation": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/model": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/requests": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/skills.listed": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/streaming": {
-        "pass": 5
-      },
-      "[inflight-hold] acp/tool-names": {
-        "pass": 5
-      },
-      "[inflight-hold] binary": {
-        "pass": 5
-      },
-      "[inflight-hold] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[inflight-hold] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[inflight-hold] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[inflight-hold] hooks.install": {
-        "pass": 5
-      },
-      "[inflight-hold] inflight.park": {
-        "pass": 5
-      },
-      "[inflight-hold] inflight.reraise": {
-        "finding:none": 5
-      },
-      "[inflight-hold] inflight.resume": {
-        "pass": 5
-      },
-      "[inflight-hold] inflight.resume-twice": {
-        "pass": 5
-      },
-      "[inflight-hold] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-hold] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[inflight-hold] session.answer": {
-        "pass": 5
-      },
-      "[inflight-hold] session.completed": {
-        "pass": 5
-      },
-      "[inflight-hold] session.start": {
-        "pass": 5
-      },
-      "[inflight-hold] skills": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/isolation": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 5
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/isolation": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 5
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 5
-      },
-      "[probes] *": {
-        "pass": 35
-      },
-      "[probes] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[probes] acp/hook-injection": {
-        "pass": 5
-      },
-      "[probes] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[probes] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[probes] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[probes] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 5
-      },
-      "[probes] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[probes] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[probes] acp/isolation": {
-        "pass": 5
-      },
-      "[probes] acp/model": {
-        "pass": 5
-      },
-      "[probes] acp/requests": {
-        "pass": 5
-      },
-      "[probes] acp/skills.listed": {
-        "pass": 5
-      },
-      "[probes] acp/streaming": {
-        "pass": 5
-      },
-      "[probes] acp/tool-names": {
-        "pass": 5
-      },
-      "[probes] binary": {
-        "pass": 5
-      },
-      "[probes] compact.run": {
-        "finding:as-prompt": 5
-      },
-      "[probes] deferred.armed": {
-        "pass:no-search-tool": 5
-      },
-      "[probes] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[probes] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[probes] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[probes] hooks.install": {
-        "pass": 5
-      },
-      "[probes] images.sent": {
-        "pass": 5
-      },
-      "[probes] inflight.park": {
-        "pass": 5
-      },
-      "[probes] inflight.reraise": {
-        "finding:none": 5
-      },
-      "[probes] inflight.resume": {
-        "pass": 5
-      },
-      "[probes] inflight.resume-twice": {
-        "pass": 5
-      },
-      "[probes] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[probes] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[probes] matchers": {
-        "skip:known-missing": 5
-      },
-      "[probes] plugin.reinstall": {
-        "pass": 5
-      },
-      "[probes] plugin.setup": {
-        "pass": 5
-      },
-      "[probes] plugin.uninstall": {
-        "pass": 5
-      },
-      "[probes] plugin.uninstall.leftovers": {
-        "pass": 5
-      },
-      "[probes] resume.context": {
-        "pass": 5
-      },
-      "[probes] resume.load": {
-        "pass": 5
-      },
-      "[probes] resume.replay": {
-        "pass": 5
-      },
-      "[probes] seed.appended": {
-        "pass": 5
-      },
-      "[probes] seed.hand-built": {
-        "pass": 5
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 5
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 5
-      },
-      "[probes] seedkinds.compaction.history": {
-        "finding:summary-only": 5
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 5
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 5
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "finding:dropped-user": 5
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 5
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 5
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "finding:summary-only": 5
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 5
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 5
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 5
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 5
-      },
-      "[probes] seedkinds.tool-image": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 5
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 5
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 5
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 5
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 5
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 5
-      },
-      "[probes] session.answer": {
-        "pass": 5
-      },
-      "[probes] session.completed": {
-        "pass": 5
-      },
-      "[probes] session.start": {
-        "pass": 5
-      },
-      "[probes] skills": {
-        "pass": 5
-      },
-      "[probes] skills.reinstall": {
-        "pass": 5
-      },
-      "[probes] skills.remove.neighbour-kept": {
-        "pass": 5
-      },
-      "[probes] skills.unlisted": {
-        "pass": 5
-      },
-      "[probes] transcript": {
-        "pass": 5
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 5
-      },
-      "[probes] usage.context": {
-        "pass:with-window": 5
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 5
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 5
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 5
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed kinds: gemini gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 5
-      },
-      "[probes] ~seed shapes (parallel-same-id): gemini sent N structured calls (N text mentions) and N of N results": {
-        "pass": 5
-      },
-      "[probes] ~usage: gemini outside a session reports authenticated, api_key": {
-        "pass": 5
-      },
-      "[resume-kill] acp/cache-prefix": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook-injection": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "skip:known-missing": 5
-      },
-      "[resume-kill] acp/hook.pre-compact": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook.pre-tool": {
-        "skip:known-missing": 5
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 5
-      },
-      "[resume-kill] acp/hook.session-start": {
-        "skip:known-missing": 5
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 5
-      },
-      "[resume-kill] acp/instructions../GEMINI.md": {
-        "pass": 5
-      },
-      "[resume-kill] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[resume-kill] acp/isolation": {
-        "pass": 5
-      },
-      "[resume-kill] acp/model": {
-        "pass": 5
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 5
-      },
-      "[resume-kill] acp/skills.listed": {
-        "pass": 5
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 5
-      },
-      "[resume-kill] acp/tool-names": {
-        "pass": 5
-      },
-      "[resume-kill] binary": {
-        "pass": 5
-      },
-      "[resume-kill] env.GEMINI_API_KEY": {
-        "pass": 5
-      },
-      "[resume-kill] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
-      },
-      "[resume-kill] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 5
-      },
-      "[resume-kill] instructions.written../GEMINI.md": {
-        "pass": 5
-      },
-      "[resume-kill] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
-      },
-      "[resume-kill] resume.context": {
-        "pass": 5
-      },
-      "[resume-kill] resume.load": {
-        "pass": 5
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 5
-      },
-      "[resume-kill] session.answer": {
-        "pass": 5
-      },
-      "[resume-kill] session.completed": {
-        "pass": 5
-      },
-      "[resume-kill] session.start": {
-        "pass": 5
-      },
-      "[resume-kill] skills": {
-        "pass": 5
-      },
-      "[surface] binary": {
-        "pass": 5
-      }
-    },
-    "0.72.1": {
-      "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/isolation": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, belt hooks] acp/tool-names": {
-        "pass": 1
-      },
-      "[acp, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[acp, belt hooks] binary": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[acp, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, belt hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, belt hooks] skills": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook-injection": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[acp, mock hooks] acp/hook.stop": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/isolation": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/model": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/requests": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/skills.listed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/streaming": {
-        "pass": 1
-      },
-      "[acp, mock hooks] acp/tool-names": {
-        "pass": 1
-      },
-      "[acp, mock hooks] binary": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[acp, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[acp, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.answer": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.completed": {
-        "pass": 1
-      },
-      "[acp, mock hooks] session.start": {
-        "pass": 1
-      },
-      "[acp, mock hooks] skills": {
-        "pass": 1
-      },
-      "[direct] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[direct] acp/hook-injection": {
-        "pass": 1
-      },
-      "[direct] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[direct] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[direct] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[direct] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[direct] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[direct] acp/hook.stop": {
-        "pass": 1
-      },
-      "[direct] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[direct] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[direct] acp/isolation": {
-        "pass": 1
-      },
-      "[direct] acp/model": {
-        "pass": 1
-      },
-      "[direct] acp/requests": {
-        "pass": 1
-      },
-      "[direct] acp/skills.listed": {
-        "pass": 1
-      },
-      "[direct] acp/streaming": {
-        "pass": 1
-      },
-      "[direct] acp/tool-names": {
-        "pass": 1
-      },
-      "[direct] binary": {
-        "pass": 1
-      },
-      "[direct] direct.call": {
-        "pass": 1
-      },
-      "[direct] direct.messages": {
-        "finding:added": 1
-      },
-      "[direct] direct.restart": {
-        "pass": 1
-      },
-      "[direct] direct.result": {
-        "pass": 1
-      },
-      "[direct] direct.system": {
-        "finding:added": 1
-      },
-      "[direct] direct.tools": {
-        "pass:only": 1
-      },
-      "[direct] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[direct] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[direct] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[direct] hooks.install": {
-        "pass": 1
-      },
-      "[direct] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[direct] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[direct] session.answer": {
-        "pass": 1
-      },
-      "[direct] session.completed": {
-        "pass": 1
-      },
-      "[direct] session.start": {
-        "pass": 1
-      },
-      "[direct] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[headless, belt hooks] binary": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[headless, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/isolation": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, belt hooks] headless/tool-names": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, belt hooks] skills": {
-        "pass": 1
-      },
-      "[headless, belt hooks] turn": {
-        "pass": 1
-      },
-      "[headless, mock hooks] binary": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[headless, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook-injection": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/hook.stop": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/isolation": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/model": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/requests": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/skills.listed": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/streaming": {
-        "pass": 1
-      },
-      "[headless, mock hooks] headless/tool-names": {
-        "pass": 1
-      },
-      "[headless, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[headless, mock hooks] skills": {
-        "pass": 1
-      },
-      "[headless, mock hooks] turn": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[inflight-cancel] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[inflight-cancel] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/isolation": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/model": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-cancel] acp/tool-names": {
-        "pass": 1
-      },
-      "[inflight-cancel] binary": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[inflight-cancel] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-cancel] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[inflight-cancel] inflight.resume": {
-        "pass": 1
-      },
-      "[inflight-cancel] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.answer": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.completed": {
-        "pass": 1
-      },
-      "[inflight-cancel] session.start": {
-        "pass": 1
-      },
-      "[inflight-cancel] skills": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook-injection": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[inflight-hold] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[inflight-hold] acp/hook.stop": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/isolation": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/model": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/requests": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/skills.listed": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/streaming": {
-        "pass": 1
-      },
-      "[inflight-hold] acp/tool-names": {
-        "pass": 1
-      },
-      "[inflight-hold] binary": {
-        "pass": 1
-      },
-      "[inflight-hold] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[inflight-hold] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[inflight-hold] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[inflight-hold] hooks.install": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.park": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[inflight-hold] inflight.resume": {
-        "pass": 1
-      },
-      "[inflight-hold] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-hold] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[inflight-hold] session.answer": {
-        "pass": 1
-      },
-      "[inflight-hold] session.completed": {
-        "pass": 1
-      },
-      "[inflight-hold] session.start": {
-        "pass": 1
-      },
-      "[inflight-hold] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/isolation": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, belt hooks] tui.start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] binary": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] hooks.install": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/isolation": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/model": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/requests": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/streaming": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] skills": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.completed": {
-        "pass": 1
-      },
-      "[interactive, mock hooks] tui.start": {
-        "pass": 1
-      },
-      "[probes] *": {
-        "pass": 7
-      },
-      "[probes] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[probes] acp/hook-injection": {
-        "pass": 1
-      },
-      "[probes] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[probes] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[probes] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[probes] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[probes] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[probes] acp/hook.stop": {
-        "pass": 1
-      },
-      "[probes] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[probes] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[probes] acp/isolation": {
-        "pass": 1
-      },
-      "[probes] acp/model": {
-        "pass": 1
-      },
-      "[probes] acp/requests": {
-        "pass": 1
-      },
-      "[probes] acp/skills.listed": {
-        "pass": 1
-      },
-      "[probes] acp/streaming": {
-        "pass": 1
-      },
-      "[probes] acp/tool-names": {
-        "pass": 1
-      },
-      "[probes] binary": {
-        "pass": 1
-      },
-      "[probes] compact.run": {
-        "finding:as-prompt": 1
-      },
-      "[probes] deferred.armed": {
-        "pass:no-search-tool": 1
-      },
-      "[probes] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[probes] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[probes] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[probes] hooks.install": {
-        "pass": 1
-      },
-      "[probes] images.sent": {
-        "pass": 1
-      },
-      "[probes] inflight.park": {
-        "pass": 1
-      },
-      "[probes] inflight.reraise": {
-        "finding:none": 1
-      },
-      "[probes] inflight.resume": {
-        "pass": 1
-      },
-      "[probes] inflight.resume-twice": {
-        "pass": 1
-      },
-      "[probes] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[probes] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[probes] matchers": {
-        "skip:known-missing": 1
-      },
-      "[probes] plugin.reinstall": {
-        "pass": 1
-      },
-      "[probes] plugin.setup": {
-        "pass": 1
-      },
-      "[probes] plugin.uninstall": {
-        "pass": 1
-      },
-      "[probes] plugin.uninstall.leftovers": {
-        "pass": 1
-      },
-      "[probes] resume.context": {
-        "pass": 1
-      },
-      "[probes] resume.load": {
-        "pass": 1
-      },
-      "[probes] resume.replay": {
-        "pass": 1
-      },
-      "[probes] seed.appended": {
-        "pass": 1
-      },
-      "[probes] seed.hand-built": {
-        "pass": 1
-      },
-      "[probes] seedkinds.assistant text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.compaction.history": {
-        "finding:summary-only": 1
-      },
-      "[probes] seedkinds.compaction.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.file-uri": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.first user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.history": {
-        "finding:dropped-user": 1
-      },
-      "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.context": {
-        "pass": 1
-      },
-      "[probes] seedkinds.retired-tool.history": {
-        "finding:summary-only": 1
-      },
-      "[probes] seedkinds.retired-tool.request": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's answer": {
-        "pass": 1
-      },
-      "[probes] seedkinds.second turn's user message": {
-        "pass": 1
-      },
-      "[probes] seedkinds.shown-only": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool call arguments": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool result": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-after-text": {
-        "pass": 1
-      },
-      "[probes] seedkinds.tool-image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 1
-      },
-      "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 1
-      },
-      "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 1
-      },
-      "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 1
-      },
-      "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 1
-      },
-      "[probes] session.answer": {
-        "pass": 1
-      },
-      "[probes] session.completed": {
-        "pass": 1
-      },
-      "[probes] session.start": {
-        "pass": 1
-      },
-      "[probes] skills": {
-        "pass": 1
-      },
-      "[probes] skills.reinstall": {
-        "pass": 1
-      },
-      "[probes] skills.remove.neighbour-kept": {
-        "pass": 1
-      },
-      "[probes] skills.unlisted": {
-        "pass": 1
-      },
-      "[probes] transcript": {
-        "pass": 1
-      },
-      "[probes] usage.account": {
-        "finding:not-reported": 1
-      },
-      "[probes] usage.context": {
-        "pass:with-window": 1
-      },
-      "[probes] usage.limits": {
-        "finding:not-reported": 1
-      },
-      "[probes] usage.probe.limits": {
-        "pass:unsupported": 1
-      },
-      "[probes] usage.probe.no-model-call": {
-        "pass": 1
-      },
-      "[probes] usage.turn": {
-        "finding:not-reported": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed kinds: gemini gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 1
-      },
-      "[probes] ~seed shapes (parallel-same-id): gemini sent N structured calls (N text mentions) and N of N results": {
-        "pass": 1
-      },
-      "[probes] ~usage: gemini outside a session reports authenticated, api_key": {
-        "pass": 1
-      },
-      "[resume-kill] acp/cache-prefix": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook-injection": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.post-tool": {
-        "skip:known-missing": 1
-      },
-      "[resume-kill] acp/hook.pre-compact": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.pre-tool": {
-        "skip:known-missing": 1
-      },
-      "[resume-kill] acp/hook.prompt": {
-        "pass": 1
-      },
-      "[resume-kill] acp/hook.session-start": {
-        "skip:known-missing": 1
-      },
-      "[resume-kill] acp/hook.stop": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions../GEMINI.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[resume-kill] acp/isolation": {
-        "pass": 1
-      },
-      "[resume-kill] acp/model": {
-        "pass": 1
-      },
-      "[resume-kill] acp/requests": {
-        "pass": 1
-      },
-      "[resume-kill] acp/skills.listed": {
-        "pass": 1
-      },
-      "[resume-kill] acp/streaming": {
-        "pass": 1
-      },
-      "[resume-kill] acp/tool-names": {
-        "pass": 1
-      },
-      "[resume-kill] binary": {
-        "pass": 1
-      },
-      "[resume-kill] env.GEMINI_API_KEY": {
-        "pass": 1
-      },
-      "[resume-kill] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 1
-      },
-      "[resume-kill] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 1
-      },
-      "[resume-kill] hooks.install": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written../GEMINI.md": {
-        "pass": 1
-      },
-      "[resume-kill] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 1
-      },
-      "[resume-kill] resume.context": {
-        "pass": 1
-      },
-      "[resume-kill] resume.load": {
-        "pass": 1
-      },
-      "[resume-kill] resume.replay": {
-        "pass": 1
-      },
-      "[resume-kill] session.answer": {
-        "pass": 1
-      },
-      "[resume-kill] session.completed": {
-        "pass": 1
-      },
-      "[resume-kill] session.start": {
-        "pass": 1
-      },
-      "[resume-kill] skills": {
-        "pass": 1
-      },
-      "[surface] binary": {
-        "pass": 1
-      }
-    },
     "0.73.0": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
         "skip:known-missing": 7
@@ -4600,1147 +2310,1147 @@
     },
     "0.74.1": {
       "[acp, belt hooks] acp/belt-hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, belt hooks] acp/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/belt-hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, belt hooks] acp/belt-hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/belt-hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, belt hooks] acp/belt-hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, belt hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, mock hooks] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, mock hooks] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[acp, mock hooks] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[acp, mock hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[direct] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[direct] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[direct] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] direct.call": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] direct.messages": {
-        "finding:added": 5
+        "finding:added": 7
       },
       "[direct] direct.restart": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] direct.result": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] direct.system": {
-        "finding:added": 5
+        "finding:added": 7
       },
       "[direct] direct.tools": {
-        "pass:only": 5
+        "pass:only": 7
       },
       "[direct] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[direct] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.session-start": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/belt-hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/model": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] headless/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, belt hooks] turn": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.post-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.pre-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.session-start": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/model": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] headless/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[headless, mock hooks] turn": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-cancel] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-cancel] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-cancel] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] inflight.park": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 7
       },
       "[inflight-cancel] inflight.resume": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] inflight.resume-twice": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-cancel] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-hold] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-hold] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[inflight-hold] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] inflight.park": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 7
       },
       "[inflight-hold] inflight.resume": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] inflight.resume-twice": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[inflight-hold] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] belt-hook-shape": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] hooks.project-copy": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.post-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.pre-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.session-start": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/belt-hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/model": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] interactive/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] tui.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, belt hooks] tui.start": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/-hook.post-tool.stdin": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/-hook.pre-tool.stdin": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.post-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.pre-tool": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.session-start": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/model": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] interactive/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] tui.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[interactive, mock hooks] tui.start": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] *": {
-        "pass": 35
+        "pass": 49
       },
       "[probes] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[probes] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[probes] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[probes] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] compact.run": {
-        "finding:as-prompt": 5
+        "finding:as-prompt": 7
       },
       "[probes] deferred.armed": {
-        "pass:no-search-tool": 5
+        "pass:no-search-tool": 7
       },
       "[probes] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] images.sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] inflight.park": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] inflight.reraise": {
-        "finding:none": 5
+        "finding:none": 7
       },
       "[probes] inflight.resume": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] inflight.resume-twice": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] matchers": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[probes] plugin.reinstall": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] plugin.setup": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] plugin.uninstall": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] plugin.uninstall.leftovers": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] resume.context": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] resume.load": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] resume.replay": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seed.appended": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seed.hand-built": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.assistant text": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.compaction.context": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.compaction.history": {
-        "finding:summary-only": 5
+        "finding:summary-only": 7
       },
       "[probes] seedkinds.compaction.request": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.file-uri": {
-        "pass:as-image": 5
+        "pass:as-image": 7
       },
       "[probes] seedkinds.first user message": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.image-only-result": {
-        "pass:as-image": 5
+        "pass:as-image": 7
       },
       "[probes] seedkinds.in-message-result": {
-        "pass:as-image": 5
+        "pass:as-image": 7
       },
       "[probes] seedkinds.reasoning": {
-        "finding:not-kept": 5
+        "finding:not-kept": 7
       },
       "[probes] seedkinds.retired-answer-as-summary.context": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.retired-answer-as-summary.history": {
-        "finding:dropped-user": 5
+        "finding:dropped-user": 7
       },
       "[probes] seedkinds.retired-answer-as-summary.request": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.retired-tool.context": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.retired-tool.history": {
-        "finding:summary-only": 5
+        "finding:summary-only": 7
       },
       "[probes] seedkinds.retired-tool.request": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.second turn's answer": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.second turn's user message": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.shown-only": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.tool call arguments": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.tool result": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.tool-after-text": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.tool-image": {
-        "pass:as-image": 5
+        "pass:as-image": 7
       },
       "[probes] seedkinds.trailing-prompt.history": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.trailing-prompt.request": {
-        "pass:sent": 5
+        "pass:sent": 7
       },
       "[probes] seedkinds.trailing-tool result.history": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] seedkinds.trailing-tool result.request": {
-        "pass:sent": 5
+        "pass:sent": 7
       },
       "[probes] seedkinds.untyped-file-path": {
-        "pass:as-text": 5
+        "pass:as-text": 7
       },
       "[probes] seedkinds.user-attachments.image": {
-        "pass:as-image": 5
+        "pass:as-image": 7
       },
       "[probes] seedkinds.user-attachments.pdf": {
-        "pass:as-document": 5
+        "pass:as-document": 7
       },
       "[probes] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] skills.reinstall": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] skills.remove.neighbour-kept": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] skills.unlisted": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] transcript": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] usage.account": {
-        "finding:not-reported": 5
+        "finding:not-reported": 7
       },
       "[probes] usage.context": {
-        "pass:with-window": 5
+        "pass:with-window": 7
       },
       "[probes] usage.limits": {
-        "finding:not-reported": 5
+        "finding:not-reported": 7
       },
       "[probes] usage.probe.limits": {
-        "pass:unsupported": 5
+        "pass:unsupported": 7
       },
       "[probes] usage.probe.no-model-call": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] usage.turn": {
-        "finding:not-reported": 5
+        "finding:not-reported": 7
       },
       "[probes] ~seed kinds: gemini gave the model claude Edit (Edit) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed kinds: gemini gave the model claude Read (Read) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed kinds: gemini gave the model codex apply_patch (apply_patch) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed kinds: gemini gave the model codex exec_command (exec_command) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed kinds: gemini gave the model gemini write_file (write_file) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed kinds: gemini gave the model nested arguments (read) as a tool call; its result was sent": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~seed shapes (parallel-same-id): gemini sent N structured calls (N text mentions) and N of N results": {
-        "pass": 5
+        "pass": 7
       },
       "[probes] ~usage: gemini outside a session reports authenticated, api_key": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/cache-prefix": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/hook-injection": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/hook.post-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[resume-kill] acp/hook.pre-compact": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/hook.pre-tool": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[resume-kill] acp/hook.prompt": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/hook.session-start": {
-        "skip:known-missing": 5
+        "skip:known-missing": 7
       },
       "[resume-kill] acp/hook.stop": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/instructions../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/instructions.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/isolation": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/model": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/requests": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/skills.listed": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/streaming": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] acp/tool-names": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] binary": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] env.GEMINI_API_KEY": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] env.GEMINI_CLI_TRUST_WORKSPACE": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] env.GOOGLE_GEMINI_BASE_URL": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] hooks.install": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] instructions.written../GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] instructions.written.~/.gemini/GEMINI.md": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] resume.context": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] resume.load": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] resume.replay": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] session.answer": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] session.completed": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] session.start": {
-        "pass": 5
+        "pass": 7
       },
       "[resume-kill] skills": {
-        "pass": 5
+        "pass": 7
       },
       "[surface] binary": {
-        "pass": 5
+        "pass": 7
       }
     }
   }

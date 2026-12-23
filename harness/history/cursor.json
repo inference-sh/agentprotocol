@@ -367,15 +367,15 @@
     {
       "version": "2026.12.15",
       "first": "2026-12-16",
-      "last": "2026-12-21",
-      "runs": 7,
+      "last": "2026-12-23",
+      "runs": 9,
       "sources": [
         "agentprotocol Nightly 49714990550",
-        "agentprotocol Nightly 50725293742"
+        "agentprotocol Nightly 51243253590"
       ],
       "suites": [
         "cd49fd7fc26f9e8083982ec77e04a8fbbd267280",
-        "c81013b44d64551ffd8fc3fa3b46d42cba9ae1b5"
+        "a7b6349ff234b2bf15d9c7d18d7daab7809f7d0b"
       ],
       "green": true
     }

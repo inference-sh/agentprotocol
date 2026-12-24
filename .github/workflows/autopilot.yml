@@ -1,0 +1,25 @@
+name: Autopilot
+
+# The full nightly on the autopilot agent's pull request. The agent
+# (agentprotocol-autopilot on inference.sh, as inference-builder[bot]) bundles
+# history/auto and the drift Triage accepted into one rolling branch,
+# autopilot-updates, and lands it only after this run and every PR check pass
+# (conformance/docs/ci-playbook.md, Autopilot). The bot cannot dispatch workflows, so the
+# branch nightly runs here. Only that branch of this repository runs it.
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: autopilot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  nightly:
+    if: github.event.pull_request.head.ref == 'autopilot-updates' && github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/nightly.yml

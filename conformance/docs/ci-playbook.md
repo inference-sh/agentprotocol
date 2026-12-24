@@ -101,3 +101,27 @@ so the accepted drift always goes to the branch `triage/<run>` as
 
 A new failure mode gets a class here first, then a row in the table, then a
 branch in the script.
+
+## Autopilot
+
+An inference.sh agent, `agentprotocol-autopilot`, takes the "every failure
+auto" case off a person's hands. It runs hourly as `inference-builder[bot]`
+and keeps one rolling branch, `autopilot-updates`, with one pull request to
+main:
+
+- The branch is `history/auto` (or main when history has not moved) plus the
+  commit of every `triage/<run>` branch whose Triage run passed and whose
+  confirming nightly passed. It is rebuilt from current main each time it
+  changes, so it is always a fast-forward.
+- `.github/workflows/autopilot.yml` runs the full nightly on that pull
+  request, since the bot cannot dispatch workflows. With the pull request
+  checks and the inference-reviewer approval, that is the gate.
+- When everything on the head commit is green, the agent merges with rebase
+  if its MERGE switch is on, and otherwise asks for a merge on the pull
+  request. Afterwards it deletes the triage branches it included.
+- A night that needs review (Triage failed), or an autopilot nightly that
+  fails, opens or updates one issue, "autopilot: needs review", assigned to
+  the maintainer. Review items still follow sections 3 and 4.
+
+It never edits code, never accepts a review item, never tags or releases, and
+never pushes main itself.

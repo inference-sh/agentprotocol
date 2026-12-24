@@ -1,24 +1,27 @@
 name: CI
 
+# The org's shared CI (inference-sh/.github ci.yml): the required checks
+# ci / test and ci / checks on every PR into dev and in the dev merge queue.
+# The agent CLIs never run here; the per-agent workflows cover them.
 on:
-  push:
-    branches: [main]
   pull_request:
-    branches: [main]
+    branches: [dev]
+  merge_group:
+
+permissions:
+  contents: read
+  checks: write
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: actions/setup-go@v6
-        with:
-          go-version-file: go.mod
-      - run: go build ./...
-      - run: go vet ./...
-      - run: go test ./...
+  ci:
+    uses: inference-sh/.github/.github/workflows/ci.yml@main
+    with:
+      setup: go
+      test: |
+        go build ./...
+        go vet ./...
+        go test ./...
+        cd conformance && go test ./... -count=1
 
   changelog:
     # A pull request that changes library code (Go files outside conformance/,

@@ -1,10 +1,10 @@
 name: Build
 
+# The conformance unit tests run in ci / test (ci.yml); these are the
+# harness smoke checks (not required).
 on:
-  push:
-    branches: [main]
   pull_request:
-    branches: [main]
+    branches: [dev]
 
 # The conformance suite is the conformance/ module of this repository.
 defaults:
@@ -12,17 +12,6 @@ defaults:
     working-directory: conformance
 
 jobs:
-  unit:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-go@v5
-        with:
-          go-version-file: conformance/go.mod
-      - run: go test ./... -count=1 -v
-
   mock-server:
     runs-on: ubuntu-latest
     steps:
@@ -53,7 +42,6 @@ jobs:
 
   docker:
     runs-on: ubuntu-latest
-    needs: [unit]
     steps:
       - uses: actions/checkout@v4
         with:

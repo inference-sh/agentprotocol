@@ -21,6 +21,7 @@ web
 --agent-file
 --auto
 --continue
+--file
 --help
 --model
 --output-format
@@ -28,5 +29,6 @@ web
 --prompt
 --session
 --skills-dir
+--stdin
 --version
 --yolo

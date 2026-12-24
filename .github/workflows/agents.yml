@@ -6,7 +6,7 @@ name: Agents
 # agent gets a dummy key, a base URL on the mock, and a temp config dir.
 #
 # Two matrix entries:
-#   pinned  the agent versions below. Runs on every push to main and every PR,
+#   pinned  the agent versions below. Runs on every push to dev or main and every PR,
 #           and gates PRs (it is the only entry those events run).
 #   latest  whatever npm has today. Runs nightly and on workflow_dispatch next
 #           to pinned, so a new agent release that breaks a backend fails this
@@ -14,9 +14,9 @@ name: Agents
 
 on:
   push:
-    branches: [main]
+    branches: [dev, main]
   pull_request:
-    branches: [main]
+    branches: [dev, main]
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:

@@ -16,8 +16,9 @@ on:
     # reach this workflow), so a run that reaches this workflow was started
     # by the schedule or by a person with write access, on code already in
     # this repository.
-    # This job checks out main, never the triggering run's ref.
-    branches: [main]
+    # This job checks out dev, never the triggering run's ref. dev is the
+    # default branch, so the schedule runs there.
+    branches: [dev]
   workflow_dispatch:
     inputs:
       run:
@@ -48,7 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: dev
           # The token reaches git only in the push below.
           persist-credentials: false
       - uses: actions/setup-go@v5
@@ -75,14 +76,14 @@ jobs:
           agents=$(jq -r '[.items[] | select(.auto and .class != "already-accepted") | .agent] | unique | join(",")' $RUNNER_TEMP/triage/triage.json)
           git add tests/expected
           git commit -q -m "nightly $RUN: accept drift ($agents)" -m "$news" -m "tests/triage.sh $RUN --apply"
-          # main takes changes only through a pull request (the organization's
-          # ruleset), so the accepted drift goes to a branch for a person to
-          # merge. With nothing to review, a nightly for the changed agents
+          # dev takes changes only through a pull request (the organization's
+          # ruleset), so the accepted drift goes to a branch; the autopilot
+          # agent bundles it into its pull request into dev. With nothing to review, a nightly for the changed agents
           # runs on that branch to confirm it.
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
             push -f origin "HEAD:refs/heads/triage/$RUN"
-          echo "accepted drift on branch triage/$RUN: https://github.com/$GITHUB_REPOSITORY/compare/main...triage/$RUN" >> $GITHUB_STEP_SUMMARY
+          echo "accepted drift on branch triage/$RUN: https://github.com/$GITHUB_REPOSITORY/compare/dev...triage/$RUN" >> $GITHUB_STEP_SUMMARY
           if [ "$STATUS" = 0 ]; then
             gh workflow run nightly.yml --ref "triage/$RUN" -f agents="$agents"
             echo "confirming nightly dispatched on triage/$RUN for $agents" >> $GITHUB_STEP_SUMMARY

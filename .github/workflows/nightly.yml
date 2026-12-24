@@ -23,6 +23,16 @@ on:
         description: 'Agents to run (comma separated; empty for all)'
         required: false
         default: ''
+  # Autopilot (autopilot.yml) runs the whole nightly on the autopilot agent's
+  # pull request. A called run belongs to the caller's workflow, so it does not
+  # start Triage or History, which follow Nightly runs on main.
+  workflow_call:
+    inputs:
+      agents:
+        description: 'Agents to run (comma separated; empty for all)'
+        type: string
+        required: false
+        default: ''
 
 # The conformance suite is the conformance/ module of this repository.
 defaults:

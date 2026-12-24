@@ -11,9 +11,11 @@ on:
     workflows: [Nightly]
     types: [completed]
     # A confirming nightly on a triage branch reports on that branch.
-    # Nightly has no pull_request trigger (schedule and workflow_dispatch
-    # only), so a run that reaches this workflow was started by the schedule
-    # or by a person with write access, on code already in this repository.
+    # Nightly has no pull_request trigger (schedule and workflow_dispatch;
+    # Autopilot's call on a pull request is an Autopilot run, which does not
+    # reach this workflow), so a run that reaches this workflow was started
+    # by the schedule or by a person with write access, on code already in
+    # this repository.
     # This job checks out main, never the triggering run's ref.
     branches: [main]
   workflow_dispatch:

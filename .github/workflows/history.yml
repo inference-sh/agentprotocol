@@ -13,7 +13,9 @@ on:
   workflow_run:
     workflows: [Nightly]
     types: [completed]
-    # Nightly has no pull_request trigger, and after a nightly this job
+    # Nightly has no pull_request trigger (Autopilot's call on a pull
+    # request is an Autopilot run, which does not reach this workflow), and
+    # after a nightly this job
     # checks out main, never the triggering run's ref; it only reads that
     # run's logs. A dispatch (write access only) runs the dispatched ref's
     # code, and pushes history/auto only from main.

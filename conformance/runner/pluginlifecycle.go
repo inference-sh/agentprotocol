@@ -15,17 +15,25 @@ import (
 	"github.com/inference-sh/agentprotocol/harness"
 )
 
-// beltPluginSource is belt as the released CLI installs it: through the
-// agent's plugin manager from the belt-sh/skills marketplace where the agent
-// has one, as hook commands in the agent's hook file where it does not. The
-// probe reads state with it; it never installs with it.
+// beltPluginSource is the plugin as the released CLI installs it. Since the
+// rename (CLI v1.31) the CLI is maku and installs the plugin "maku" from the
+// maku-ai/skills marketplace (known as maku-ai) where the agent has a plugin
+// manager, and hook commands "maku plugin hook <event>" where it does not;
+// belt stays an alias of the same binary. The probe reads state with this
+// source; it never installs with it. Owns also claims belt's old hook
+// commands, so leftovers from before the rename count.
 var beltPluginSource = harness.PluginSource{
-	Name:            "belt",
-	Marketplace:     "belt-sh/skills",
-	MarketplaceName: "belt-sh-skills",
-	HookCommand:     BeltSource.HookCommand,
-	Owns:            BeltSource.Owns,
+	Name:            "maku",
+	Marketplace:     "maku-ai/skills",
+	MarketplaceName: "maku-ai",
+	HookCommand:     func(e harness.HookEvent) string { return pluginHookCommand + " " + string(e) },
+	Owns: func(cmd string) bool {
+		return strings.Contains(cmd, pluginHookCommand) || strings.Contains(cmd, "belt plugin hook")
+	},
 }
+
+// pluginHookCommand starts every hook command the released CLI writes.
+const pluginHookCommand = "maku plugin hook"
 
 // foreignSource is a hook somebody else installed before belt. Install must
 // add belt beside it and uninstall must leave it.
@@ -110,10 +118,10 @@ func (r *TestRunner) probePluginLifecycle() {
 	}
 	r.reportStatus("plugin.status.installed", runBelt, true)
 
-	before := countIn(hookFile, "belt plugin hook")
+	before := countIn(hookFile, pluginHookCommand)
 	if _, err := runBelt("plugin", "install", name, "--no-input"); err != nil {
 		r.fail("plugin.reinstall", fmt.Sprintf("plugin: a second belt plugin install %s failed: %v", name, err))
-	} else if after := countIn(hookFile, "belt plugin hook"); after != before {
+	} else if after := countIn(hookFile, pluginHookCommand); after != before {
 		r.finding("plugin.reinstall:duplicated", fmt.Sprintf("plugin: a second install changed belt's hook commands in %s from %d to %d", h.HookPath(beltPluginSource.Name), before, after))
 	} else if !harness.PluginState(name, harness.ScopeUser, beltPluginSource).Installed {
 		r.fail("plugin.reinstall", "plugin: belt is not installed after a second install")
@@ -135,7 +143,7 @@ func (r *TestRunner) probePluginLifecycle() {
 		r.reportForeignKept("plugin.uninstall.foreign-kept", "uninstall")
 	}
 	r.reportStatus("plugin.status.removed", runBelt, false)
-	if left := filesRunning(home, "belt plugin hook"); len(left) > 0 {
+	if left := filesRunning(home, pluginHookCommand); len(left) > 0 {
 		r.finding("plugin.uninstall.leftovers", fmt.Sprintf("plugin: after uninstall these files still run belt plugin hook: %s", strings.Join(left, ", ")))
 	} else {
 		r.pass("plugin.uninstall.leftovers", "plugin: after uninstall no file outside the plugin caches runs belt plugin hook")

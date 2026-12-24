@@ -21,6 +21,10 @@ COPY --from=builder /harness-test /usr/local/bin/harness-test
 
 # belt CLI for --hooks belt mode: tests/fetch-belt.sh downloads the released binary
 COPY conformance/tests/belt /usr/local/bin/belt
+# The CLI is maku since v1.31 (belt stays an alias); the installers ship both
+# names. Without maku on PATH the CLI writes hooks that run belt, which
+# testuser cannot fix by linking maku into /usr/local/bin.
+RUN ln -s belt /usr/local/bin/maku
 
 # Non-root user (Claude/Codex refuse --dangerously-skip-permissions as root)
 RUN useradd -m -s /bin/bash testuser

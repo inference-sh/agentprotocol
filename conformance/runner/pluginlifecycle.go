@@ -32,11 +32,10 @@ var beltPluginSource = harness.PluginSource{
 	},
 }
 
-// pluginHookCommand starts the hook commands the released CLI writes here.
-// The CLI writes the name that runs it on this machine (maku where maku
-// resolves); tests/fetch-belt.sh saves it as tests/belt, so in this suite
-// that name is belt.
-const pluginHookCommand = "belt plugin hook"
+// pluginHookCommand starts the hook commands the released CLI writes. The
+// CLI writes the name that runs it (maku where maku resolves); the image
+// links maku beside belt (tests/Dockerfile), as the installers do.
+const pluginHookCommand = "maku plugin hook"
 
 // foreignSource is a hook somebody else installed before belt. Install must
 // add belt beside it and uninstall must leave it.

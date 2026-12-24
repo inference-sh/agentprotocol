@@ -86,13 +86,14 @@ Done when that run is green. The next scheduled run is the second confirmation.
 ## Automation
 
 `.github/workflows/triage.yml` runs `tests/triage.sh <run> --apply` after
-every failed Nightly on main (or `gh workflow run triage.yml -f run=<id>`).
-main takes changes only through a pull request (the organization's ruleset),
+every failed Nightly on dev, the default branch where the schedule runs (or `gh workflow run triage.yml -f run=<id>`).
+dev takes changes only through a pull request (the organization's ruleset),
 so the accepted drift always goes to the branch `triage/<run>` as
 `nightly <run>: accept drift (<agents>)`:
 
 - every failure auto: dispatches a nightly for those agents on the branch.
-  When it is green, open a pull request from the branch and merge it. The
+  When it is green, the autopilot bundles it into its pull request into
+  dev (or open one from the branch yourself). The
   README matrix is left to a person; the versions are in the triage job's
   summary.
 - any failure needs review: writes the table to the job summary and fails,
@@ -107,11 +108,11 @@ branch in the script.
 An inference.sh agent, `agentprotocol-autopilot`, takes the "every failure
 auto" case off a person's hands. It runs hourly as `inference-builder[bot]`
 and keeps one rolling branch, `autopilot-updates`, with one pull request to
-main:
+dev:
 
-- The branch is `history/auto` (or main when history has not moved) plus the
+- The branch is `history/auto` (or dev when history has not moved) plus the
   commit of every `triage/<run>` branch whose Triage run passed and whose
-  confirming nightly passed. It is rebuilt from current main each time it
+  confirming nightly passed. It is rebuilt from current dev each time it
   changes, so it is always a fast-forward.
 - `.github/workflows/autopilot.yml` runs the full nightly on that pull
   request, since the bot cannot dispatch workflows. With the pull request
@@ -124,4 +125,5 @@ main:
   the maintainer. Review items still follow sections 3 and 4.
 
 It never edits code, never accepts a review item, never tags or releases, and
-never pushes main itself.
+never pushes dev or main itself. main changes only when the deployer
+promotes a dev commit whose full nightly passed.

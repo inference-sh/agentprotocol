@@ -25,7 +25,7 @@ on:
         default: ''
   # Autopilot (autopilot.yml) runs the whole nightly on the autopilot agent's
   # pull request. A called run belongs to the caller's workflow, so it does not
-  # start Triage or History, which follow Nightly runs on main.
+  # start Triage or History, which follow Nightly runs on dev.
   workflow_call:
     inputs:
       agents:

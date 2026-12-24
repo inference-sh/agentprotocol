@@ -1,10 +1,10 @@
 name: History
 
-# After each Nightly on main, its job logs are added to the agents' history
+# After each Nightly on dev, its job logs are added to the agents' history
 # (harness/history, which harness embeds, and the tallies behind it in
 # conformance/tests/history; conformance/tools/README.md). The update goes to
-# the branch history/auto, one commit on top of main, rebuilt each night
-# from the branch's own files so nights not yet merged are kept. main takes
+# the branch history/auto, one commit on top of dev, rebuilt each night
+# from the branch's own files so nights not yet merged are kept. dev takes
 # changes only through a pull request. A check that changed outcome between
 # two versions run by the same suite commit is the agent's change: the job
 # lists it and fails, so the registry can be told.
@@ -16,10 +16,10 @@ on:
     # Nightly has no pull_request trigger (Autopilot's call on a pull
     # request is an Autopilot run, which does not reach this workflow), and
     # after a nightly this job
-    # checks out main, never the triggering run's ref; it only reads that
+    # checks out dev, never the triggering run's ref; it only reads that
     # run's logs. A dispatch (write access only) runs the dispatched ref's
-    # code, and pushes history/auto only from main.
-    branches: [main]
+    # code, and pushes history/auto only from dev.
+    branches: [dev]
   workflow_dispatch:
     inputs:
       run:
@@ -50,7 +50,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'main' }}
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'dev' }}
           fetch-depth: 0
           # The token reaches git only in the push below.
           persist-credentials: false
@@ -60,7 +60,7 @@ jobs:
       - name: Start from history/auto
         run: |
           # Nights already on history/auto and not yet merged are its files;
-          # once merged, main has them.
+          # once merged, dev has them.
           if git rev-parse -q --verify origin/history/auto >/dev/null; then
             git checkout origin/history/auto -- ../harness/history tests/history
           fi
@@ -80,7 +80,7 @@ jobs:
           { echo "## Nightly $RUN"; echo; cat "$RUNNER_TEMP/history.md"; } >> "$GITHUB_STEP_SUMMARY"
           [ "$status" = 0 ] || [ "$status" = 3 ] || exit "$status"
       - name: Push history/auto
-        if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
+        if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/dev'
         run: |
           git add ../harness/history tests/history
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
@@ -90,7 +90,7 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
             push -f origin HEAD:refs/heads/history/auto
-          echo "history/auto: https://github.com/$GITHUB_REPOSITORY/compare/main...history/auto" >> "$GITHUB_STEP_SUMMARY"
+          echo "history/auto: https://github.com/$GITHUB_REPOSITORY/compare/dev...history/auto" >> "$GITHUB_STEP_SUMMARY"
       - name: Agent changed
         if: steps.merge.outputs.status == '3'
         run: |

@@ -9,7 +9,7 @@ name: Autopilot
 
 on:
   pull_request:
-    branches: [main]
+    branches: [dev]
     types: [opened, synchronize, reopened]
 
 permissions:

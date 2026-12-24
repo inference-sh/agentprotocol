@@ -18,22 +18,25 @@ import (
 // beltPluginSource is the plugin as the released CLI installs it. Since the
 // rename (CLI v1.31) the CLI is maku and installs the plugin "maku" from the
 // maku-ai/skills marketplace (known as maku-ai) where the agent has a plugin
-// manager, and hook commands "maku plugin hook <event>" where it does not;
-// belt stays an alias of the same binary. The probe reads state with this
-// source; it never installs with it. Owns also claims belt's old hook
-// commands, so leftovers from before the rename count.
+// manager, and hook commands "<name> plugin hook <event>" where it does not,
+// <name> being what runs the CLI (pluginHookCommand); belt stays an alias.
+// The probe reads state with this source; it never installs with it. Owns
+// claims maku's and belt's hook commands.
 var beltPluginSource = harness.PluginSource{
 	Name:            "maku",
 	Marketplace:     "maku-ai/skills",
 	MarketplaceName: "maku-ai",
 	HookCommand:     func(e harness.HookEvent) string { return pluginHookCommand + " " + string(e) },
 	Owns: func(cmd string) bool {
-		return strings.Contains(cmd, pluginHookCommand) || strings.Contains(cmd, "belt plugin hook")
+		return strings.Contains(cmd, "maku plugin hook") || strings.Contains(cmd, "belt plugin hook")
 	},
 }
 
-// pluginHookCommand starts every hook command the released CLI writes.
-const pluginHookCommand = "maku plugin hook"
+// pluginHookCommand starts the hook commands the released CLI writes here.
+// The CLI writes the name that runs it on this machine (maku where maku
+// resolves); tests/fetch-belt.sh saves it as tests/belt, so in this suite
+// that name is belt.
+const pluginHookCommand = "belt plugin hook"
 
 // foreignSource is a hook somebody else installed before belt. Install must
 // add belt beside it and uninstall must leave it.

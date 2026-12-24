@@ -17,6 +17,7 @@ sandbox
 serve
 sessions
 update
+worker
 [flags]
 --acp
 --add-dir

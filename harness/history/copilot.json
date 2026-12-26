@@ -621,15 +621,15 @@
     {
       "version": "1.0.129",
       "first": "2026-12-19",
-      "last": "2026-12-23",
-      "runs": 5,
+      "last": "2026-12-26",
+      "runs": 7,
       "sources": [
         "agentprotocol Nightly 50441028151",
-        "agentprotocol Nightly 51243253590"
+        "agentprotocol Nightly 51894084857"
       ],
       "suites": [
         "c81013b44d64551ffd8fc3fa3b46d42cba9ae1b5",
-        "a7b6349ff234b2bf15d9c7d18d7daab7809f7d0b"
+        "8e34845d76f47c53049312202f8d05e3a8532a1d"
       ],
       "green": true
     }
@@ -1215,7 +1215,7 @@
         "from": "1.0.103",
         "last": "1.0.129",
         "outcome": "finding:added",
-        "message": "direct: copilot added 12277 characters to the probe's system prompt: \"You are GitHub Copilot, an AI coding agent built by GitHub. You are an interactive tool that helps users with software engineering tasks.\\n\\n# Tone and style\\n* When providing output or explanation to the user, try to limit your response to 100 words or less.\\n* Be concise in routine responses. For comp\""
+        "message": "direct: copilot added 12276 characters to the probe's system prompt: \"You are GitHub Copilot, an AI coding agent built by GitHub. You are an interactive tool that helps users with software engineering tasks.\\n\\n# Tone and style\\n* When providing output or explanation to the user, try to limit your response to 100 words or less.\\n* Be concise in routine responses. For comp\""
       }
     ],
     "[direct] direct.tools": [
@@ -2562,7 +2562,7 @@
         "from": "1.0.95",
         "last": "1.0.129",
         "outcome": "pass:with-window",
-        "message": "usage: copilot reported 13104 of 111616 tokens in context"
+        "message": "usage: copilot reported 13102 of 111616 tokens in context"
       }
     ],
     "[probes] usage.limits": [

@@ -4,15 +4,15 @@
     {
       "version": "0.19.0",
       "first": "2026-08-29",
-      "last": "2026-12-23",
-      "runs": 115,
+      "last": "2026-12-26",
+      "runs": 117,
       "sources": [
         "harness-test Nightly 33239663195",
-        "agentprotocol Nightly 51243253590"
+        "agentprotocol Nightly 51894084857"
       ],
       "suites": [
         "82a63934d6d4693b3dc4103acde3cf279bb99b6e",
-        "a7b6349ff234b2bf15d9c7d18d7daab7809f7d0b"
+        "8e34845d76f47c53049312202f8d05e3a8532a1d"
       ],
       "green": true
     }
@@ -2351,7 +2351,7 @@
         "from": "0.19.0",
         "last": "0.19.0",
         "outcome": "pass:with-window",
-        "message": "usage: hermes reported 11904 of 128000 tokens in context"
+        "message": "usage: hermes reported 11903 of 128000 tokens in context"
       }
     ],
     "[probes] usage.limits": [

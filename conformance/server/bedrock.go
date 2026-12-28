@@ -81,7 +81,7 @@ func (s *MockServer) bedrockToolCall(w http.ResponseWriter) {
 				Role: "assistant",
 				Content: []bedrockContent{{
 					ToolUse: &bedrockToolUse{
-						ToolUseId: "tooluse_mock_1",
+						ToolUseId: s.toolCallID("tooluse"),
 						Name:      name,
 						Input:     input,
 					},
@@ -106,7 +106,7 @@ func (s *MockServer) bedrockToolCallStream(w http.ResponseWriter) {
 		"contentBlockIndex": 0,
 		"start": map[string]any{
 			"toolUse": map[string]any{
-				"toolUseId": "tooluse_mock_1",
+				"toolUseId": s.toolCallID("tooluse"),
 				"name":      name,
 			},
 		},

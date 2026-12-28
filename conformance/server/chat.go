@@ -64,7 +64,7 @@ func (s *MockServer) chatToolCall(w http.ResponseWriter, model string, stream, u
 	name, args := s.getToolCall()
 	tc := ToolCall{
 		Index:    0,
-		ID:       "call_mock_1",
+		ID:       s.toolCallID("call"),
 		Type:     "function",
 		Function: FunctionCall{Name: name, Arguments: args},
 	}

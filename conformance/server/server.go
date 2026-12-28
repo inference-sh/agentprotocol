@@ -84,6 +84,7 @@ type MockServer struct {
 	response       string
 	toolCallMode   bool
 	toolCallServed bool
+	toolCalls      int // tool calls served; numbers their ids (toolCallID)
 	// holdAfterTool is armed with the next tool call; afterTool takes it when
 	// the call is served, and the next text answer waits on it.
 	holdAfterTool  func() bool
@@ -579,6 +580,20 @@ func (s *MockServer) getToolCall() (string, string) {
 	return DefaultToolName, DefaultToolArgs
 }
 
+// toolCallN numbers the tool call being served: the count of calls this
+// server has served, so ids stay unique across turns (goose 1.64.0 ends its
+// session when a call id repeats). The first call keeps the _mock_1 ids.
+func (s *MockServer) toolCallN() int {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return max(s.toolCalls, 1)
+}
+
+// toolCallID returns <prefix>_mock_<n> for the tool call being served.
+func (s *MockServer) toolCallID(prefix string) string {
+	return fmt.Sprintf("%s_mock_%d", prefix, s.toolCallN())
+}
+
 func (s *MockServer) getToolCallParsed() (string, any) {
 	name, argsJSON := s.getToolCall()
 	var parsed any
@@ -598,6 +613,7 @@ func (s *MockServer) shouldToolCall(hasTools bool, requestPath string) bool {
 		}
 		s.toolCallMode = false
 		s.toolCallServed = true
+		s.toolCalls++
 		s.afterTool, s.holdAfterTool = s.holdAfterTool, nil
 		return true
 	}

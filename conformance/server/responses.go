@@ -2,6 +2,7 @@ package server
 
 import (
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"time"
 )
@@ -99,12 +100,14 @@ func (s *MockServer) responsesFunctionCall(w http.ResponseWriter, name, args str
 
 func (s *MockServer) responsesFunctionCallIn(w http.ResponseWriter, namespace, name, args string) {
 	empty := ""
+	n := s.toolCallN()
+	fcID, callID := fmt.Sprintf("fc_mock_%d", n), fmt.Sprintf("call_mock_%d", n)
 	fc := ResponseItem{
-		Type: "function_call", ID: "fc_mock_1", CallID: "call_mock_1",
+		Type: "function_call", ID: fcID, CallID: callID,
 		Name: name, Namespace: namespace, Arguments: &empty, Status: "in_progress",
 	}
 	fcDone := ResponseItem{
-		Type: "function_call", ID: "fc_mock_1", CallID: "call_mock_1",
+		Type: "function_call", ID: fcID, CallID: callID,
 		Name: name, Namespace: namespace, Arguments: &args, Status: "completed",
 	}
 
@@ -116,10 +119,10 @@ func (s *MockServer) responsesFunctionCallIn(w http.ResponseWriter, namespace, n
 			"response_id": "mock-resp-tc", "output_index": 0, "item": fc,
 		}),
 		typed("response.function_call_arguments.delta", map[string]any{
-			"response_id": "mock-resp-tc", "item_id": "fc_mock_1", "output_index": 0, "delta": args,
+			"response_id": "mock-resp-tc", "item_id": fcID, "output_index": 0, "delta": args,
 		}),
 		typed("response.function_call_arguments.done", map[string]any{
-			"response_id": "mock-resp-tc", "item_id": "fc_mock_1", "output_index": 0, "arguments": args,
+			"response_id": "mock-resp-tc", "item_id": fcID, "output_index": 0, "arguments": args,
 		}),
 		typed("response.output_item.done", map[string]any{
 			"response_id": "mock-resp-tc", "output_index": 0, "item": fcDone,

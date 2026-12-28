@@ -3,6 +3,7 @@ package server
 import (
 	"crypto/tls"
 	"encoding/json"
+	"fmt"
 	"io"
 	"net/http"
 	"net/url"
@@ -311,5 +312,38 @@ func TestHoldAnswerAfterTool(t *testing.T) {
 	post()
 	if time.Since(start) > 100*time.Millisecond {
 		t.Fatal("a later answer waited on a hold that was already used")
+	}
+}
+
+// Each tool call a server serves gets its own id, so an agent that checks
+// ids across turns (goose 1.64.0 ends its session on a repeat) keeps going.
+func TestToolCallIDsAreUniquePerCall(t *testing.T) {
+	cases := []struct{ path, body, idKey string }{
+		{"/v1/chat/completions", `{"model":"test","messages":[{"role":"user","content":"hi"}],"tools":[{"type":"function","function":{"name":"Read"}}]}`, `"id":"call_mock_%d"`},
+		{"/v1/messages", `{"model":"test","max_tokens":10,"messages":[{"role":"user","content":"hi"}],"tools":[{"name":"Read","input_schema":{"type":"object"}}]}`, `"id":"toolu_mock_%d"`},
+		{"/v1/responses", `{"model":"test","input":"hi","tools":[{"type":"function","name":"Read"}]}`, `"call_id":"call_mock_%d"`},
+	}
+	for _, c := range cases {
+		t.Run(c.path, func(t *testing.T) {
+			s := New()
+			s.SetResponse("done")
+			url, err := s.Start()
+			if err != nil {
+				t.Fatal(err)
+			}
+			t.Cleanup(s.Close)
+			for n := 1; n <= 3; n++ {
+				s.PrepareToolCall("Read", `{}`, "")
+				resp, err := http.Post(url+c.path, "application/json", strings.NewReader(c.body))
+				if err != nil {
+					t.Fatal(err)
+				}
+				data, _ := io.ReadAll(resp.Body)
+				resp.Body.Close()
+				if want := fmt.Sprintf(c.idKey, n); !strings.Contains(string(data), want) {
+					t.Fatalf("call %d: want %s in %s", n, want, data)
+				}
+			}
+		})
 	}
 }

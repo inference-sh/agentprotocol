@@ -43,7 +43,8 @@ func (s *MockServer) anthropicToolCall(w http.ResponseWriter, model string, stre
 	var input any
 	json.Unmarshal([]byte(args), &input)
 
-	block := ContentBlock{Type: "tool_use", ID: "toolu_mock_1", Name: name, Input: input}
+	id := s.toolCallID("toolu")
+	block := ContentBlock{Type: "tool_use", ID: id, Name: name, Input: input}
 
 	if stream {
 		streamSSEEvents(w, []sseEvent{
@@ -53,7 +54,7 @@ func (s *MockServer) anthropicToolCall(w http.ResponseWriter, model string, stre
 			}},
 			{"content_block_start", map[string]any{
 				"type": "content_block_start", "index": 0,
-				"content_block": ContentBlock{Type: "tool_use", ID: "toolu_mock_1", Name: name},
+				"content_block": ContentBlock{Type: "tool_use", ID: id, Name: name},
 			}},
 			{"content_block_delta", map[string]any{
 				"type": "content_block_delta", "index": 0,

@@ -140,6 +140,7 @@ zsh
 --thinking
 --tools
 --trusted-extension
+--untrusted-project
 --view
 --wait-async
 --warn-cost

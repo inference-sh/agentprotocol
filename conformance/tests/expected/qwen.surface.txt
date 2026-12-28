@@ -4,6 +4,7 @@ agents
 attach
 auth
 autofix-pr
+backup
 batch
 board
 channel

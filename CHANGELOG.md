@@ -45,6 +45,8 @@ Releases before v0.29.0 have no entries here; see the
   its own test repo; the driver leaves that choice to the user.
 - qwen 0.30.1: a new built-in tool, `prune_tool_result`, is now in the direct
   row's `tools.disabled`, so direct sessions still offer only the caller's tools.
+- qwen 0.33.1: a new built-in tool, `get_context_remaining`, is now in the direct
+  row's `tools.disabled` as well.
 
 ## v0.29.5 (2026-12-01)
 

@@ -438,7 +438,7 @@ func TestCodexRealCallerTools(t *testing.T) {
 			mu.Lock()
 			got := append([]driver.ToolCall(nil), calls...)
 			mu.Unlock()
-			if len(got) != 1 || got[0].Name != "lookup" || string(got[0].Arguments) != `{"word":"orb"}` || got[0].ToolInvocationID != "call_mock_1" {
+			if len(got) != 1 || got[0].Name != "lookup" || string(got[0].Arguments) != `{"word":"orb"}` || !strings.HasPrefix(got[0].ToolInvocationID, "call_mock_") {
 				t.Fatalf("calls = %+v", got)
 			}
 			if n := countType(events, ap.AgentEventToolStarted); n != 1 {

@@ -20,6 +20,8 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+## v0.29.6 (2026-12-29)
+
 ### Library
 
 - `harness.Direct.ToolNameVersions` and `ToolNameAt(version)`: a direct row's

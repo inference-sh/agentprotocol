@@ -186,4 +186,11 @@ type ContextCompactedPayload struct {
 type ErrorPayload struct {
 	Message string `json:"message"`
 	Code    string `json:"code,omitempty"`
+	// EnvVar names the environment variable the agent signed in with, for
+	// a login_required error when one was set; never its value.
+	EnvVar string `json:"env_var,omitempty"`
 }
+
+// ErrorCodeLoginRequired is ErrorPayload.Code for a turn that failed
+// because the agent has no login, or its login or token was rejected.
+const ErrorCodeLoginRequired = "login_required"

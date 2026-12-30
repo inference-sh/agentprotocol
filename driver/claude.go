@@ -377,6 +377,10 @@ type claudeSession struct {
 	tools   map[string]string // tool_use id -> tool name, for results
 	denied  map[string]bool   // tool_use ids a person refused
 
+	// authFailed: an assistant message this turn carried
+	// claudeAuthFailed, so the failed result is a login_required error.
+	authFailed bool
+
 	// toolPrefix is how the model names a SessionConfig.Tools tool
 	// (mcp__<server>__); empty when the session has none. Events carry the
 	// name without it, as the caller supplied it.
@@ -731,9 +735,19 @@ func (s *claudeSession) onStream(ev claudecode.StreamEvent) {
 	}
 }
 
+// claudeAuthFailed is the assistant message error claude sets when its
+// login, OAuth token or API key is missing or rejected (measured on 2.1.358:
+// with no login, a bad CLAUDE_CODE_OAUTH_TOKEN and a bad ANTHROPIC_API_KEY).
+const claudeAuthFailed = "authentication_failed"
+
 func (s *claudeSession) onAssistant(a claudecode.AssistantMessage) {
 	if a.Error != "" {
 		s.backend.diagnose(fmt.Sprintf("claude reported an assistant error: %s", a.Error))
+	}
+	if a.Error == claudeAuthFailed {
+		s.mu.Lock()
+		s.authFailed = true
+		s.mu.Unlock()
 	}
 	if a.ParentToolUseID != nil {
 		s.onSubagentAssistant(*a.ParentToolUseID, a)
@@ -822,6 +836,8 @@ func (s *claudeSession) onResult(r claudecode.ResultMessage) {
 	interrupted := r.Interrupted() || s.interrupting
 	s.turnActive = false
 	s.interrupting = false
+	authFailed := s.authFailed
+	s.authFailed = false
 
 	// A request still parked when the turn ends was withdrawn with it.
 	// onPermission notices that too, but on its own goroutine, which can lose
@@ -851,10 +867,11 @@ func (s *claudeSession) onResult(r claudecode.ResultMessage) {
 	}
 
 	if !interrupted && (r.IsError || r.Subtype != claudecode.ResultSuccess) {
-		s.emit(ap.NewEvent(ap.AgentEventError, s.runID, s.chatID, ap.ErrorPayload{
-			Message: resultError(r),
-			Code:    r.Subtype,
-		}))
+		p := ap.ErrorPayload{Message: resultError(r), Code: r.Subtype}
+		if authFailed {
+			p.Code, p.EnvVar = ap.ErrorCodeLoginRequired, harness.CredentialEnvInUse("claude", s.backend.Env)
+		}
+		s.emit(ap.NewEvent(ap.AgentEventError, s.runID, s.chatID, p))
 		return
 	}
 

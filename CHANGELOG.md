@@ -37,6 +37,33 @@ Releases before v0.29.0 have no entries here; see the
   keeps a wrapper.
 - Detection's known-path probe also looks in each agent's `InstallBinDirs`,
   so an agent installed under `$HOME` is found from a service's bare PATH.
+- `harness.StartLogin` runs an agent's own sign-in on a machine with no
+  browser and relays it: `Prompt` returns the link (checked against the
+  flow's `AllowedHosts`, https only) and a device code to show or whether a
+  code must be pasted back, `Submit` passes a pasted code on stdin (once,
+  trimmed, no control characters), `Wait` reports `succeeded` only once the
+  agent's status check confirms a saved login with its credential variables
+  removed, and `Cancel` ends the whole process group. A sign-in outlives the
+  context that started it and ends at the link's expiry or after
+  `LoginDefaultLimit`. Results are fixed reason codes (`code_rejected`,
+  `link_not_allowed`, `not_signed_in_after`, ...); no agent output reaches
+  them. Flows are recorded on `AuthMethod.Flow` for Claude Code (`claude auth
+  login`, paste a code) and Codex (`codex login --device-auth`, a device
+  code); both are unproven (`ProvenOn` empty) until a real sign-in completes.
+  `LoginOffers`, `LoginHosts` and `CheckLoginURL` let a server make the same
+  checks.
+- A turn that fails for want of a login is an error event with code
+  `login_required` (`model.ErrorCodeLoginRequired`) and `env_var` naming the
+  variable the agent signed in with, if any; `driver.LoginRequired` turns it
+  into a `*harness.LoginRequiredError` (errors.Is
+  `harness.ErrLoginRequired`). Claude Code: an assistant message with
+  `error: authentication_failed`; Codex: a 401 or `codexErrorInfo:
+  unauthorized`. `harness.CredentialEnvInUse` names the variable. Claude's
+  `KeyEnv` now lists `CLAUDE_CODE_OAUTH_TOKEN`, `ANTHROPIC_API_KEY` and
+  `ANTHROPIC_AUTH_TOKEN` (measured: each is used over a saved login).
+- The Codex driver no longer marks a turn active again when its
+  `turn/completed` arrived before the `turn/start` reply was handled, which
+  sent the next prompt as a steer into the finished turn.
 
 ### Test suite
 

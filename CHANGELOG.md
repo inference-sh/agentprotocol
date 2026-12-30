@@ -43,6 +43,10 @@ Releases before v0.29.0 have no entries here; see the
 - Nightly `userinstall` jobs install Claude Code and Codex with
   `InstallAgent` as an ordinary user on plain Ubuntu 22.04 and 24.04 images;
   triage reports a failure as `userinstall-fail`.
+- cursor 2026.12.29-c9d2c23 packs its ExecServerMessage schema (field
+  numbers left out when sequential, oneof markers as a character on the
+  name), so the probe that reads the exec types out of the bundle found 7 of
+  34. It reads both layouts again.
 
 ## v0.29.6 (2026-12-29)
 

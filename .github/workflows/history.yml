@@ -2,7 +2,9 @@ name: History
 
 # After each Nightly on dev, its job logs are added to the agents' history
 # (harness/history, which harness embeds, and the tallies behind it in
-# conformance/tests/history; conformance/tools/README.md). The update goes to
+# conformance/tests/history; conformance/tools/README.md), and its
+# userinstall results to the agents report (conformance/docs/agents.md and
+# agents.json). The update goes to
 # the branch history/auto, one commit on top of dev, rebuilt each night
 # from the branch's own files so nights not yet merged are kept. dev takes
 # changes only through a pull request. A check that changed outcome between
@@ -63,6 +65,7 @@ jobs:
           # once merged, dev has them.
           if git rev-parse -q --verify origin/history/auto >/dev/null; then
             git checkout origin/history/auto -- ../harness/history tests/history
+            git checkout origin/history/auto -- docs/agents.json docs/agents.md 2>/dev/null || true
           fi
       - name: Add nightly ${{ env.RUN }}
         id: merge
@@ -79,10 +82,18 @@ jobs:
           echo "status=$status" >> "$GITHUB_OUTPUT"
           { echo "## Nightly $RUN"; echo; cat "$RUNNER_TEMP/history.md"; } >> "$GITHUB_STEP_SUMMARY"
           [ "$status" = 0 ] || [ "$status" = 3 ] || exit "$status"
+      - name: Agents report
+        # conformance/docs/agents.{json,md}: the registry plus this nightly's
+        # userinstall and userlogin results, carrying forward the last real
+        # check per sign-in method (cmd/agentreport).
+        run: |
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -p 'userinstall-*' -D "$RUNNER_TEMP/agentres" || echo "no userinstall results in run $RUN"
+          go run ./cmd/agentreport -results "$RUNNER_TEMP/agentres" -prev docs/agents.json -run "$RUN" \
+            -json docs/agents.json -md docs/agents.md -summary "$GITHUB_STEP_SUMMARY"
       - name: Push history/auto
         if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/dev'
         run: |
-          git add ../harness/history tests/history
+          git add ../harness/history tests/history docs/agents.json docs/agents.md
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git config user.name 'github-actions[bot]'
           git config user.email '41898283+github-actions[bot]@users.noreply.github.com'

@@ -2,6 +2,7 @@ package harness
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"io"
@@ -30,12 +31,16 @@ const (
 	InstallMissingPrereq       InstallReason = "missing_prerequisite"
 	InstallNoTestedVersion     InstallReason = "no_tested_version"
 	InstallInvalidVersion      InstallReason = "invalid_version"
-	InstallNoChecksum          InstallReason = "no_checksum"
-	InstallChecksumMismatch    InstallReason = "checksum_mismatch"
-	InstallFailed              InstallReason = "install_failed"
-	InstallNotFoundAfter       InstallReason = "not_found_after_install"
-	InstallVersionMismatch     InstallReason = "version_mismatch"
-	InstallCancelled           InstallReason = "cancelled"
+	// InstallNotPinnable: the agent's installer cannot select this version
+	// (cursor installs by build id, and a tested version recorded as its
+	// date alone names none).
+	InstallNotPinnable      InstallReason = "not_pinnable"
+	InstallNoChecksum       InstallReason = "no_checksum"
+	InstallChecksumMismatch InstallReason = "checksum_mismatch"
+	InstallFailed           InstallReason = "install_failed"
+	InstallNotFoundAfter    InstallReason = "not_found_after_install"
+	InstallVersionMismatch  InstallReason = "version_mismatch"
+	InstallCancelled        InstallReason = "cancelled"
 )
 
 // AgentInstallOptions are InstallAgent's inputs.
@@ -51,6 +56,12 @@ type AgentInstallOptions struct {
 	// Log receives the installer's output; nil drops it. It can name
 	// download URLs and paths, never a credential.
 	Log io.Writer
+	// SHA256 is the sha256 to check a checksummed download (codex) against
+	// when the table pins none for Version on this platform, as 64 hex
+	// digits. A pinned sum always wins; without either the install is
+	// refused with no_checksum. For a caller that has the vendor's own
+	// digest for a version newer than the table (the nightly).
+	SHA256 string
 }
 
 // AgentInstallResult is what Install did, shaped for display.
@@ -83,6 +94,9 @@ func (e *AgentInstallError) Error() string {
 // deadline.
 var InstallTimeout = 10 * time.Minute
 
+// InstallVersionTimeout bounds the --version run that checks an install.
+var InstallVersionTimeout = 20 * time.Second
+
 // strictVersionRe is a release version as Install accepts it: dotted
 // numbers and an optional prerelease of letters, digits and dots, or a
 // cursor build id. Versions reach installer scripts, so nothing else is
@@ -99,13 +113,18 @@ type installPlan struct {
 	// checksumExit is the exit code the plan's script uses for a download
 	// that did not match its checksum; 0 when it checks none.
 	checksumExit int
+	// npmPkg is pkg@version for an npm install, whose engines field
+	// (node, bun) is checked before installing.
+	npmPkg string
 }
 
 // userInstaller plans an install for agents whose registry InstallCmd does
 // not suit a per-user install (npm -g into a root prefix) or that ship a
 // standalone build needing no runtime.
 type userInstaller struct {
-	plan func(h Harness, version, goos, goarch string) (installPlan, InstallReason)
+	// plan's sum is a caller's checksum for a version the table pins none
+	// for (AgentInstallOptions.SHA256), "" when there is none.
+	plan func(h Harness, version, goos, goarch, sum string) (installPlan, InstallReason)
 	// sums pins sha256 per version and target for checksummed downloads.
 	sums map[string]map[string]string
 }
@@ -115,7 +134,7 @@ var userInstallers = map[string]userInstaller{
 	// ~/.local/bin/claude linking into ~/.local/share/claude/versions. It
 	// takes the version as its first argument and checks the download's
 	// sha256 against Anthropic's manifest itself.
-	"claude": {plan: func(h Harness, v, goos, goarch string) (installPlan, InstallReason) {
+	"claude": {plan: func(h Harness, v, goos, goarch, _ string) (installPlan, InstallReason) {
 		if (goos != "linux" && goos != "darwin") || (goarch != "amd64" && goarch != "arm64") {
 			return installPlan{}, InstallUnsupportedPlatform
 		}
@@ -130,12 +149,15 @@ var userInstallers = map[string]userInstaller{
 	// checked against sums, unpacked beside the target and renamed into
 	// place, so a concurrent run never sees half a binary.
 	"codex": {
-		plan: func(h Harness, v, goos, goarch string) (installPlan, InstallReason) {
+		plan: func(h Harness, v, goos, goarch, given string) (installPlan, InstallReason) {
 			t := codexTarget(goos, goarch)
 			if t == "" {
 				return installPlan{}, InstallUnsupportedPlatform
 			}
 			sum := codexSHA256[v][t]
+			if sum == "" && sha256Re.MatchString(given) {
+				sum = strings.ToLower(given)
+			}
 			if sum == "" {
 				return installPlan{}, InstallNoChecksum
 			}
@@ -210,18 +232,26 @@ func defaultInstallVersion(h Harness) string {
 // planInstall plans installing version of h on goos/goarch for the user
 // whose home is home.
 func planInstall(h Harness, version, home, goos, goarch string) (installPlan, InstallReason) {
+	return planInstallSum(h, version, home, goos, goarch, "")
+}
+
+var sha256Re = regexp.MustCompile(`^[0-9a-fA-F]{64}$`)
+
+// planInstallSum is planInstall with a caller's checksum for a version the
+// table pins none for.
+func planInstallSum(h Harness, version, home, goos, goarch, sum string) (installPlan, InstallReason) {
 	if !strictVersionRe.MatchString(version) {
 		return installPlan{}, InstallInvalidVersion
 	}
 	if ui, ok := userInstallers[h.Name]; ok {
-		return ui.plan(h, version, goos, goarch)
+		return ui.plan(h, version, goos, goarch, sum)
 	}
 	if len(h.InstallCmd) == 0 || (goos != "linux" && goos != "darwin") {
 		return installPlan{}, InstallUnsupportedPlatform
 	}
 	pinned, err := PinnedInstallCmd(h, version)
 	if err != nil {
-		return installPlan{}, InstallUnsupportedPlatform
+		return installPlan{}, InstallNotPinnable
 	}
 	binDir := ".local/bin"
 	if len(h.InstallBinDirs) > 0 {
@@ -237,7 +267,7 @@ func planInstall(h Harness, version, home, goos, goarch string) (installPlan, In
 				argv = append(argv, a)
 			}
 		}
-		return installPlan{argv: argv, needs: []string{"node", "npm"}, binDir: ".local/bin"}, ""
+		return installPlan{argv: argv, needs: []string{"node", "npm"}, binDir: ".local/bin", npmPkg: argv[len(argv)-1]}, ""
 	case "pip", "pip3":
 		argv := []string{"python3", "-m", "pip", "install", "--user"}
 		argv = append(argv, pinned[2:]...)
@@ -339,7 +369,10 @@ func AgentInstallable(ctx context.Context, name string, env ...string) AgentInst
 		r.Reason = reason
 		return r
 	}
-	if r.Missing = missingPrereqs(ctx, plan.needs, env); len(r.Missing) > 0 {
+	if r.Missing = missingPrereqs(ctx, plan.needs, env); len(r.Missing) == 0 && plan.npmPkg != "" {
+		r.Missing = enginesMissing(ctx, plan.npmPkg, env)
+	}
+	if len(r.Missing) > 0 {
 		r.Reason = InstallMissingPrereq
 	}
 	return r
@@ -370,7 +403,7 @@ func install(ctx context.Context, name string, o AgentInstallOptions, goos, goar
 		}
 	}
 	env, home := installEnv(o.Env)
-	plan, reason := planInstall(h, r.Version, home, goos, goarch)
+	plan, reason := planInstallSum(h, r.Version, home, goos, goarch, o.SHA256)
 	if reason != "" {
 		r.Reason = reason
 		return r, nil
@@ -380,7 +413,10 @@ func install(ctx context.Context, name string, o AgentInstallOptions, goos, goar
 		ctx, cancel = context.WithTimeout(ctx, InstallTimeout)
 		defer cancel()
 	}
-	if r.Missing = missingPrereqs(ctx, plan.needs, env); len(r.Missing) > 0 {
+	if r.Missing = missingPrereqs(ctx, plan.needs, env); len(r.Missing) == 0 && plan.npmPkg != "" {
+		r.Missing = enginesMissing(ctx, plan.npmPkg, env)
+	}
+	if len(r.Missing) > 0 {
 		r.Reason = InstallMissingPrereq
 		return r, nil
 	}
@@ -430,7 +466,9 @@ func install(ctx context.Context, name string, o AgentInstallOptions, goos, goar
 		}
 		r.BinDir = filepath.Dir(r.Binary)
 	}
-	printed := getVersion(r.Binary)
+	// A first start right after an install can be slow (gemini takes ~2s
+	// on node 24, more on a busy machine); this runs once, so it can wait.
+	printed := getVersionWithin(r.Binary, InstallVersionTimeout)
 	if !installedIs(printed, r.Version) {
 		r.Reason = InstallVersionMismatch
 		r.Version = ParseVersion(printed)
@@ -471,4 +509,91 @@ var codexSHA256 = map[string]map[string]string{
 		"x86_64-apple-darwin":        "6a2be05a75ecb88f92baf3e6988ce6efbe1d68341b68dac3ae505c4b8bbce475",
 		"aarch64-apple-darwin":       "7f4c49c80bae1d0b4e347acfcdf11faa3475d87ae5e65a5eb1261d3c358145ee",
 	},
+}
+
+// enginesMissing reads the engines field npm publishes for pkg (pkg@version)
+// and returns the runtimes it names that this machine lacks or has too old,
+// as "node>=24.15.0" or "bun>=1.4.4". Engines it does not know, ranges other
+// than >=, and a lookup that fails are not held against the install.
+func enginesMissing(ctx context.Context, pkg string, env []string) []string {
+	ctx, cancel := context.WithTimeout(ctx, 30*time.Second)
+	defer cancel()
+	cmd := exec.CommandContext(ctx, "npm", "view", pkg, "engines", "--json")
+	cmd.Env = env
+	cmd.WaitDelay = time.Second
+	out, err := cmd.Output()
+	if err != nil {
+		return nil
+	}
+	var engines map[string]string
+	if json.Unmarshal(out, &engines) != nil {
+		return nil
+	}
+	var missing []string
+	for _, runtime := range []string{"node", "bun"} {
+		want, ok := engines[runtime]
+		if !ok {
+			continue
+		}
+		min, ok := strings.CutPrefix(strings.TrimSpace(want), ">=")
+		if !ok || strings.ContainsAny(min, " |<") {
+			continue
+		}
+		min = strings.TrimSpace(min)
+		have := ""
+		if bin := lookPathIn(runtime, env); bin != "" {
+			vctx, vcancel := context.WithTimeout(ctx, 5*time.Second)
+			c := exec.CommandContext(vctx, bin, "--version")
+			c.Env = env
+			c.WaitDelay = time.Second
+			if b, err := c.Output(); err == nil {
+				have = strings.TrimSpace(string(b))
+			}
+			vcancel()
+		}
+		if !engineSatisfied(have, min) {
+			missing = append(missing, runtime+">="+min)
+		}
+	}
+	return missing
+}
+
+// engineSatisfied reports have >= min for an engines bound, which may name
+// a major version alone (">=20").
+func engineSatisfied(have, min string) bool {
+	if !strings.Contains(min, ".") {
+		min += ".0"
+	}
+	return versionAtLeast(have, min)
+}
+
+// AgentInstallNeeds lists the commands InstallAgent needs on PATH before it
+// can install the agent's default version on linux/amd64 ("a|b" is
+// either), for display. The node or bun version an npm package's engines
+// field asks for is checked at install time and not listed here.
+func AgentInstallNeeds(name string) []string {
+	h, ok := All[name]
+	if !ok {
+		return nil
+	}
+	v := defaultInstallVersion(h)
+	if h.Name == "cursor" || v == "" {
+		v = "2026.01.01-0000000" // cursor installs by build id; any one plans the same
+		if h.Name != "cursor" {
+			v = "1.0.0"
+		}
+	}
+	plan, reason := planInstall(h, v, "/home/user", "linux", "amd64")
+	if reason != "" {
+		return nil
+	}
+	var needs []string
+	for _, n := range plan.needs {
+		if n != "python3 -m pip" {
+			needs = append(needs, n)
+		} else {
+			needs = append(needs, "pip")
+		}
+	}
+	return needs
 }

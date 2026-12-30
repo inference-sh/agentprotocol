@@ -10,6 +10,8 @@ import (
 
 func ownProcessGroup(cmd *exec.Cmd) {}
 
+func newProcessGroup(cmd *exec.Cmd) {}
+
 func killGroup(cmd *exec.Cmd) error {
 	if cmd.Process == nil {
 		return nil

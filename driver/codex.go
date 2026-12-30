@@ -1,6 +1,7 @@
 package driver
 
 import (
+	"bytes"
 	"context"
 	"encoding/base64"
 	"encoding/json"
@@ -9,6 +10,7 @@ import (
 	"io"
 	"net/url"
 	"os/exec"
+	"regexp"
 	"strings"
 	"sync"
 	"time"
@@ -476,8 +478,11 @@ type codexSession struct {
 	toolCount  int
 	hasOutput  bool
 	turnError  string
-	pending    map[string]*codexApproval
-	byRPC      map[string]string
+	turnAuth   bool // this turn failed for want of a login
+	// lastCompleted is the id of the last turn codex reported completed.
+	lastCompleted string
+	pending       map[string]*codexApproval
+	byRPC         map[string]string
 	// openTools are tool items started and not yet completed, by item id.
 	// Codex does not complete an item whose turn was interrupted, so these
 	// are closed as cancelled when the turn ends.
@@ -583,7 +588,9 @@ func (s *codexSession) send(ctx context.Context, in Input) error {
 		return fmt.Errorf("start codex turn: %w", err)
 	}
 	s.mu.Lock()
-	if s.activeTurn == "" {
+	// turn/completed can be read before this reply is handled (a turn that
+	// fails at once, such as a 401): do not bring a finished turn back.
+	if s.activeTurn == "" && res.Turn.ID != s.lastCompleted {
 		s.activeTurn = res.Turn.ID
 	}
 	s.mu.Unlock()
@@ -1045,7 +1052,7 @@ func (s *codexSession) onNotification(method string, params json.RawMessage) {
 		s.mu.Lock()
 		s.activeTurn = n.Turn.ID
 		s.turnIndex++
-		s.toolCount, s.hasOutput, s.turnError = 0, false, ""
+		s.toolCount, s.hasOutput, s.turnError, s.turnAuth = 0, false, "", false
 		index := s.turnIndex
 		s.mu.Unlock()
 		s.emit(ap.NewEvent(ap.AgentEventTurnStarted, s.runID, s.chatID, ap.TurnStartedPayload{TurnIndex: index, Model: s.model}))
@@ -1059,7 +1066,8 @@ func (s *codexSession) onNotification(method string, params json.RawMessage) {
 		if s.activeTurn == n.Turn.ID || s.activeTurn == "" {
 			s.activeTurn = ""
 		}
-		index, tools, output, lastErr := s.turnIndex, s.toolCount, s.hasOutput, s.turnError
+		s.lastCompleted = n.Turn.ID
+		index, tools, output, lastErr, authErr := s.turnIndex, s.toolCount, s.hasOutput, s.turnError, s.turnAuth
 		open := s.openTools
 		s.openTools = map[string]string{}
 		s.mu.Unlock()
@@ -1090,7 +1098,11 @@ func (s *codexSession) onNotification(method string, params json.RawMessage) {
 			if msg == "" {
 				msg = "codex turn failed"
 			}
-			s.emit(ap.NewEvent(ap.AgentEventError, s.runID, s.chatID, ap.ErrorPayload{Message: msg, Code: "turn_failed"}))
+			p := ap.ErrorPayload{Message: msg, Code: "turn_failed"}
+			if authErr || (n.Turn.Error != nil && codexUnauthorized(*n.Turn.Error)) {
+				p.Code, p.EnvVar = ap.ErrorCodeLoginRequired, harness.CredentialEnvInUse("codex", s.backend.Env)
+			}
+			s.emit(ap.NewEvent(ap.AgentEventError, s.runID, s.chatID, p))
 			return
 		}
 		s.emit(ap.NewEvent(ap.AgentEventTurnCompleted, s.runID, s.chatID, ap.TurnCompletedPayload{
@@ -1208,6 +1220,7 @@ func (s *codexSession) onNotification(method string, params json.RawMessage) {
 		}
 		s.mu.Lock()
 		s.turnError = n.Error.Message
+		s.turnAuth = s.turnAuth || codexUnauthorized(n.Error)
 		s.mu.Unlock()
 		s.backend.diagnose("codex reported: " + n.Error.Message)
 
@@ -1574,4 +1587,16 @@ func codexArguments(raw json.RawMessage) ap.StringEncodedMap {
 		return ap.StringEncodedMap{"value": v}
 	}
 	return nil
+}
+
+// codexUnauthorizedRe is the error codex reports when it has no login or a
+// rejected one (measured on 0.169.0 with no login: "unexpected status 401
+// Unauthorized: Missing bearer or basic authentication in header").
+var codexUnauthorizedRe = regexp.MustCompile(`\b401 Unauthorized\b`)
+
+// codexUnauthorized reports whether a turn error is a missing or rejected
+// login.
+func codexUnauthorized(e codexapp.TurnError) bool {
+	return bytes.Equal(bytes.TrimSpace([]byte(e.CodexErrorInfo)), []byte(codexapp.CodexErrorInfoUnauthorized)) ||
+		codexUnauthorizedRe.MatchString(e.Message)
 }

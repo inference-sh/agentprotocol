@@ -12,11 +12,18 @@ import (
 	"time"
 )
 
-// ownProcessGroup starts cmd in a process group of its own, so killGroup
-// ends everything it spawned (an installer's curl, a login's helpers).
+// ownProcessGroup starts cmd, made with exec.CommandContext, in a process
+// group of its own and kills the whole group when the context ends, so an
+// installer's curl dies with it.
 func ownProcessGroup(cmd *exec.Cmd) {
-	cmd.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
+	newProcessGroup(cmd)
 	cmd.Cancel = func() error { return killGroup(cmd) }
+}
+
+// newProcessGroup starts cmd in a process group of its own, so killGroup
+// ends everything it spawned.
+func newProcessGroup(cmd *exec.Cmd) {
+	cmd.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
 }
 
 // killGroup SIGKILLs cmd's process group.

@@ -1,5 +1,7 @@
 package harness
 
+import "time"
+
 // authTable is Auth per agent, measured in Docker 2026-09 on the versions in
 // MeasuredOn (harness-test's image, agents installed by their InstallCmd).
 // Logins were started far enough to see what they offer and then killed;
@@ -10,12 +12,24 @@ var authTable = map[string]Auth{
 		Methods: []AuthMethod{
 			{Kind: AuthSubscriptionOAuth, Subscription: "Claude Pro/Max", Headless: HeadlessPasteToken,
 				Command: []string{"claude", "auth", "login"},
-				Note:    "prints a claude.com/cai/oauth/authorize URL (redirect on platform.claude.com, no localhost callback) and waits at \"Paste code here if prompted >\"; --console bills the API instead, --sso forces SSO"},
+				Note:    "prints a claude.com/cai/oauth/authorize URL (redirect on platform.claude.com, no localhost callback) and waits at \"Paste code here if prompted >\"; --console bills the API instead, --sso forces SSO",
+				Flow: &LoginFlow{
+					// Measured with pipes and no tty: "If the browser didn't
+					// open, visit: <url>" (2.1.323: a claude.com link on the same
+					// line; 2.1.358: a claude.ai link on the next line), then the
+					// paste prompt on the same stream; a wrong code prints "Login
+					// failed: That code wasn't accepted..." and exits 1.
+					URLPattern:   `visit:\s*(\S+)`,
+					AllowedHosts: []string{"claude.com", "claude.ai"},
+					PasteCode:    true,
+					Failures:     []LoginFailure{{Pattern: `code wasn't accepted|Invalid code|invalid_grant`, Reason: LoginCodeRejected}},
+				}},
 			{Kind: AuthSubscriptionToken, Subscription: "Claude Pro/Max", Headless: HeadlessEnvToken,
-				Command: []string{"claude", "setup-token"}, EnvVars: []string{"CLAUDE_CODE_OAUTH_TOKEN"},
+				Command: []string{"claude", "setup-token"}, EnvVars: []string{"CLAUDE_CODE_OAUTH_TOKEN"}, KeyEnv: []string{"CLAUDE_CODE_OAUTH_TOKEN"},
 				Note: "setup-token runs the same URL-and-paste flow and prints a 1-year token to export as CLAUDE_CODE_OAUTH_TOKEN; the token then works on any machine with no login there"},
 			{Kind: AuthAPIKey, Headless: HeadlessEnvToken, EnvVars: []string{"ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"},
-				Note: "also apiKeyHelper in settings"},
+				KeyEnv: []string{"ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"},
+				Note:   "also apiKeyHelper in settings; 2.1.358 with a bad ANTHROPIC_API_KEY fails the turn with \"Invalid API key\" even with a saved login"},
 			{Kind: AuthCloudSSO, Headless: HeadlessEnvToken, EnvVars: []string{"CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX", "CLAUDE_CODE_USE_FOUNDRY"}},
 		},
 		Status: &StatusCheck{
@@ -40,7 +54,17 @@ var authTable = map[string]Auth{
 		Methods: []AuthMethod{
 			{Kind: AuthSubscriptionOAuth, Subscription: "ChatGPT Plus/Pro/Business", Headless: HeadlessDeviceCode,
 				Command: []string{"codex", "login", "--device-auth"},
-				Note:    "prints https://auth.openai.com/codex/device and a one-time code valid 15 minutes"},
+				Note:    "prints https://auth.openai.com/codex/device and a one-time code valid 15 minutes",
+				Flow: &LoginFlow{
+					// Measured on 0.169.0 with no tty: the link on its own line,
+					// then "Enter this one-time code (expires in 15 minutes)" and
+					// the code on the next line. Nothing is pasted back.
+					URLPattern:   `(https://auth\.openai\.com/codex/device\S*)`,
+					AllowedHosts: []string{"auth.openai.com"},
+					CodePattern:  `one-time code[^\n]*\n\s*([A-Z0-9]{4}-[A-Z0-9]{4,6})\b`,
+					Expires:      15 * time.Minute,
+					Failures:     []LoginFailure{{Pattern: `(?i)expired|timed out`, Reason: LoginExpiredReason}},
+				}},
 			{Kind: AuthSubscriptionOAuth, Subscription: "ChatGPT Plus/Pro/Business", Headless: HeadlessNone,
 				Command: []string{"codex", "login"},
 				Note:    "localhost:1455 callback; it prints a hint to use --device-auth on a remote machine"},
@@ -416,6 +440,14 @@ var authTable = map[string]Auth{
 
 func init() {
 	for name, a := range authTable {
+		// A flow runs its method's Command unless it says otherwise.
+		for i, m := range a.Methods {
+			if m.Flow != nil && len(m.Flow.Cmd) == 0 {
+				f := *m.Flow
+				f.Cmd = m.Command
+				a.Methods[i].Flow = &f
+			}
+		}
 		decorate("authTable", name, func(h *Harness) { h.Auth = a })
 	}
 }

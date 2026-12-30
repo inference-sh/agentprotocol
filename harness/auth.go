@@ -147,6 +147,11 @@ type AuthMethod struct {
 	// authMethods for this method, when it has one.
 	ACPMethodID string
 
+	// Flow is how StartLogin runs this method on a machine with no browser,
+	// nil when it cannot (an env token, a method that needs a callback on
+	// localhost). See LoginFlow.
+	Flow *LoginFlow
+
 	Note string
 }
 
@@ -324,10 +329,15 @@ func CheckLoginVersion(ctx context.Context, name, version string, env ...string)
 }
 
 func (s StatusCheck) run(ctx context.Context, args []string, env []string) (StatusResult, error) {
+	return s.runIn(ctx, args, append(os.Environ(), env...))
+}
+
+// runIn is run with env as the whole environment.
+func (s StatusCheck) runIn(ctx context.Context, args []string, env []string) (StatusResult, error) {
 	ctx, cancel := context.WithTimeout(ctx, StatusTimeout)
 	defer cancel()
 	cmd := exec.CommandContext(ctx, args[0], args[1:]...)
-	cmd.Env = append(os.Environ(), env...)
+	cmd.Env = env
 	cmd.WaitDelay = 500 * time.Millisecond
 	var buf bytes.Buffer
 	cmd.Stdout = &buf

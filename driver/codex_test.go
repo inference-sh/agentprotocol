@@ -12,6 +12,7 @@ import (
 	"time"
 
 	"github.com/inference-sh/agentprotocol/driver"
+	"github.com/inference-sh/agentprotocol/harness"
 	ap "github.com/inference-sh/agentprotocol/model"
 	"github.com/inference-sh/agentprotocol/protocol/codexapp"
 	"github.com/inference-sh/agentprotocol/report/usage"
@@ -944,8 +945,24 @@ func (f *fakeCodex) handle(m codexapp.Message) {
 		f.notify(codexapp.MethodTurnStarted, map[string]any{"threadId": f.thread, "turn": map[string]any{"id": turn, "items": []any{}, "status": "inProgress"}})
 		f.notify(codexapp.MethodItemStarted, map[string]any{"threadId": f.thread, "turnId": turn, "startedAtMs": 1,
 			"item": map[string]any{"type": "userMessage", "id": "u1", "content": []any{}}})
+		fail := func(info any, msg string) {
+			f.notify(codexapp.MethodError, map[string]any{"threadId": f.thread, "turnId": turn, "willRetry": false,
+				"error": map[string]any{"message": msg, "codexErrorInfo": info}})
+			f.notify(codexapp.MethodTurnCompleted, map[string]any{"threadId": f.thread,
+				"turn": map[string]any{"id": turn, "items": []any{}, "status": "failed", "error": map[string]any{"message": msg, "codexErrorInfo": info}}})
+		}
 		switch {
 		case text == "hang":
+			return
+		case text == "unauthorized":
+			// 0.169.0 with no login.
+			fail(nil, "unexpected status 401 Unauthorized: Missing bearer or basic authentication in header, url: https://api.openai.com/v1/responses")
+			return
+		case text == "unauthorized-info":
+			fail("unauthorized", "your session ended")
+			return
+		case text == "otherfail":
+			fail("internalServerError", "unexpected status 500 Internal Server Error")
 			return
 		case strings.HasPrefix(text, "run "):
 			cmd := strings.TrimPrefix(text, "run ")
@@ -1127,4 +1144,25 @@ func inputText(in []codexapp.UserInput) string {
 		}
 	}
 	return strings.Join(parts, " ")
+}
+
+func TestCodexLoginRequired(t *testing.T) {
+	sess := openCodex(t, "", driver.SessionConfig{})
+	for _, c := range []struct {
+		prompt string
+		login  bool
+	}{{"unauthorized", true}, {"unauthorized-info", true}, {"otherfail", false}} {
+		if err := sess.Prompt(context.Background(), driver.TextInput(c.prompt)); err != nil {
+			t.Fatal(err)
+		}
+		var ev ap.AgentEvent
+		for _, e := range until(t, sess.Events(), ap.AgentEventError) {
+			ev = e
+		}
+		err := driver.LoginRequired("codex", ev)
+		var lre *harness.LoginRequiredError
+		if c.login != (errors.As(err, &lre) && errors.Is(err, harness.ErrLoginRequired) && lre.EnvVar == "") {
+			t.Errorf("%s: %v", c.prompt, err)
+		}
+	}
 }

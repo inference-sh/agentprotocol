@@ -4,6 +4,7 @@ import (
 	"bufio"
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"os"
 	"regexp"
@@ -14,6 +15,7 @@ import (
 	"time"
 
 	"github.com/inference-sh/agentprotocol/driver"
+	"github.com/inference-sh/agentprotocol/harness"
 	ap "github.com/inference-sh/agentprotocol/model"
 	"github.com/inference-sh/agentprotocol/protocol/claudecode"
 )
@@ -1006,6 +1008,14 @@ func runFakeClaude(script string) {
 			switch script {
 			case "permission":
 				toolUse()
+			case "notloggedin":
+				// 2.1.358 with no login: an assistant message carrying the
+				// error, then a failed result.
+				send(map[string]any{"type": "assistant", "session_id": sessionID, "parent_tool_use_id": nil, "error": "authentication_failed",
+					"message": map[string]any{"id": "m", "role": "assistant", "content": []any{map[string]any{"type": "text", "text": "Not logged in · Please run /login"}}}})
+				result(map[string]any{"is_error": true, "result": "Not logged in · Please run /login", "terminal_reason": "api_error"})
+			case "failed":
+				result(map[string]any{"is_error": true, "result": "something else broke", "terminal_reason": "api_error"})
 			case "hosttools":
 				send(map[string]any{"type": "control_request", "request_id": "mcp-init", "request": map[string]any{
 					"subtype": "mcp_message", "server_name": "tools",
@@ -1068,6 +1078,41 @@ func runFakeClaude(script string) {
 				reply("you said " + text)
 				result(nil)
 			}
+		}
+	}
+}
+
+func TestClaudeLoginRequired(t *testing.T) {
+	for _, v := range []string{"ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN"} {
+		t.Setenv(v, "")
+	}
+	cases := []struct {
+		script, envVar string
+		env            []string
+		login          bool
+	}{
+		{script: "notloggedin", login: true},
+		{script: "notloggedin", env: []string{"CLAUDE_CODE_OAUTH_TOKEN=bad"}, envVar: "CLAUDE_CODE_OAUTH_TOKEN", login: true},
+		{script: "failed"},
+	}
+	for _, c := range cases {
+		b, _ := claudeRunning(t, c.script)
+		b.Env = append(b.Env, c.env...)
+		sess := openClaude(t, b, driver.SessionConfig{})
+		if err := sess.Prompt(context.Background(), driver.TextInput("hi")); err != nil {
+			t.Fatal(err)
+		}
+		evs := until(t, sess.Events(), ap.AgentEventError)
+		err := driver.LoginRequired("claude", evs[len(evs)-1])
+		if !c.login {
+			if err != nil {
+				t.Errorf("%s: %v", c.script, err)
+			}
+			continue
+		}
+		var lre *harness.LoginRequiredError
+		if !errors.Is(err, harness.ErrLoginRequired) || !errors.As(err, &lre) || lre.EnvVar != c.envVar {
+			t.Errorf("%s %v: got %v", c.script, c.env, err)
 		}
 	}
 }

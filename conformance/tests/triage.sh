@@ -21,6 +21,7 @@
 #   review  outcome-changed      a check answered differently
 #   review  run-incomplete       a probe run left no report (timeout, crash)
 #   review  modes-fail           a modes job failed (flake, broken install, real break)
+#   review  userinstall-fail     InstallAgent failed for an ordinary user on a plain Ubuntu image
 #   review  infra                a job failed without the artifact its class needs
 set -eu
 cd "$(dirname "$0")/.."
@@ -109,6 +110,8 @@ printf '%s\n' "$failed" | while IFS="$(printf '\t')" read -r name id; do
     # accept it along with the drift.
     [ -z "$apply" ] || [ "$review" = 1 ] || [ ! -s "$OUT/$agent.changes.tsv" ] || cp "$new" "tests/expected/$agent.json"
     ;;
+  userinstall)
+    item userinstall-fail "${agent%% on *}" "$name" "job $id; logs: gh api repos/$repo/actions/jobs/$id/logs" ;;
   modes)
     item modes-fail "$agent" "$name" "job $id; logs: gh api repos/$repo/actions/jobs/$id/logs" ;;
   *)

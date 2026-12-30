@@ -20,6 +20,30 @@ Releases before v0.29.0 have no entries here; see the
 
 ## Unreleased
 
+### Library
+
+- `harness.InstallAgent` installs an agent for the user running it, with no
+  root and no sudo: Claude Code from its native installer and Codex from its
+  GitHub release (neither needs node; the Codex tarball is checked against a
+  pinned sha256), npm agents with `--prefix ~/.local`, pip agents with
+  `--user`, and the vendors' own installers for cursor, grok, kiro and goose.
+  It installs the newest tested version unless asked for another, accepts
+  only a strict version string, serialises concurrent installs of one agent,
+  and returns the binary, the directory to put on PATH, the support verdict,
+  or a fixed reason code (`missing_prerequisite` with the missing commands,
+  `checksum_mismatch`, `version_mismatch`, ...). `harness.AgentInstallable`
+  checks platform and prerequisites without installing.
+- `harness.PinnedInstallCmd` moved here from `conformance/runner`, which
+  keeps a wrapper.
+- Detection's known-path probe also looks in each agent's `InstallBinDirs`,
+  so an agent installed under `$HOME` is found from a service's bare PATH.
+
+### Test suite
+
+- Nightly `userinstall` jobs install Claude Code and Codex with
+  `InstallAgent` as an ordinary user on plain Ubuntu 22.04 and 24.04 images;
+  triage reports a failure as `userinstall-fail`.
+
 ## v0.29.6 (2026-12-29)
 
 ### Library

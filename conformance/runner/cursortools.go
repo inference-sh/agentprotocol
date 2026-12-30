@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 
 	"github.com/inference-sh/agentprotocol/conformance/tests/expected"
@@ -50,10 +51,17 @@ func loadCursorToolSnapshot() (CursorToolSnapshot, error) {
 	return s, err
 }
 
-// execServerOneof is the ExecServerMessage schema string in the bundle:
-// "ExecServerMessage|1 id 13|2 shell_args #0 message|...". Oneof members are
-// the entries whose last word is the oneof's name.
+// execServerOneof is the ExecServerMessage schema string in the bundle.
+// Oneof members are the entries whose last word is the oneof's name,
+// "message", and that carry a oneof marker after the field name. Through
+// 2026.12 builds an entry was "<number> <name> #<index> message"; from
+// 2026.12.29 the number is left out when it follows the previous field's,
+// and the marker is a character on the name ("shell_args: message",
+// "write_args; message") or still " #<index>" ("fetch_args #13 message").
 var execServerOneof = regexp.MustCompile(`"ExecServerMessage\|([^"]*)"`)
+
+// fieldNameRe is a schema field name and the marker characters after it.
+var fieldNameRe = regexp.MustCompile(`^([a-z][a-z0-9_]*)(.*)$`)
 
 // cursorExecTypes reads the ExecServerMessage oneof out of the installed
 // CLI's bundle: every request the backend can make the client run.
@@ -82,8 +90,23 @@ func parseExecTypes(bundle []byte) ([]string, error) {
 	var out []string
 	for _, f := range strings.Split(string(m[1]), "|") {
 		w := strings.Fields(f)
-		if len(w) == 4 && w[3] == "message" {
-			out = append(out, w[1])
+		if len(w) < 2 || w[len(w)-1] != "message" {
+			continue
+		}
+		w = w[:len(w)-1]
+		if _, err := strconv.Atoi(w[0]); err == nil {
+			w = w[1:]
+		}
+		if len(w) == 0 {
+			continue
+		}
+		nm := fieldNameRe.FindStringSubmatch(w[0])
+		if nm == nil {
+			continue
+		}
+		marked := nm[2] != "" || (len(w) == 2 && strings.HasPrefix(w[1], "#"))
+		if marked && len(w) <= 2 {
+			out = append(out, nm[1])
 		}
 	}
 	sort.Strings(out)

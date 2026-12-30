@@ -232,11 +232,15 @@ func probePathLookup(_, binary, _ string, r *DetectResult) {
 // probeKnownPath checks well-known install directories that may not be in PATH.
 // Catches npm global installs, pip --user installs, cargo installs, and
 // harness-specific directories (e.g. ~/.grok/bin/).
-func probeKnownPath(_, binary, home string, r *DetectResult) {
+func probeKnownPath(name, binary, home string, r *DetectResult) {
 	if r.Binary != "" || home == "" {
 		return
 	}
-	for _, dir := range wellKnownBinDirs {
+	dirs := wellKnownBinDirs
+	if h, ok := All[name]; ok {
+		dirs = append(append([]string(nil), wellKnownBinDirs...), h.InstallBinDirs...)
+	}
+	for _, dir := range dirs {
 		candidate := filepath.Join(home, dir, binary)
 		if _, err := os.Stat(candidate); err == nil {
 			r.Binary = candidate

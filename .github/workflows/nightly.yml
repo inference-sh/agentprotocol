@@ -10,6 +10,8 @@ name: Nightly
 #            tests/expected/<agent>.json; any difference fails
 #   surface  the CLI's top-level commands and long flags from --help,
 #            compared with tests/expected/<agent>.surface.txt; any change fails
+#   userinstall  harness.InstallAgent as an ordinary user with no sudo on plain
+#            Ubuntu 22.04 and 24.04 (claude and codex)
 #
 # README.md (CI) says how to regenerate the expected files after a deliberate
 # change.
@@ -222,3 +224,35 @@ jobs:
           name: surface-${{ matrix.name }}
           path: ${{ runner.temp }}/surface
           retention-days: 14
+
+  userinstall:
+    # harness.InstallAgent the way a cloud computer runs it: an ordinary user
+    # with no root, no sudo and no node, in plain Ubuntu images. It installs
+    # the agent's default (tested) version, finds it from a service's bare
+    # PATH, runs it, and installs it again over itself.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        agent: [claude, codex]
+        image: ['ubuntu:22.04', 'ubuntu:24.04']
+    name: userinstall (${{ matrix.agent }} on ${{ matrix.image }})
+    steps:
+      - uses: actions/checkout@v4
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+        with:
+          go-version-file: conformance/go.mod
+      - name: Install ${{ matrix.agent }} as a plain user on ${{ matrix.image }}
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+        env:
+          AGENT: ${{ matrix.agent }}
+          IMAGE: ${{ matrix.image }}
+        run: |
+          CGO_ENABLED=0 go build -o "$RUNNER_TEMP/userinstall" ./cmd/userinstall
+          docker run --rm -e AGENT -v "$RUNNER_TEMP/userinstall:/usr/local/bin/userinstall:ro" \
+            -v "$PWD/tests/userinstall.sh:/userinstall.sh:ro" "$IMAGE" sh /userinstall.sh

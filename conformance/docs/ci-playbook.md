@@ -30,6 +30,7 @@ when every failure is `auto`, 1 when any needs review.
 | `outcome-changed` | a check answered differently | the case the gate exists for. `pass → fail/skip` is a regression in the agent or the runner: reproduce with `--agent-version` (old vs new), then fix the driver or record it as a finding. `fail/finding → pass` is an agent fix: accept and note it |
 | `run-incomplete` | a probe run left no report | a timeout or crash. Rerun the job once (step 4); twice in a row is a hang to debug |
 | `modes-fail` | a modes job failed | read the log. `VERSION —` / `installed but will not run` is a broken release (wait a day, it auto-updates). `hook did not fire` / `no requests` with a good version is usually an install flake: rerun once |
+| `userinstall-fail` | `harness.InstallAgent` failed for an ordinary user (no root, no sudo, no node) on a plain Ubuntu image | read the log's `install:` line: its `reason` is the code. `checksum_mismatch` or `no_checksum` for codex means `codexSHA256` in harness/agentinstall.go lacks the new version's sums (copy them from the GitHub release assets' digests); `install_failed` with a download error is usually a flake (rerun once); `version_mismatch` means the vendor installer ignored the pinned version |
 | `infra` | a job failed without the artifact its class needs | runner, network or build step. Rerun |
 
 One review item on an agent holds back that agent's whole probe file:

@@ -1,6 +1,9 @@
 package runner
 
-import "testing"
+import (
+	"strings"
+	"testing"
+)
 
 // Oneof members are the entries typed "message"; the id fields and the
 // optional span_context around them are not exec types.
@@ -18,6 +21,15 @@ func TestParseExecTypes(t *testing.T) {
 		if got[i] != want[i] {
 			t.Fatalf("got %v, want %v", got, want)
 		}
+	}
+	// 2026.12.29-c9d2c23's packed layout.
+	packed := []byte(`x="ExecServerMessage|id&|15 exec_id|57 machine_id?|2 shell_args: message|write_args; message|7 read_args@ message|14 shell_stream_args: message|20 fetch_args #13 message|52 mini_swe_agent_bash_args: message|19 span_context #31?|58 record_agent_view!?"`)
+	got, err = parseExecTypes(packed)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := "fetch_args mini_swe_agent_bash_args read_args shell_args shell_stream_args write_args"; strings.Join(got, " ") != want {
+		t.Errorf("packed: got %v, want %s", got, want)
 	}
 	if _, err := parseExecTypes([]byte("no schema")); err == nil {
 		t.Error("a bundle without the schema must be an error")

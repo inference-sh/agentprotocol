@@ -292,8 +292,11 @@ var VersionTimeout = 3 * time.Second
 // npmListTimeout bounds the one `npm list -g` detection makes.
 var npmListTimeout = 10 * time.Second
 
-func getVersion(binary string) string {
-	ctx, cancel := context.WithTimeout(context.Background(), VersionTimeout)
+func getVersion(binary string) string { return getVersionWithin(binary, VersionTimeout) }
+
+// getVersionWithin is getVersion with its own bound.
+func getVersionWithin(binary string, d time.Duration) string {
+	ctx, cancel := context.WithTimeout(context.Background(), d)
 	defer cancel()
 	stdout, stderr, err := boundedOutput(ctx, binary, "--version")
 	if err != nil {

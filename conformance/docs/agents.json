@@ -1,0 +1,1436 @@
+{
+  "generated": "2026-12-30T14:28:11Z",
+  "run": "local",
+  "agents": [
+    {
+      "agent": "claude",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "install": {
+        "how": "native installer",
+        "needs": [
+          "curl",
+          "bash"
+        ],
+        "plain_user": true,
+        "tested_version": "2.1.358",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "2.1.358",
+            "image": "ubuntu:24.04",
+            "at": "2026-12-30T14:07:33Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "2.1.358",
+            "image": "ubuntu:24.04",
+            "at": "2026-12-30T14:07:23Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "claude",
+          "auth",
+          "status",
+          "--json"
+        ],
+        "cheap": true,
+        "login_files": [
+          ".claude/.credentials.json"
+        ]
+      },
+      "account_env": "CLAUDE_CONFIG_DIR",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_paste_code",
+          "plan": "Claude Pro/Max",
+          "command": [
+            "claude",
+            "auth",
+            "login"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "starts_nightly",
+          "checks": {
+            "newest": {
+              "outcome": "ok",
+              "version": "2.1.358",
+              "host": "claude.ai",
+              "at": "2026-12-30T14:07:43Z"
+            },
+            "tested": {
+              "outcome": "ok",
+              "version": "2.1.358",
+              "host": "claude.ai",
+              "at": "2026-12-30T14:07:33Z"
+            }
+          },
+          "last_real_check": "2026-12-30T14:07:43Z"
+        },
+        {
+          "kind": "subscription-token",
+          "how": "env_var",
+          "plan": "Claude Pro/Max",
+          "command": [
+            "claude",
+            "setup-token"
+          ],
+          "env_vars": [
+            "CLAUDE_CODE_OAUTH_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "ANTHROPIC_API_KEY",
+            "ANTHROPIC_AUTH_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "cloud-sso",
+          "how": "env_var",
+          "env_vars": [
+            "CLAUDE_CODE_USE_BEDROCK",
+            "CLAUDE_CODE_USE_VERTEX",
+            "CLAUDE_CODE_USE_FOUNDRY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "codex",
+      "name": "Codex CLI",
+      "vendor": "OpenAI",
+      "install": {
+        "how": "GitHub release (sha256 pinned)",
+        "needs": [
+          "curl",
+          "tar",
+          "sha256sum|shasum"
+        ],
+        "plain_user": true,
+        "tested_version": "0.180.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "0.180.0",
+            "image": "ubuntu:24.04",
+            "at": "2026-12-30T14:07:54Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "0.180.0",
+            "image": "ubuntu:24.04",
+            "at": "2026-12-30T14:07:44Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "codex",
+          "login",
+          "status"
+        ],
+        "cheap": false,
+        "login_files": [
+          ".codex/auth.json"
+        ]
+      },
+      "account_env": "CODEX_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_enter_code",
+          "plan": "ChatGPT Plus/Pro/Business",
+          "command": [
+            "codex",
+            "login",
+            "--device-auth"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "starts_nightly",
+          "checks": {
+            "newest": {
+              "outcome": "ok",
+              "version": "0.180.0",
+              "host": "auth.openai.com",
+              "at": "2026-12-30T14:08:02Z"
+            },
+            "tested": {
+              "outcome": "ok",
+              "version": "0.180.0",
+              "host": "auth.openai.com",
+              "at": "2026-12-30T14:07:54Z"
+            }
+          },
+          "last_real_check": "2026-12-30T14:08:02Z"
+        },
+        {
+          "kind": "subscription-oauth",
+          "how": "browser_same_machine",
+          "plan": "ChatGPT Plus/Pro/Business",
+          "command": [
+            "codex",
+            "login"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "subscription-token",
+          "how": "env_var",
+          "plan": "ChatGPT",
+          "command": [
+            "codex",
+            "login",
+            "--with-access-token"
+          ],
+          "env_vars": [
+            "CODEX_ACCESS_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "command": [
+            "codex",
+            "login",
+            "--with-api-key"
+          ],
+          "env_vars": [
+            "OPENAI_API_KEY",
+            "CODEX_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "cloud-sso",
+          "how": "env_var",
+          "plan": "Amazon Bedrock (bundle strings)",
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "copilot",
+      "name": "GitHub Copilot CLI",
+      "vendor": "GitHub",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "1.0.129",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "1.0.129",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:17:50Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.0.129",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:17:41Z"
+          }
+        }
+      },
+      "account_env": "COPILOT_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_enter_code",
+          "plan": "GitHub Copilot",
+          "command": [
+            "copilot",
+            "login",
+            "--device-code"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "subscription-token",
+          "how": "env_var",
+          "plan": "GitHub Copilot",
+          "command": [
+            "copilot",
+            "login",
+            "--with-token"
+          ],
+          "env_vars": [
+            "COPILOT_GITHUB_TOKEN",
+            "GH_TOKEN",
+            "GITHUB_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "env_vars": [
+            "COPILOT_PROVIDER_BASE_URL",
+            "COPILOT_PROVIDER_API_KEY",
+            "COPILOT_PROVIDER_BEARER_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "cursor",
+      "name": "Cursor Agent",
+      "vendor": "Cursor",
+      "install": {
+        "how": "vendor script",
+        "needs": [
+          "curl",
+          "bash"
+        ],
+        "plain_user": true,
+        "tested_version": "2026.12.23",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "2026.12.29-c9d2c23",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:17:56Z"
+          },
+          "tested": {
+            "outcome": "couldnt_check",
+            "reason": "not_pinnable",
+            "version": "2026.12.23",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:17:56Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "cursor-agent",
+          "status",
+          "--format",
+          "json"
+        ],
+        "cheap": false,
+        "login_files": [
+          ".config/cursor/auth.json"
+        ]
+      },
+      "account_env": "XDG_CONFIG_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_elsewhere",
+          "plan": "Cursor Pro/Business",
+          "command": [
+            "cursor-agent",
+            "login"
+          ],
+          "env_vars": [
+            "NO_OPEN_BROWSER"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "CURSOR_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "droid",
+      "name": "Droid",
+      "vendor": "Factory",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "1.42.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "1.42.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:18:19Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.42.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:18:12Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "droid",
+          "doctor",
+          "--auth",
+          "--json"
+        ],
+        "cheap": false,
+        "login_files": [
+          ".factory/auth.v2.file"
+        ]
+      },
+      "account_env": "FACTORY_HOME_OVERRIDE",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "agent_screen",
+          "plan": "Factory account",
+          "command": [
+            "droid"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "FACTORY_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "gemini",
+      "name": "Gemini CLI",
+      "vendor": "Google",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "0.74.1",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "0.74.1",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:26:21Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "0.74.1",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:26:03Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".gemini/oauth_creds.json"
+        ]
+      },
+      "account_env": "GEMINI_CLI_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "agent_screen",
+          "plan": "Google account (Gemini Code Assist, Google AI Pro/Ultra)",
+          "command": [
+            "gemini"
+          ],
+          "env_vars": [
+            "NO_BROWSER",
+            "GOOGLE_GENAI_USE_GCA"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "GEMINI_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "cloud-sso",
+          "how": "env_var",
+          "env_vars": [
+            "GOOGLE_GENAI_USE_VERTEXAI",
+            "GOOGLE_API_KEY",
+            "GOOGLE_CLOUD_PROJECT",
+            "GOOGLE_CLOUD_LOCATION",
+            "GOOGLE_APPLICATION_CREDENTIALS"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "env_vars": [
+            "GOOGLE_GEMINI_BASE_URL"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "goose",
+      "name": "Goose",
+      "vendor": "Block",
+      "install": {
+        "how": "vendor script",
+        "needs": [
+          "curl",
+          "tar",
+          "bzip2"
+        ],
+        "plain_user": true,
+        "tested_version": "1.64.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "1.64.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:18:43Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.64.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:18:26Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".config/goose/secrets.yaml"
+        ]
+      },
+      "account_env": "GOOSE_PATH_ROOT",
+      "sign_in": [
+        {
+          "kind": "provider-config",
+          "how": "browser_same_machine",
+          "plan": "ChatGPT Plus/Pro (chatgpt_codex provider)",
+          "command": [
+            "goose",
+            "configure"
+          ],
+          "env_vars": [
+            "GOOSE_PROVIDER"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "GitHub Copilot (github_copilot provider)",
+          "command": [
+            "goose",
+            "configure"
+          ],
+          "env_vars": [
+            "GOOSE_PROVIDER",
+            "GITHUB_COPILOT_TOKEN"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "SuperGrok (xai_oauth provider)",
+          "command": [
+            "goose",
+            "configure"
+          ],
+          "env_vars": [
+            "GOOSE_PROVIDER",
+            "XAI_OAUTH_TOKEN"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "browser_same_machine",
+          "plan": "another agent's login (claude_code, codex_cli, cursor-agent, gemini_cli, *-acp providers)",
+          "env_vars": [
+            "GOOSE_PROVIDER"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "env_vars": [
+            "GOOSE_PROVIDER",
+            "GOOSE_MODEL"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "grok",
+      "name": "Grok CLI",
+      "vendor": "xAI",
+      "install": {
+        "how": "vendor script",
+        "needs": [
+          "curl",
+          "bash"
+        ],
+        "plain_user": true,
+        "tested_version": "1.0.116",
+        "checks": {
+          "newest": {
+            "outcome": "couldnt_check",
+            "reason": "newest_unknown",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:19:06Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.0.116",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:18:59Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".grok/auth.json"
+        ]
+      },
+      "account_env": "GROK_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_enter_code",
+          "plan": "SuperGrok / X Premium",
+          "command": [
+            "grok",
+            "login",
+            "--device-auth"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "subscription-oauth",
+          "how": "link_paste_code",
+          "plan": "SuperGrok / X Premium",
+          "command": [
+            "grok",
+            "login",
+            "--oauth"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "XAI_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "cloud-sso",
+          "how": "env_var",
+          "plan": "enterprise OIDC, or a helper command that prints a token",
+          "env_vars": [
+            "GROK_OIDC_ISSUER",
+            "GROK_OIDC_CLIENT_ID",
+            "GROK_AUTH_PROVIDER_COMMAND"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "hermes",
+      "name": "Hermes Agent",
+      "vendor": "Nous Research",
+      "install": {
+        "how": "pip (--user)",
+        "needs": [
+          "python3",
+          "pip"
+        ],
+        "plain_user": true,
+        "tested_version": "0.19.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "0.19.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:19:42Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "0.19.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:19:06Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".hermes/auth.json"
+        ]
+      },
+      "account_env": "HERMES_HOME",
+      "sign_in": [
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "ChatGPT Plus/Pro (openai-codex)",
+          "command": [
+            "hermes",
+            "auth",
+            "add",
+            "openai-codex",
+            "--type",
+            "oauth",
+            "--no-browser"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_paste_code",
+          "plan": "Claude Pro/Max (anthropic)",
+          "command": [
+            "hermes",
+            "auth",
+            "add",
+            "anthropic",
+            "--type",
+            "oauth",
+            "--no-browser"
+          ],
+          "env_vars": [
+            "CLAUDE_CODE_OAUTH_TOKEN",
+            "ANTHROPIC_TOKEN",
+            "ANTHROPIC_API_KEY"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "Nous Portal (nous)",
+          "command": [
+            "hermes",
+            "auth",
+            "add",
+            "nous",
+            "--type",
+            "oauth",
+            "--no-browser"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "SuperGrok / Premium+ (xai-oauth)",
+          "command": [
+            "hermes",
+            "auth",
+            "add",
+            "xai-oauth",
+            "--type",
+            "oauth",
+            "--no-browser"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "plan": "GitHub Copilot (copilot)",
+          "env_vars": [
+            "COPILOT_GITHUB_TOKEN",
+            "GH_TOKEN",
+            "GITHUB_TOKEN"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "env_vars": [
+            "OPENROUTER_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "kilo",
+      "name": "Kilo Code",
+      "vendor": "Kilo Code",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "7.11.3",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "7.11.3",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:13Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "7.11.3",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:19:51Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".local/share/kilo/auth.json"
+        ]
+      },
+      "account_env": "XDG_DATA_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_enter_code",
+          "plan": "Kilo account",
+          "command": [
+            "kilo",
+            "auth",
+            "login",
+            "-p",
+            "kilo"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "ChatGPT Plus/Pro",
+          "command": [
+            "kilo",
+            "auth",
+            "login",
+            "-p",
+            "openai",
+            "-m",
+            "ChatGPT Pro/Plus (headless)"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "GitHub Copilot",
+          "command": [
+            "kilo",
+            "auth",
+            "login",
+            "-p",
+            "github-copilot"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "SuperGrok",
+          "command": [
+            "kilo",
+            "auth",
+            "login",
+            "-p",
+            "xai"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "OPENAI_API_KEY",
+            "ANTHROPIC_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "kimi",
+      "name": "Kimi Code",
+      "vendor": "Moonshot AI",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "2.11.1",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "2.12.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:37Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "2.11.1",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:29Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".kimi-code/credentials/kimi-code.json"
+        ]
+      },
+      "account_env": "KIMI_CODE_HOME",
+      "sign_in": [
+        {
+          "kind": "device-code",
+          "how": "link_enter_code",
+          "plan": "Kimi Code plan",
+          "command": [
+            "kimi",
+            "login"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "KIMI_API_KEY",
+            "KIMI_BASE_URL"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "kiro",
+      "name": "Kiro CLI",
+      "vendor": "AWS",
+      "install": {
+        "how": "vendor script",
+        "needs": [
+          "curl",
+          "unzip"
+        ],
+        "plain_user": true,
+        "tested_version": "3.14.0",
+        "checks": {
+          "newest": {
+            "outcome": "couldnt_check",
+            "reason": "newest_unknown",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:52Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "3.14.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:43Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "kiro-cli",
+          "whoami",
+          "--format",
+          "json"
+        ],
+        "cheap": false
+      },
+      "account_env": "XDG_DATA_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-oauth",
+          "how": "link_enter_code",
+          "plan": "Kiro Free/Pro (Builder ID, Google, GitHub)",
+          "command": [
+            "kiro-cli",
+            "login",
+            "--license",
+            "free",
+            "--use-device-flow"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "cloud-sso",
+          "how": "link_enter_code",
+          "plan": "IAM Identity Center or external IdP; without --identity-provider it prompts for the start URL",
+          "command": [
+            "kiro-cli",
+            "login",
+            "--license",
+            "pro",
+            "--identity-provider",
+            "\u003cstart-url\u003e",
+            "--region",
+            "\u003cregion\u003e",
+            "--use-device-flow"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "KIRO_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "omp",
+      "name": "Oh My Pi",
+      "vendor": "Oh My Pi",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "19.8.14",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "19.9.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:21:10Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "19.8.14",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:20:52Z"
+          }
+        }
+      },
+      "account_env": "OMP_PROFILE",
+      "sign_in": [
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "ChatGPT Plus/Pro",
+          "command": [
+            "omp",
+            "login"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_paste_code",
+          "plan": "Claude Pro/Max",
+          "command": [
+            "omp",
+            "login",
+            "anthropic"
+          ],
+          "env_vars": [
+            "ANTHROPIC_OAUTH_TOKEN"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "GitHub Copilot, SuperGrok, Kimi Code",
+          "command": [
+            "omp",
+            "login"
+          ],
+          "env_vars": [
+            "COPILOT_GITHUB_TOKEN"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_paste_code",
+          "plan": "Google (Gemini CLI / Code Assist)",
+          "command": [
+            "omp",
+            "login"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "OPENAI_API_KEY",
+            "ANTHROPIC_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "opencode",
+      "name": "OpenCode",
+      "vendor": "SST",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "1.19.6",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "1.19.6",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:21:54Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.19.6",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:21:29Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".local/share/opencode/auth.json"
+        ]
+      },
+      "account_env": "XDG_DATA_HOME",
+      "sign_in": [
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "ChatGPT Plus/Pro",
+          "command": [
+            "opencode",
+            "auth",
+            "login",
+            "-p",
+            "openai",
+            "-m",
+            "ChatGPT Pro/Plus (headless)"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "GitHub Copilot",
+          "command": [
+            "opencode",
+            "auth",
+            "login",
+            "-p",
+            "github-copilot"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "link_enter_code",
+          "plan": "SuperGrok",
+          "command": [
+            "opencode",
+            "auth",
+            "login",
+            "-p",
+            "xai",
+            "-m",
+            "SuperGrok Subscription"
+          ],
+          "works_without_terminal": "unknown",
+          "proven": "recorded"
+        },
+        {
+          "kind": "subscription-token",
+          "how": "env_var",
+          "plan": "any provider login",
+          "env_vars": [
+            "OPENCODE_AUTH_CONTENT"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "OPENAI_API_KEY",
+            "ANTHROPIC_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "pi",
+      "name": "Pi Coding Agent",
+      "vendor": "Earendil Works",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "1.12.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "1.12.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:22:24Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "1.12.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:22:11Z"
+          }
+        }
+      },
+      "status_check": {
+        "command": [
+          "pi",
+          "auth",
+          "check",
+          "--provider",
+          "{{.Provider}}",
+          "--json",
+          "--no-refresh"
+        ],
+        "cheap": true,
+        "login_files": [
+          ".pi/agent/auth.json"
+        ]
+      },
+      "account_env": "PI_CODING_AGENT_DIR",
+      "sign_in": [
+        {
+          "kind": "provider-config",
+          "how": "agent_screen",
+          "plan": "ChatGPT Plus/Pro",
+          "command": [
+            "pi"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "agent_screen",
+          "plan": "Claude Pro/Max",
+          "command": [
+            "pi"
+          ],
+          "env_vars": [
+            "ANTHROPIC_OAUTH_TOKEN"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "agent_screen",
+          "plan": "GitHub Copilot, SuperGrok, Kimi Code",
+          "command": [
+            "pi"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "api-key",
+          "how": "env_var",
+          "env_vars": [
+            "OPENROUTER_API_KEY",
+            "ANTHROPIC_API_KEY",
+            "OPENAI_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "qwen",
+      "name": "Qwen Code",
+      "vendor": "Alibaba",
+      "install": {
+        "how": "npm (--prefix ~/.local)",
+        "needs": [
+          "node",
+          "npm"
+        ],
+        "plain_user": true,
+        "tested_version": "0.32.0",
+        "checks": {
+          "newest": {
+            "outcome": "ok",
+            "version": "0.35.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:22:45Z"
+          },
+          "tested": {
+            "outcome": "ok",
+            "version": "0.32.0",
+            "image": "ubuntu:24.04+runtimes",
+            "at": "2026-12-30T14:22:37Z"
+          }
+        }
+      },
+      "status_check": {
+        "cheap": false,
+        "login_files": [
+          ".qwen/oauth_creds.json"
+        ]
+      },
+      "account_env": "QWEN_HOME",
+      "sign_in": [
+        {
+          "kind": "subscription-token",
+          "how": "env_var",
+          "plan": "Alibaba Cloud Coding Plan",
+          "env_vars": [
+            "BAILIAN_CODING_PLAN_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        },
+        {
+          "kind": "device-code",
+          "how": "agent_screen",
+          "plan": "Qwen OAuth (free tier discontinued 2026-04-15)",
+          "command": [
+            "qwen"
+          ],
+          "works_without_terminal": "no",
+          "proven": "recorded"
+        },
+        {
+          "kind": "provider-config",
+          "how": "env_var",
+          "env_vars": [
+            "OPENAI_API_KEY",
+            "OPENAI_BASE_URL",
+            "OPENAI_MODEL",
+            "OPENROUTER_API_KEY"
+          ],
+          "works_without_terminal": "yes",
+          "proven": "recorded"
+        }
+      ]
+    },
+    {
+      "agent": "windsurf",
+      "name": "Windsurf",
+      "vendor": "Cognition",
+      "install": {
+        "how": "none",
+        "plain_user": false
+      },
+      "sign_in": null
+    }
+  ]
+}

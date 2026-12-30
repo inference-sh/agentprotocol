@@ -64,12 +64,30 @@ Releases before v0.29.0 have no entries here; see the
 - The Codex driver no longer marks a turn active again when its
   `turn/completed` arrived before the `turn/start` reply was handled, which
   sent the next prompt as a steer into the finished turn.
+- `AgentInstallOptions.SHA256`: a caller's checksum for a codex version the
+  table pins none for (a pinned sum always wins). The public options still
+  take no "latest".
 
 ### Test suite
 
 - Nightly `userinstall` jobs install Claude Code and Codex with
   `InstallAgent` as an ordinary user on plain Ubuntu 22.04 and 24.04 images;
   triage reports a failure as `userinstall-fail`.
+- The nightly `userinstall` jobs cover every agent with an install command,
+  on its tested version and the vendor's newest release (`conformance/latest`),
+  as a plain user with no sudo; npm and pip agents also run on an image with
+  node and pip, and gemini once without, where `missing_prerequisite` is the
+  result. Claude Code and Codex also start their sign-in up to the link and
+  code (`userlogin --probe`): `ok`, `changed` (no link, another host, a code
+  missing, a wrong code no longer `code_rejected`) or `couldnt_check`. Only
+  the tested version fails a job; the newest is a warning.
+- `conformance/cmd/agentreport` writes the agents report,
+  `conformance/docs/agents.md` and `agents.json`: per agent, how it installs
+  and every sign-in method (how it works, plan, command or variable, works
+  without a terminal, how far it is proven, last checked, flagged after 7
+  nights without a real check). The nightly's report job puts it and what
+  needs attention in the run summary; History commits it. It replaces the
+  hand-written sign-in table in the README.
 - cursor 2026.12.29-c9d2c23 packs its ExecServerMessage schema (field
   numbers left out when sequential, oneof markers as a character on the
   name), so the probe that reads the exec types out of the bundle found 7 of

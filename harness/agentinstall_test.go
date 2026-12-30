@@ -34,6 +34,8 @@ func TestPlanInstallPerUser(t *testing.T) {
 			wantArgv: []string{"python3", "-m", "pip", "install", "--user", "--break-system-packages", "hermes-agent[acp,mcp]==0.19.0"}},
 		{agent: "goose", version: "1.64.0", goos: "linux", goarch: "amd64", wantArgv: []string{"sh", "-c"}},
 		{agent: "goose", version: "1.64.0", goos: "linux", goarch: "arm64", wantReason: InstallUnsupportedPlatform},
+		{agent: "cursor", version: "2026.12.23", goos: "linux", goarch: "amd64", wantReason: InstallNotPinnable},
+		{agent: "cursor", version: "2026.12.29-c9d2c23", goos: "linux", goarch: "amd64", wantArgv: []string{"sh", "-c"}},
 		{agent: "claude", version: "2.1.323; rm -rf ~", goos: "linux", goarch: "amd64", wantReason: InstallInvalidVersion},
 		{agent: "claude", version: "$(id)", goos: "linux", goarch: "amd64", wantReason: InstallInvalidVersion},
 		{agent: "codex", version: "0.169.0\n", goos: "linux", goarch: "amd64", wantReason: InstallInvalidVersion},
@@ -151,7 +153,7 @@ func fakeAgent(t *testing.T, script string, checksumExit int) string {
 	}
 	name := "fake-" + strings.ToLower(strings.ReplaceAll(t.Name(), "/", "-"))
 	All[name] = Harness{Name: name, Binary: "fakeagent", Tested: TestedVersions{Min: "1.0.0", Max: "1.2.3"}}
-	userInstallers[name] = userInstaller{plan: func(h Harness, v, goos, goarch string) (installPlan, InstallReason) {
+	userInstallers[name] = userInstaller{plan: func(h Harness, v, goos, goarch, _ string) (installPlan, InstallReason) {
 		return installPlan{argv: []string{"sh", "-c", script, "sh", v}, needs: []string{"sh"}, binDir: ".local/bin", checksumExit: checksumExit}, ""
 	}}
 	t.Cleanup(func() { delete(All, name); delete(userInstallers, name) })
@@ -214,7 +216,7 @@ func TestInstallAgentReasons(t *testing.T) {
 
 func TestInstallAgentMissingPrereq(t *testing.T) {
 	name := fakeAgent(t, writeAgent, 0)
-	userInstallers[name] = userInstaller{plan: func(h Harness, v, goos, goarch string) (installPlan, InstallReason) {
+	userInstallers[name] = userInstaller{plan: func(h Harness, v, goos, goarch, _ string) (installPlan, InstallReason) {
 		return installPlan{argv: []string{"true"}, needs: []string{"definitely-not-a-command-xyz", "sh"}, binDir: ".local/bin"}, ""
 	}}
 	r, _ := InstallAgent(context.Background(), name, AgentInstallOptions{Env: []string{"HOME=" + t.TempDir()}})
@@ -249,5 +251,42 @@ func TestInstallAgentSerialises(t *testing.T) {
 	}
 	if _, err := os.Stat(filepath.Join(home, ".local/bin/fakeagent")); err != nil {
 		t.Error(err)
+	}
+}
+
+func TestCodexGivenChecksum(t *testing.T) {
+	sum := strings.Repeat("ab", 32)
+	if _, reason := planInstallSum(All["codex"], "0.999.0", "/h", "linux", "amd64", ""); reason != InstallNoChecksum {
+		t.Errorf("no sum: %s", reason)
+	}
+	plan, reason := planInstallSum(All["codex"], "0.999.0", "/h", "linux", "amd64", sum)
+	if reason != "" || plan.argv[len(plan.argv)-1] != sum {
+		t.Errorf("given sum: %s %q", reason, plan.argv)
+	}
+	if _, reason := planInstallSum(All["codex"], "0.999.0", "/h", "linux", "amd64", "nothex"); reason != InstallNoChecksum {
+		t.Errorf("bad sum: %s", reason)
+	}
+	// A pinned sum wins over a given one.
+	plan, _ = planInstallSum(All["codex"], "0.169.0", "/h", "linux", "amd64", sum)
+	if plan.argv[len(plan.argv)-1] != codexSHA256["0.169.0"]["x86_64-unknown-linux-musl"] {
+		t.Errorf("pinned sum lost: %q", plan.argv)
+	}
+}
+
+func TestEngineSatisfied(t *testing.T) {
+	cases := []struct {
+		have, min string
+		ok        bool
+	}{
+		{"v24.24.0", "20", true},
+		{"v24.24.0", "24.15.0", true},
+		{"v22.12.0", "22.19.0", false},
+		{"1.4.4", "1.4.4", true},
+		{"", "20", false},
+	}
+	for _, c := range cases {
+		if engineSatisfied(c.have, c.min) != c.ok {
+			t.Errorf("engineSatisfied(%q, %q) != %v", c.have, c.min, c.ok)
+		}
 	}
 }

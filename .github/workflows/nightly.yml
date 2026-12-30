@@ -11,7 +11,8 @@ name: Nightly
 #   surface  the CLI's top-level commands and long flags from --help,
 #            compared with tests/expected/<agent>.surface.txt; any change fails
 #   userinstall  harness.InstallAgent as an ordinary user with no sudo on plain
-#            Ubuntu 22.04 and 24.04 (claude and codex)
+#            Ubuntu, tested and newest versions, and each sign-in flow up to
+#            its link and code; the report job summarises them
 #
 # README.md (CI) says how to regenerate the expected files after a deliberate
 # change.
@@ -227,32 +228,99 @@ jobs:
 
   userinstall:
     # harness.InstallAgent the way a cloud computer runs it: an ordinary user
-    # with no root, no sudo and no node, in plain Ubuntu images. It installs
-    # the agent's default (tested) version, finds it from a service's bare
-    # PATH, runs it, and installs it again over itself.
+    # with no root and no sudo, in plain Ubuntu images (tests/userinstall.sh).
+    # Each agent installs its tested version and the vendor's newest release,
+    # is found from a service's bare PATH, runs, and installs again over
+    # itself; agents with a sign-in flow also start it up to the link and code
+    # (userlogin --probe), never completing it. Claude Code and Codex need
+    # nothing first and run on plain 22.04 and 24.04; npm and pip agents run
+    # with node 24, bun, pip and unzip added (prep: runtimes), and gemini once without them,
+    # where missing_prerequisite is the expected result. Only the tested
+    # version fails a job; the newest is a warning. Results feed the report job.
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        agent: [claude, codex]
-        image: ['ubuntu:22.04', 'ubuntu:24.04']
-    name: userinstall (${{ matrix.agent }} on ${{ matrix.image }})
+        include:
+          - {group: claude, agents: claude, image: 'ubuntu:22.04', tracks: tested}
+          - {group: claude, agents: claude, image: 'ubuntu:24.04', tracks: tested newest, login: '1'}
+          - {group: codex, agents: codex, image: 'ubuntu:22.04', tracks: tested}
+          - {group: codex, agents: codex, image: 'ubuntu:24.04', tracks: tested newest, login: '1'}
+          - {group: gemini-plain, agents: gemini, image: 'ubuntu:24.04', tracks: tested}
+          - {group: copilot, agents: copilot, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: cursor, agents: cursor, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: droid, agents: droid, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: gemini, agents: gemini, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: goose, agents: goose, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: grok, agents: grok, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: hermes, agents: hermes, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: kilo, agents: kilo, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: kimi, agents: kimi, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: kiro, agents: kiro, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: omp, agents: omp, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: opencode, agents: opencode, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: pi, agents: pi, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+          - {group: qwen, agents: qwen, image: 'ubuntu:24.04', prep: runtimes, tracks: tested newest}
+    name: userinstall (${{ matrix.group }} on ${{ matrix.image }}${{ matrix.prep && '+runtimes' || '' }})
     steps:
       - uses: actions/checkout@v4
-        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agents))
         with:
           persist-credentials: false
       - uses: actions/setup-go@v5
-        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agents))
         with:
           go-version-file: conformance/go.mod
-      - name: Install ${{ matrix.agent }} as a plain user on ${{ matrix.image }}
-        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agent))
+      - name: Install ${{ matrix.agents }} as a plain user
+        if: inputs.agents == '' || contains(format(',{0},', inputs.agents), format(',{0},', matrix.agents))
         env:
-          AGENT: ${{ matrix.agent }}
-          IMAGE: ${{ matrix.image }}
+          AGENTS: ${{ matrix.agents }}
+          TRACKS: ${{ matrix.tracks }}
+          LOGIN: ${{ matrix.login }}
+          PREP: ${{ matrix.prep }}
+          IMAGE: ${{ matrix.image }}${{ matrix.prep && '+runtimes' || '' }}
+          BASE: ${{ matrix.image }}
         run: |
           CGO_ENABLED=0 go build -o "$RUNNER_TEMP/userinstall" ./cmd/userinstall
-          docker run --rm -e AGENT -v "$RUNNER_TEMP/userinstall:/usr/local/bin/userinstall:ro" \
-            -v "$PWD/tests/userinstall.sh:/userinstall.sh:ro" "$IMAGE" sh /userinstall.sh
+          CGO_ENABLED=0 go build -o "$RUNNER_TEMP/userlogin" ./cmd/userlogin
+          mkdir -p "$RUNNER_TEMP/results"
+          docker run --rm -e AGENTS -e TRACKS -e LOGIN -e PREP -e IMAGE -e OUT=/out \
+            -v "$RUNNER_TEMP/userinstall:/usr/local/bin/userinstall:ro" \
+            -v "$RUNNER_TEMP/userlogin:/usr/local/bin/userlogin:ro" \
+            -v "$RUNNER_TEMP/results:/out" \
+            -v "$PWD/tests/userinstall.sh:/userinstall.sh:ro" "$BASE" sh /userinstall.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: userinstall-${{ matrix.group }}-${{ matrix.image == 'ubuntu:22.04' && '2204' || '2404' }}
+          path: ${{ runner.temp }}/results
+          if-no-files-found: ignore
+          retention-days: 14
+
+  report:
+    # The agents report (conformance/cmd/agentreport) from the registry, the
+    # userinstall results and dev's last report: what needs attention and
+    # the table, in this run's summary. History commits it after a nightly
+    # on dev.
+    needs: userinstall
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: conformance/go.mod
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: userinstall-*
+          path: ${{ runner.temp }}/results
+      - name: Report
+        env:
+          RUN: ${{ github.run_id }}
+        run: |
+          go run ./cmd/agentreport -results "$RUNNER_TEMP/results" -prev docs/agents.json -run "$RUN" \
+            -json "$RUNNER_TEMP/agents.json" -md "$RUNNER_TEMP/agents.md" -summary "$GITHUB_STEP_SUMMARY"

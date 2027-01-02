@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T14:28:11Z",
-  "run": "local",
+  "generated": "2027-01-02T04:22:53Z",
+  "run": "53245642879",
   "agents": [
     {
       "agent": "claude",
@@ -19,13 +19,13 @@
             "outcome": "ok",
             "version": "2.1.358",
             "image": "ubuntu:24.04",
-            "at": "2026-12-30T14:07:33Z"
+            "at": "2027-01-02T04:03:56Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "2.1.358",
             "image": "ubuntu:24.04",
-            "at": "2026-12-30T14:07:23Z"
+            "at": "2027-01-02T04:03:50Z"
           }
         }
       },
@@ -59,16 +59,16 @@
               "outcome": "ok",
               "version": "2.1.358",
               "host": "claude.ai",
-              "at": "2026-12-30T14:07:43Z"
+              "at": "2027-01-02T04:04:00Z"
             },
             "tested": {
               "outcome": "ok",
               "version": "2.1.358",
               "host": "claude.ai",
-              "at": "2026-12-30T14:07:33Z"
+              "at": "2027-01-02T04:03:56Z"
             }
           },
-          "last_real_check": "2026-12-30T14:07:43Z"
+          "last_real_check": "2027-01-02T04:04:00Z"
         },
         {
           "kind": "subscription-token",
@@ -125,13 +125,13 @@
             "outcome": "ok",
             "version": "0.180.0",
             "image": "ubuntu:24.04",
-            "at": "2026-12-30T14:07:54Z"
+            "at": "2027-01-02T04:03:54Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "0.180.0",
             "image": "ubuntu:24.04",
-            "at": "2026-12-30T14:07:44Z"
+            "at": "2027-01-02T04:03:46Z"
           }
         }
       },
@@ -164,16 +164,16 @@
               "outcome": "ok",
               "version": "0.180.0",
               "host": "auth.openai.com",
-              "at": "2026-12-30T14:08:02Z"
+              "at": "2027-01-02T04:04:03Z"
             },
             "tested": {
               "outcome": "ok",
               "version": "0.180.0",
               "host": "auth.openai.com",
-              "at": "2026-12-30T14:07:54Z"
+              "at": "2027-01-02T04:03:54Z"
             }
           },
-          "last_real_check": "2026-12-30T14:08:02Z"
+          "last_real_check": "2027-01-02T04:04:03Z"
         },
         {
           "kind": "subscription-oauth",
@@ -242,13 +242,13 @@
             "outcome": "ok",
             "version": "1.0.129",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:17:50Z"
+            "at": "2027-01-02T04:04:17Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.0.129",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:17:41Z"
+            "at": "2027-01-02T04:04:11Z"
           }
         }
       },
@@ -307,20 +307,20 @@
           "bash"
         ],
         "plain_user": true,
-        "tested_version": "2026.12.23",
+        "tested_version": "2026.12.29",
         "checks": {
           "newest": {
             "outcome": "ok",
             "version": "2026.12.29-c9d2c23",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:17:56Z"
+            "at": "2027-01-02T04:04:18Z"
           },
           "tested": {
             "outcome": "couldnt_check",
             "reason": "not_pinnable",
             "version": "2026.12.23",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:17:56Z"
+            "at": "2027-01-02T04:04:18Z"
           }
         }
       },
@@ -374,19 +374,19 @@
           "npm"
         ],
         "plain_user": true,
-        "tested_version": "1.42.0",
+        "tested_version": "1.44.1",
         "checks": {
           "newest": {
             "outcome": "ok",
-            "version": "1.42.0",
+            "version": "1.44.1",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:18:19Z"
+            "at": "2027-01-02T04:04:23Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.42.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:18:12Z"
+            "at": "2027-01-02T04:04:16Z"
           }
         }
       },
@@ -448,13 +448,13 @@
             "outcome": "ok",
             "version": "0.74.1",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:26:21Z"
+            "at": "2027-01-02T04:04:24Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "0.74.1",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:26:03Z"
+            "at": "2027-01-02T04:04:10Z"
           }
         }
       },
@@ -531,13 +531,13 @@
             "outcome": "ok",
             "version": "1.64.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:18:43Z"
+            "at": "2027-01-02T04:04:26Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.64.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:18:26Z"
+            "at": "2027-01-02T04:04:11Z"
           }
         }
       },
@@ -626,19 +626,19 @@
           "bash"
         ],
         "plain_user": true,
-        "tested_version": "1.0.116",
+        "tested_version": "1.0.122",
         "checks": {
           "newest": {
             "outcome": "couldnt_check",
             "reason": "newest_unknown",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:19:06Z"
+            "at": "2027-01-02T04:04:18Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.0.116",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:18:59Z"
+            "at": "2027-01-02T04:04:12Z"
           }
         }
       },
@@ -714,13 +714,13 @@
             "outcome": "ok",
             "version": "0.19.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:19:42Z"
+            "at": "2027-01-02T04:04:29Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "0.19.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:19:06Z"
+            "at": "2027-01-02T04:04:08Z"
           }
         }
       },
@@ -835,19 +835,19 @@
           "npm"
         ],
         "plain_user": true,
-        "tested_version": "7.11.3",
+        "tested_version": "7.11.5",
         "checks": {
           "newest": {
             "outcome": "ok",
-            "version": "7.11.3",
+            "version": "7.11.5",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:13Z"
+            "at": "2027-01-02T04:04:25Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "7.11.3",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:19:51Z"
+            "at": "2027-01-02T04:04:13Z"
           }
         }
       },
@@ -940,19 +940,19 @@
           "npm"
         ],
         "plain_user": true,
-        "tested_version": "2.11.1",
+        "tested_version": "2.12.0",
         "checks": {
           "newest": {
             "outcome": "ok",
             "version": "2.12.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:37Z"
+            "at": "2027-01-02T04:04:21Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "2.11.1",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:29Z"
+            "at": "2027-01-02T04:04:15Z"
           }
         }
       },
@@ -1004,13 +1004,13 @@
             "outcome": "couldnt_check",
             "reason": "newest_unknown",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:52Z"
+            "at": "2027-01-02T04:04:13Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "3.14.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:43Z"
+            "at": "2027-01-02T04:04:09Z"
           }
         }
       },
@@ -1079,19 +1079,19 @@
           "npm"
         ],
         "plain_user": true,
-        "tested_version": "19.8.14",
+        "tested_version": "19.9.2",
         "checks": {
           "newest": {
             "outcome": "ok",
-            "version": "19.9.0",
+            "version": "19.9.2",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:21:10Z"
+            "at": "2027-01-02T04:04:36Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "19.8.14",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:20:52Z"
+            "at": "2027-01-02T04:04:17Z"
           }
         }
       },
@@ -1177,13 +1177,13 @@
             "outcome": "ok",
             "version": "1.19.6",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:21:54Z"
+            "at": "2027-01-02T04:04:38Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.19.6",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:21:29Z"
+            "at": "2027-01-02T04:04:27Z"
           }
         }
       },
@@ -1280,13 +1280,13 @@
             "outcome": "ok",
             "version": "1.12.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:22:24Z"
+            "at": "2027-01-02T04:04:23Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "1.12.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:22:11Z"
+            "at": "2027-01-02T04:04:12Z"
           }
         }
       },
@@ -1364,19 +1364,19 @@
           "npm"
         ],
         "plain_user": true,
-        "tested_version": "0.32.0",
+        "tested_version": "0.36.0",
         "checks": {
           "newest": {
             "outcome": "ok",
-            "version": "0.35.0",
+            "version": "0.36.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:22:45Z"
+            "at": "2027-01-02T04:04:22Z"
           },
           "tested": {
             "outcome": "ok",
             "version": "0.32.0",
             "image": "ubuntu:24.04+runtimes",
-            "at": "2026-12-30T14:22:37Z"
+            "at": "2027-01-02T04:04:13Z"
           }
         }
       },

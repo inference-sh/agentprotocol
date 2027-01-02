@@ -399,15 +399,15 @@
     {
       "version": "1.12.0",
       "first": "2026-12-26",
-      "last": "2026-12-28",
-      "runs": 3,
+      "last": "2027-01-02",
+      "runs": 8,
       "sources": [
         "agentprotocol Nightly 51894084857",
-        "agentprotocol Nightly 52221287542"
+        "agentprotocol Nightly 53245642879"
       ],
       "suites": [
         "8e34845d76f47c53049312202f8d05e3a8532a1d",
-        "8e34845d76f47c53049312202f8d05e3a8532a1d"
+        "07554d6289de48fd66beebe8abdd1f52db7803f3"
       ],
       "green": true
     }
